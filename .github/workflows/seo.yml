@@ -1,0 +1,43 @@
+name: SEO engine
+
+# Finds new search and AI-question ideas for each site with _seo/targets.yml, checks which targets
+# have a page, and writes briefs for the rest. Results are attached to the run; nothing is committed
+# or deployed. Review the ideas and copy the ones you want into the site's targets.yml.
+on:
+  schedule:
+    - cron: "17 14 * * 1" # Mondays, 8:17 AM Central
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "One site to run (blank = every site with _seo/targets.yml)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Discover, check coverage and write briefs
+        env:
+          SITE: ${{ inputs.site }}
+        run: |
+          set -e
+          for dir in sites/*/_seo; do
+            site=$(basename "$(dirname "$dir")")
+            if [ -n "$SITE" ] && [ "$SITE" != "$site" ]; then continue; fi
+            npm run --silent seo -- discover --site "$site" --limit 40 || echo "discover failed for $site"
+            npm run --silent seo -- coverage --site "$site"
+            npm run --silent seo -- brief --site "$site"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seo-results
+          path: sites/*/_seo/

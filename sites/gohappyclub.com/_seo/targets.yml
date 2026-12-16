@@ -1,0 +1,51 @@
+# Searches and AI questions Happy Club wants to win, checked by `npm run seo -- coverage --site gohappyclub.com`.
+#
+# Each target:
+#   query:   what people type into a search box or ask an AI assistant
+#   type:    search (a search box) or ai (a question asked of ChatGPT, Claude, Perplexity and the like)
+#   status:  want (plan a page), idea (found by discover, not reviewed yet) or skip
+#   page:    the page that answers it, when you want to pin one; otherwise coverage finds the closest page
+#   slug, section, keyword, notes, sources: optional hints for `brief` and `draft`
+#
+# Research notes (Dec 2026): the head terms ("custom hats with logo" and the like) are led by large
+# printers such as Custom Ink, 4imprint and Vistaprint, and the custom socks results by sockclub.com.
+# A new site wins first on specific questions and comparisons, the kind AI answers quote, so most
+# targets below are long-tail guides that link back to the product pages.
+
+seeds: [custom promotional products, custom hats, custom tote bags, custom blankets, custom socks, branded merch]
+
+targets:
+  # Product pages (head terms; long game)
+  - { query: custom promotional products, type: search, page: / }
+  - { query: custom hats with logo, type: search, page: /products/custom-hats/ }
+  - { query: custom tote bags, type: search, page: /products/custom-tote-bags/ }
+  - { query: custom blankets with logo, type: search, page: /products/custom-blankets/ }
+  - { query: custom socks with logo, type: search, page: /products/custom-socks/ }
+  - { query: how does ordering custom promotional products work, type: ai, page: /how-it-works/ }
+
+  # First batch of guides (live)
+  - { query: which promotional products do people keep the longest, type: ai, page: /guides/promotional-products-people-keep/ }
+  - { query: embroidered vs printed hats, type: search, page: /guides/embroidered-vs-printed-hats/ }
+  - { query: best trade show giveaways people keep, type: ai, page: /guides/trade-show-giveaways-people-keep/ }
+  - { query: woven vs fleece blankets, type: search, page: /guides/woven-vs-fleece-blankets/ }
+  - { query: new hire welcome kit ideas, type: search, page: /guides/new-hire-welcome-kit-ideas/ }
+
+  # Next pages to write
+  - query: are promotional products worth it
+    type: ai
+    slug: are-promotional-products-worth-it
+    sources: ["ASI Ad Impressions Study 2026/2027: https://media.asicentral.com/resources/AdImpressionStudy/Ad-Impressions-2026.pdf"]
+  - { query: dad hat vs baseball cap, type: search }
+  - { query: trucker hat vs baseball cap, type: search }
+  - { query: how to design a logo for embroidery, type: ai }
+  - { query: canvas vs cotton tote bags, type: search }
+  - query: custom tote bag ideas for events
+    type: search
+  - { query: what to put in a corporate gift box, type: ai }
+  - { query: employee appreciation gift ideas, type: search }
+  - { query: custom socks for a team, type: search, notes: "sockclub.com leads custom socks results; aim at teams and events." }
+  - { query: how long does it take to make custom hats, type: ai, notes: "Answer in general terms. Don't state Happy Club turnaround times until they're confirmed." }
+  - { query: sustainable promotional products, type: ai }
+  - { query: client holiday gift ideas, type: search }
+  - { query: branded merch for nonprofits, type: search }
+  - { query: school spirit wear ideas, type: search }

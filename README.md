@@ -209,6 +209,32 @@ After each build, every page's HTML is checked:
   (under `lint.minWords`, 250 by default); temporary redirects; and a page's target `keyword`
   missing from its title, description, `<h1>` or first 150 words.
 
+## The SEO engine
+
+Each site can keep a list of the searches and AI questions it wants to win in `_seo/targets.yml`, and
+`scripts/seo.mjs` turns that list into pages. The build ignores `_seo/`, so nothing there is published.
+
+```sh
+npm run seo -- coverage --site gohappyclub.com   # which targets have a page; writes _seo/report.md
+npm run seo -- discover --site gohappyclub.com   # adds Google autocomplete ideas as `status: idea` targets
+npm run seo -- brief    --site gohappyclub.com   # a brief per gap in _seo/briefs/: URL, keyword, links, rules
+npm run seo -- draft    --site gohappyclub.com --slug dad-hat-vs-baseball-cap
+                                                 # Claude writes guides/<slug>.md from the brief, as published: false
+```
+
+A target is `covered` when a page's keyword, title or heading holds the query's words (descriptions and
+FAQ questions count half), when the query is a page's keyword or FAQ question word for word, or when the
+target pins a `page:`. Targets marked `type: ai` are questions people ask AI assistants; answer them in a
+page's first sentences and in its `faq`, which becomes FAQPage structured data and appears in `llms.txt`.
+
+The loop: `discover` (or add targets by hand), review the ideas, `brief`, write or `draft` the page, read
+it, run `npm run build -- --site <domain> --strict --verbose`, and merge. `draft` needs Anthropic
+credentials (`ant auth login`, or `ANTHROPIC_API_KEY`); set `SEO_MODEL` to use another model. It never
+publishes on its own: drafts come back with `published: false` until someone reads them.
+
+The **SEO engine** workflow (`.github/workflows/seo.yml`) runs `discover`, `coverage` and `brief` for every
+site with a targets file each Monday, or on demand from the Actions tab, and attaches the results to the run.
+
 ## Front matter
 
 ```yaml

@@ -1,0 +1,24 @@
+# Searches and AI questions Banner Goods wants to win, checked by `npm run seo -- coverage --site bannergoods.com`.
+# Field reference: sites/gohappyclub.com/_seo/targets.yml.
+#
+# Banner Goods sells the same kinds of products as Happy Club, so its guides take different questions:
+# planning a merch project, budgets and sizing, and merch to sell, rather than giveaways and gifts.
+# Don't copy Happy Club's guides here; search engines treat duplicate text as one page.
+
+seeds: [custom branded merchandise, custom merch, custom logo hats, custom printed tote bags, custom logo blankets, custom logo socks]
+
+targets:
+  - { query: custom branded merchandise, type: search, page: / }
+  - { query: custom logo hats, type: search, page: /products/custom-hats/ }
+  - { query: custom printed tote bags, type: search, page: /products/custom-tote-bags/ }
+  - { query: custom logo blankets, type: search, page: /products/custom-blankets/ }
+  - { query: custom logo socks, type: search, page: /products/custom-socks/ }
+  - { query: how does ordering custom merch work, type: ai, page: /how-it-works/ }
+
+  - { query: how to plan a custom merch project, type: ai }
+  - { query: how to sell merch at events, type: ai }
+  - { query: merch ideas for a small business, type: search }
+  - { query: merch ideas for a band, type: search }
+  - { query: how to choose merch colors for your brand, type: ai }
+  - { query: what file format do I need for custom merch, type: ai }
+  - { query: how many hats should I order for merch, type: ai, notes: "Explain how to estimate. Don't state Banner Goods minimums until they're confirmed." }

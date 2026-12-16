@@ -6,7 +6,7 @@
 //   npm run seo -- discover --site gohappyclub.com     adds autocomplete ideas to _seo/targets.yml (needs the web)
 //   npm run seo -- brief    --site gohappyclub.com     writes a brief for each gap to _seo/briefs/
 //   npm run seo -- draft    --site gohappyclub.com --slug <slug> [--publish]
-//                                                      drafts the page from its brief with Claude (needs credentials)
+//                                                      writes a drafting prompt for a Claude session (no API call)
 //
 // Targets live in sites/<domain>/_seo/targets.yml. The build ignores everything under _seo/.
 import fs from "node:fs";
@@ -107,16 +107,14 @@ if (command === "draft") {
   const target = gapsToWrite().find((t) => brief(t, pages, targets, config).slug === slug);
   if (!target) fail(`No open gap with slug "${slug}". Run coverage and brief to see them.`);
   const b = brief(target, pages, targets, config);
-  const out = path.join(siteDir, b.url.slice(1, -1) + ".md");
-  if (fs.existsSync(out) && !flag("force")) fail(`${rel(out)} already exists; pass --force to replace it.`);
-  const { draftPage } = await import("../lib/seo-draft.mjs");
+  const file = path.relative(ROOT, path.join(siteDir, b.url.slice(1, -1) + ".md"));
+  const { prompt } = await import("../lib/seo-draft.mjs");
   const example = pages.find((p) => p.url.startsWith("/guides/") && p.url !== "/guides/");
   const exampleText = example ? fs.readFileSync(path.join(siteDir, example.file), "utf8") : "";
-  const text = await draftPage({ brief: briefMarkdown(b, domain), site: config, example: exampleText, publish: flag("publish") });
-  const { data } = parseFrontMatter(text);
-  if (!data.title || !data.description) fail("The draft came back without a title or description; nothing was written.");
-  fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, text.endsWith("\n") ? text : text + "\n");
-  console.log(`Wrote ${rel(out)}${flag("publish") ? "" : " as a draft (published: false). Read it, then delete that line to publish."}`);
-  console.log(`Check it with: npm run build -- --site ${domain} --strict --verbose`);
+  const dir = path.join(siteDir, "_seo", "prompts");
+  fs.mkdirSync(dir, { recursive: true });
+  const out = path.join(dir, `${slug}.md`);
+  fs.writeFileSync(out, prompt({ brief: briefMarkdown(b, domain), site: config, example: exampleText, publish: flag("publish"), file }) + "\n");
+  console.log(`Wrote ${rel(out)}. Hand it to a Claude session to write the page, for example:`);
+  console.log(`  claude "$(cat ${rel(out)})"`);
 }

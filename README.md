@@ -219,7 +219,7 @@ npm run seo -- coverage --site gohappyclub.com   # which targets have a page; wr
 npm run seo -- discover --site gohappyclub.com   # adds Google autocomplete ideas as `status: idea` targets
 npm run seo -- brief    --site gohappyclub.com   # a brief per gap in _seo/briefs/: URL, keyword, links, rules
 npm run seo -- draft    --site gohappyclub.com --slug dad-hat-vs-baseball-cap
-                                                 # Claude writes guides/<slug>.md from the brief, as published: false
+                                                 # a drafting prompt in _seo/prompts/ for a Claude session
 ```
 
 A target is `covered` when a page's keyword, title or heading holds the query's words (descriptions and
@@ -228,9 +228,10 @@ target pins a `page:`. Targets marked `type: ai` are questions people ask AI ass
 page's first sentences and in its `faq`, which becomes FAQPage structured data and appears in `llms.txt`.
 
 The loop: `discover` (or add targets by hand), review the ideas, `brief`, write or `draft` the page, read
-it, run `npm run build -- --site <domain> --strict --verbose`, and merge. `draft` needs Anthropic
-credentials (`ant auth login`, or `ANTHROPIC_API_KEY`); set `SEO_MODEL` to use another model. It never
-publishes on its own: drafts come back with `published: false` until someone reads them.
+it, run `npm run build -- --site <domain> --strict --verbose`, and merge. Nothing here calls the Claude
+API: pages are written in a Claude session on a subscription (Claude Code, or a Claude chat with repo
+access) from the brief or from the `draft` prompt, for example `claude "$(cat sites/<domain>/_seo/prompts/<slug>.md)"`.
+Without `--publish` the prompt asks for `published: false`, so a page stays a draft until someone reads it.
 
 The **SEO engine** workflow (`.github/workflows/seo.yml`) runs `discover`, `coverage` and `brief` for every
 site with a targets file each Monday, or on demand from the Actions tab, and attaches the results to the run.

@@ -9,7 +9,7 @@ import {
   appendTargets, brief, briefMarkdown, coverage, expandSeeds, isQuestion, matchTarget, newIdeas, pageUrl,
   parseSuggest, reportMarkdown, sitePages, slugify, validateTargets, words,
 } from "../lib/seo-engine.mjs";
-import { extractFile, prompt } from "../lib/seo-draft.mjs";
+import { prompt } from "../lib/seo-draft.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const page = (o) => ({ url: "/x/", title: "", heading: "", keyword: "", description: "", questions: [], ...o });
@@ -96,11 +96,13 @@ describe("briefs and drafts", () => {
     assert.match(md, /Don't invent facts/);
   });
 
-  test("the draft prompt carries the brief and asks for a draft; the reply is unwrapped", () => {
-    const p = prompt({ brief: "# Brief: x", site: { title: "T", url: "https://t", description: "d" }, example: "---\ntitle: e\n---\n" });
+  test("the draft prompt carries the rules, the brief and where to save the page", () => {
+    const p = prompt({ brief: "# Brief: x", site: { title: "T", url: "https://t.example", description: "d" }, example: "---\ntitle: e\n---\n", file: "sites/t.example/guides/x.md" });
+    assert.match(p, /never invent facts/);
     assert.match(p, /# Brief: x/);
     assert.match(p, /published: false/);
-    assert.equal(extractFile("Here you go:\n```markdown\n---\ntitle: a\n---\nBody\n```"), "---\ntitle: a\n---\nBody\n");
+    assert.match(p, /sites\/t\.example\/guides\/x\.md/);
+    assert.match(p, /--site t\.example --strict/);
   });
 });
 

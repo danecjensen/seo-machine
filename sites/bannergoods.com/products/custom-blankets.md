@@ -44,3 +44,9 @@ A blanket gives you space to work with: a full design, a repeating pattern of yo
 ## Why blankets make lasting gifts
 
 Most giveaways get used once. A blanket comes out every cold night, and people remember who gave it to them. That makes it the right pick when you want a gift that feels personal.
+
+## Guides for custom blankets
+
+- [Merch ideas for a band](/guides/merch-ideas-for-a-band/)
+- [Merch ideas for a small business](/guides/merch-ideas-for-a-small-business/)
+- [How to plan a custom merch project](/guides/how-to-plan-a-custom-merch-project/)

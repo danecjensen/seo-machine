@@ -22,3 +22,9 @@ Start with how people will use it, then pick the product that fits.
 - **Socks** are fun, fit nearly everyone and ship flat, which makes them easy to send to remote teams.
 
 Still deciding? Every order starts with a digital proof, so you'll see your logo on the product before anything is made.
+
+## Guides to help you plan
+
+- [How to plan a custom merch project](/guides/how-to-plan-a-custom-merch-project/)
+- [Merch ideas for a small business](/guides/merch-ideas-for-a-small-business/)
+- [All our guides](/guides/)

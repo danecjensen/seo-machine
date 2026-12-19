@@ -47,3 +47,9 @@ Embroidery is the classic choice for hats: it looks crisp, lasts and survives th
 ## Colors and fit
 
 Match the hat to your brand colors, or split an order across colors for different teams or departments. Most caps have a strap or snapback, so one size fits most adults.
+
+## Guides for custom hats
+
+- [How many hats should I order for merch?](/guides/how-many-hats-should-i-order-for-merch/)
+- [How to choose merch colors for your brand](/guides/how-to-choose-merch-colors-for-your-brand/)
+- [What file format do I need for custom merch?](/guides/what-file-format-do-i-need-for-custom-merch/)

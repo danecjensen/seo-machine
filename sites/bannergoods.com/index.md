@@ -41,3 +41,10 @@ Banner Goods has made custom merch since 2010. Caps people reach for on the way 
 ## Built the same way since 2010
 
 Our approach hasn't changed much since the first order: choose products people keep, show a proof before anything is made, and make each order to fit the customer's logo, colors and date. Useful, well-made merch stays in rotation for years, so your name keeps showing up long after the event or the first day on the job. That's a better return on the same budget than a giveaway forgotten by the weekend.
+
+## Guides
+
+- [How to plan a custom merch project](/guides/how-to-plan-a-custom-merch-project/)
+- [Merch ideas for a small business](/guides/merch-ideas-for-a-small-business/)
+- [How to sell merch at events](/guides/how-to-sell-merch-at-events/)
+- [All our guides](/guides/)

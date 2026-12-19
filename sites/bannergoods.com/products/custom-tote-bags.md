@@ -44,3 +44,9 @@ Screen printing is the standard for totes: bold, durable and ideal for logos in 
 ## Size and color
 
 A natural canvas bag shows off a dark logo, while a colored bag with a light print stands out in a crowd. Think about what goes inside: a laptop and notebook at a conference, or groceries at the farmers market. A tote can also be the packaging for the rest of your merch, turning a pile of items into a welcome kit.
+
+## Guides for custom tote bags
+
+- [How to sell merch at events](/guides/how-to-sell-merch-at-events/)
+- [Merch ideas for a small business](/guides/merch-ideas-for-a-small-business/)
+- [How to choose merch colors for your brand](/guides/how-to-choose-merch-colors-for-your-brand/)

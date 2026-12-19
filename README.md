@@ -209,6 +209,14 @@ After each build, every page's HTML is checked:
   (under `lint.minWords`, 250 by default); temporary redirects; and a page's target `keyword`
   missing from its title, description, `<h1>` or first 150 words.
 
+## The traffic loop
+
+`loop/` holds an open loop whose only job is more visitors from search and AI answers. Each run
+reads `loop/LOOP.md`, measures with `loop/measure.js` (run through the Cloudflare connector),
+logs the numbers in `loop/metrics.md`, checks open experiments in `loop/experiments.md`, ships
+the top ready lever from `loop/backlog.md` as one pull request, and re-ranks the backlog. Runs
+happen in Claude sessions on a subscription, with no API tokens.
+
 ## The SEO engine
 
 Each site can keep a list of the searches and AI questions it wants to win in `_seo/targets.yml`, and

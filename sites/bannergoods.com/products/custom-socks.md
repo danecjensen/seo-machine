@@ -46,3 +46,9 @@ Most custom socks are knit, so your logo and colors are part of the sock itself 
 ## Designing your socks
 
 Use your logo, a repeating pattern, team colors or a mascot. Add a message on the sole or a detail on the cuff. You'll approve a mockup before production starts.
+
+## Guides for custom socks
+
+- [Merch ideas for a band](/guides/merch-ideas-for-a-band/)
+- [How to sell merch at events](/guides/how-to-sell-merch-at-events/)
+- [What file format do I need for custom merch?](/guides/what-file-format-do-i-need-for-custom-merch/)

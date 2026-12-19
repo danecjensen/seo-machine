@@ -37,3 +37,9 @@ Once the proof is approved, your order goes into production and ships to the add
 - **Send the best artwork you have.** Vector files keep fine details crisp, especially for embroidery.
 - **Think about fit.** For hats and socks, consider who'll wear them and whether one size covers everyone.
 - **Bundle it.** Need hats and totes for the same event? Ask for both in one request and get one quote.
+
+## Guides for planning your order
+
+- [How to plan a custom merch project](/guides/how-to-plan-a-custom-merch-project/)
+- [What file format do I need for custom merch?](/guides/what-file-format-do-i-need-for-custom-merch/)
+- [How many hats should I order for merch?](/guides/how-many-hats-should-i-order-for-merch/)

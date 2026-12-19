@@ -9,4 +9,4 @@ the result on or after the check date, then keeps, changes or reverts the change
 | 2 | 2026-12-19 | gohappyclub.com | Product, home, products and How it works pages link to their guides | #28 | Googlebot guide fetches | 0 | 2027-01-02 | |
 | 3 | 2026-12-19 | gohappyclub.com, bannergoods.com | Both sites added to Search Console, sitemaps submitted (done by a separate task) | none | Googlebot guide fetches; indexed pages | 0 | 2027-01-02 | |
 | 4 | 2026-12-19 | bannergoods.com | 7 guides and a Guides section | #29 | Googlebot and Bingbot guide fetches | 0 / 6 | 2027-01-02 | |
-| 5 | 2026-12-19 | bannergoods.com | Product, home, products and How it works pages link to their guides | this PR | Googlebot guide fetches | 0 | 2027-01-02 | |
+| 5 | 2026-12-19 | bannergoods.com | Product, home, products and How it works pages link to their guides | #30 | Googlebot guide fetches | 0 | 2027-01-02 | |

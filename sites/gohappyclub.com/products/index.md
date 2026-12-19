@@ -20,3 +20,9 @@ Each of our products is used in a different way, so start with how you want peop
 - **Socks** are fun and unexpected, fit almost everyone and mail flat, which makes them easy to send to remote teams.
 
 Not sure yet? Every order starts with a digital proof, so you can see your logo on the product before anything is made.
+
+## Guides to help you choose
+
+- [Promotional products people keep the longest](/guides/promotional-products-people-keep/)
+- [Are promotional products worth it?](/guides/are-promotional-products-worth-it/)
+- [All our guides](/guides/)

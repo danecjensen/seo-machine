@@ -33,3 +33,8 @@ After you approve the proof, your products are made and shipped to the address y
 - **Send your best artwork.** Vector files give the sharpest results, especially for embroidery and small details.
 - **Know your sizes.** For hats and socks, think about who will wear them and whether one size will fit everyone.
 - **Mix and match.** Ordering hats and totes for the same event? Put them in one request and we'll quote them together.
+
+## Guides for planning your order
+
+- [How to design a logo for embroidery](/guides/how-to-design-a-logo-for-embroidery/)
+- [How long it takes to make custom hats](/guides/how-long-does-it-take-to-make-custom-hats/)

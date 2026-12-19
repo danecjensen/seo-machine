@@ -44,3 +44,10 @@ Screen printing is the usual choice for tote bags: bold, durable and well suited
 ## Picking a size and color
 
 Natural canvas shows off a dark logo, while a colored bag with a light print makes a brand stand out. Think about what people will carry in it: a laptop and notebook at a conference, or groceries and a water bottle at a farmers market. A tote can also hold the rest of your swag, so it works as the packaging for a whole welcome kit or event bundle.
+
+## Guides for custom tote bags
+
+- [Canvas vs cotton tote bags](/guides/canvas-vs-cotton-tote-bags/)
+- [Custom tote bag ideas for events](/guides/custom-tote-bag-ideas-for-events/)
+- [Trade show giveaways people keep](/guides/trade-show-giveaways-people-keep/)
+- [Sustainable promotional products](/guides/sustainable-promotional-products/)

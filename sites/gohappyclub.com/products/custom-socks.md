@@ -46,3 +46,10 @@ Many custom socks are knit, which means your logo and colors are woven into the 
 ## Designing your socks
 
 Use your logo, a repeating pattern, your team colors or your mascot. Add a message on the sole or a design on the cuff. We'll send a mockup for you to approve before production starts.
+
+## Guides for custom socks
+
+- [Custom socks for a team](/guides/custom-socks-for-a-team/)
+- [School spirit wear ideas](/guides/school-spirit-wear-ideas/)
+- [New hire welcome kit ideas](/guides/new-hire-welcome-kit-ideas/)
+- [Employee appreciation gift ideas](/guides/employee-appreciation-gift-ideas/)

@@ -17,7 +17,9 @@ the loop uses Claude API tokens.
    come, compare the metric it named with its baseline, then write the result and keep, change
    or revert it.
 4. **Pick the next lever.** Take the top `ready` item in `backlog.md`. Skip anything marked
-   `needs Dane`. One lever per run, so each change can be measured on its own.
+   `needs Dane`. One lever per run, so each change can be measured on its own. If an earlier
+   loop pull request is still waiting to be merged, ship nothing new: measure, log and stop, so
+   pull requests don't pile up.
 5. **Ship it** as one pull request: build with `--strict`, run `npm test`, open the PR, and
    log it in `experiments.md` with the metric to watch, its baseline and a check date.
 6. **Re-rank the backlog** with what this run learned, and add new ideas at the bottom.

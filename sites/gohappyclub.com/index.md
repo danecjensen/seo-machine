@@ -30,3 +30,10 @@ Happy Club makes custom promotional products that people keep using long after t
 ## Why promotional wearables work
 
 Useful items stay in use. A hat goes to the ballgame, a tote goes to the grocery store, a blanket goes on the couch and socks go everywhere. Each time, your brand comes along. That's more impressions for the same budget than a giveaway that gets thrown away, and it tells people you cared enough to give them something good.
+
+## Guides
+
+- [Promotional products people keep the longest](/guides/promotional-products-people-keep/)
+- [Trade show giveaways people keep](/guides/trade-show-giveaways-people-keep/)
+- [New hire welcome kit ideas](/guides/new-hire-welcome-kit-ideas/)
+- [All our guides](/guides/)

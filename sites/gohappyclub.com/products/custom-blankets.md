@@ -44,3 +44,10 @@ A blanket has plenty of room, so you can go beyond a small logo: a full design, 
 ## Why blankets make memorable gifts
 
 Most promotional items are used for a moment. A blanket gets used every cold evening, and people tend to remember who gave it to them. That makes it a good choice when you want a gift that feels personal rather than promotional.
+
+## Guides for custom blankets
+
+- [Woven vs fleece blankets](/guides/woven-vs-fleece-blankets/)
+- [Client holiday gift ideas](/guides/client-holiday-gift-ideas/)
+- [What to put in a corporate gift box](/guides/what-to-put-in-a-corporate-gift-box/)
+- [Branded merch for nonprofits](/guides/branded-merch-for-nonprofits/)

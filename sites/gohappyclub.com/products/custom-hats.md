@@ -46,3 +46,11 @@ Embroidery is the most common way to add a logo to a hat, because it looks sharp
 ## Colors and sizing
 
 Pick a hat color that matches your brand, or mix colors across an order for different teams or departments. Most caps have an adjustable strap or snapback, so one size fits most adults.
+
+## Guides for custom hats
+
+- [Embroidered vs printed hats](/guides/embroidered-vs-printed-hats/)
+- [Dad hat vs baseball cap](/guides/dad-hat-vs-baseball-cap/)
+- [Trucker hat vs baseball cap](/guides/trucker-hat-vs-baseball-cap/)
+- [How to design a logo for embroidery](/guides/how-to-design-a-logo-for-embroidery/)
+- [How long it takes to make custom hats](/guides/how-long-does-it-take-to-make-custom-hats/)

@@ -6,6 +6,7 @@ Dane to approve in one tap.
 
 | Rank | Play | Site | Status | Why it can bring people |
 |---|---|---|---|---|
+| 0 | Trade show booth checklist and planner, the lead tool (Dane asked for it Dec 20) | gohappyclub.com | shipped Dec 20 | Covers everything a company needs to show itself off at a booth: signage, table covers, giveaways, gear. |
 | 1 | Swag quantity calculator, a free tool | gohappyclub.com | shipped Dec 20 | Event planners search for how much to order. Tools earn links that articles don't. |
 | 2 | Logo mockup previewer: upload a logo and see it on a cap, tote, sock and blanket, in the browser | both | gohappyclub.com shipped Dec 20; Banner Goods version ready, with its own look | The most useful thing a buyer can do before ordering, and people share it. Each site gets its own look. |
 | 3 | Merch table planner for bands and makers: shows, expected crowd, products, and what to bring | bannergoods.com | ready | Pairs with the band and events guides, and gives Banner Goods its own tool. |

@@ -36,5 +36,6 @@ Useful items stay in use. A hat goes to the ballgame, a tote goes to the grocery
 - [Promotional products people keep the longest](/guides/promotional-products-people-keep/)
 - [Trade show giveaways people keep](/guides/trade-show-giveaways-people-keep/)
 - [New hire welcome kit ideas](/guides/new-hire-welcome-kit-ideas/)
+- [Trade show booth checklist and planner](/tools/trade-show-booth-planner/)
 - [Swag quantity calculator](/tools/swag-quantity-calculator/)
 - [All our guides](/guides/)

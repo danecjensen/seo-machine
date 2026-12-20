@@ -12,3 +12,4 @@ the result on or after the check date, then keeps, changes or reverts the change
 | 5 | 2026-12-19 | bannergoods.com | Product, home, products and How it works pages link to their guides | #30 | Googlebot guide fetches | 0 | 2027-01-02 | |
 | 6 | 2026-12-20 | gohappyclub.com | Swag quantity calculator and a Tools section | #30 | Visits to /tools/; links to the tool; Bing and Google fetches of it | 0 | 2027-01-03 | |
 | 7 | 2026-12-20 | gohappyclub.com | Logo mockup generator | #30 | Visits to the tool; links to it | 0 | 2027-01-03 | |
+| 8 | 2026-12-20 | gohappyclub.com | Trade show booth checklist and planner, now the lead tool (Dane's pick) | #31 | Visits to the tool; links to it | 0 | 2027-01-03 | |

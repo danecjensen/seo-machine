@@ -12,8 +12,9 @@ sessions on Dane's subscription. Nothing in the loop uses Claude API tokens.
 2. **Ship one play.** Take the top `ready` play in `backlog.md` and build it. Think wider than
    another guide: tools and calculators people link to, embeddable widgets, statistic roundups
    bloggers cite, pages timed ahead of a season, "custom X for Y" pages for real audiences,
-   free templates to download. Build it, run `npm run build -- --strict` and `npm test`, and
-   open one pull request.
+   free templates to download. Build it, run `npm run build -- --strict` and `npm test`, open
+   one pull request, and merge it once every check passes. Dane said yes on Dec 20 to the loop
+   merging its own site changes. Then check the page live.
 3. **Prepare the outside half.** Most plays need someone to hear about them: a directory
    listing, a forum answer, a Pinterest pin, a pitch to a writer. Write those as a ready-to-send
    batch in `drafts/<date>-<play>.md`, so Dane can approve the whole batch in one tap. Never
@@ -24,16 +25,15 @@ sessions on Dane's subscription. Nothing in the loop uses Claude API tokens.
    connector and add a row to `metrics.md`. Skip it on other days.
 7. **Report** in two or three lines: what shipped, and what waits on Dane.
 
-If an earlier loop pull request is still waiting to be merged, the run still builds its play,
-but on top of that branch, so Dane only ever has one pull request to merge.
+If a check fails, fix it in the same pull request. Never merge with a failing check.
 
 ## What a run does on its own, and what waits
 
 | Step | Who |
 |---|---|
 | Build pages, tools, widgets and templates on the sites, open a pull request | the loop |
+| Merge a site-change pull request once every check passes | the loop (Dane's yes, Dec 20) |
 | Write draft posts, listings, pitches and forum answers into `drafts/` | the loop |
-| Merge a pull request | Dane, unless he says the loop may merge a kind of change |
 | Change product, price, checkout or theme pages beyond adding links | Dane's yes first |
 | Post anything public, contact anyone, list a site anywhere | Dane approves the draft batch |
 | Open an account, accept terms, pay for anything, run a giveaway | Dane |

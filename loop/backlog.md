@@ -7,7 +7,7 @@ Dane to approve in one tap.
 | Rank | Play | Site | Status | Why it can bring people |
 |---|---|---|---|---|
 | 1 | Swag quantity calculator, a free tool | gohappyclub.com | shipped Dec 20 | Event planners search for how much to order. Tools earn links that articles don't. |
-| 2 | Logo mockup previewer: upload a logo and see it on a cap, tote, sock and blanket, in the browser | both | ready | The most useful thing a buyer can do before ordering, and people share it. Each site gets its own look. |
+| 2 | Logo mockup previewer: upload a logo and see it on a cap, tote, sock and blanket, in the browser | both | gohappyclub.com shipped Dec 20; Banner Goods version ready, with its own look | The most useful thing a buyer can do before ordering, and people share it. Each site gets its own look. |
 | 3 | Merch table planner for bands and makers: shows, expected crowd, products, and what to bring | bannergoods.com | ready | Pairs with the band and events guides, and gives Banner Goods its own tool. |
 | 4 | Embed code for the calculators, with a link back to the site | both | ready | Event and HR blogs can put the tool on their own pages, which brings links and visitors. |
 | 5 | Promotional products statistics page: every verified figure with its source | gohappyclub.com | ready | Bloggers and writers link to statistic roundups. Only sourced numbers. |

@@ -211,11 +211,11 @@ After each build, every page's HTML is checked:
 
 ## The traffic loop
 
-`loop/` holds an open loop whose only job is more visitors from search and AI answers. Each run
-reads `loop/LOOP.md`, measures with `loop/measure.js` (run through the Cloudflare connector),
-logs the numbers in `loop/metrics.md`, checks open experiments in `loop/experiments.md`, ships
-the top ready lever from `loop/backlog.md` as one pull request, and re-ranks the backlog. Runs
-happen in Claude sessions on a subscription, with no API tokens.
+`loop/` holds an open loop whose only job is more visitors. Each run reads `loop/LOOP.md`, ships
+one traffic play from `loop/backlog.md` (a tool, a page, a template), writes any outside steps
+(listings, posts, pitches) as drafts in `loop/drafts/` for approval, and logs it in
+`loop/experiments.md`. Numbers get a weekly glance in `loop/metrics.md`. Runs happen in Claude
+sessions on a subscription, with no API tokens.
 
 ## The SEO engine
 

@@ -1,20 +1,27 @@
 # Backlog
 
-Ranked by expected traffic for the effort. A run takes the top `ready` item. `needs Dane` items
-wait for his yes and are brought to him as a short ask or a draft. Re-rank after every run.
+Creative traffic plays, ranked by how many people each could bring for the effort. A run takes
+the top `ready` play. Outside steps (posting, listing, pitching) are drafted into `drafts/` for
+Dane to approve in one tap.
 
-| Rank | Lever | Site | Status | Why |
+| Rank | Play | Site | Status | Why it can bring people |
 |---|---|---|---|---|
-| 1 | Turn on Cloudflare Web Analytics for both Pages projects | both | needs Dane | Today the loop can't tell people from bots or see referrers. A free, cookie-less beacon fixes that. It adds a script to every page, so it waits for his yes. |
-| 2 | Add both sites to Bing Webmaster Tools by importing them from Search Console | both | needs Dane | Bing also feeds DuckDuckGo, Yahoo and Copilot. Bing already crawls the guides through IndexNow, so this mostly adds a way to read clicks. Needs his Microsoft sign-in. |
-| 3 | Check Search Console for a manual action or old spam pages on gohappyclub.com | gohappyclub.com | needs Dane | Googlebot keeps asking for casino-spam URLs from the domain's previous owner. If Google flagged the domain, new pages won't rank until that is cleared. |
-| 4 | Next batch of guides from the Monday discover run (3 to 5 per site) | both | ready | More pages aimed at real questions. Briefs land in the weekly SEO workflow's artifact. |
-| 5 | Add the guide date (datePublished) and an Article type to guide structured data | both | ready | Helps search and AI answers show the guide as a dated article. Small theme change. |
-| 6 | A list of directories and supplier listings each shop could join | both | ready to draft | Links from other sites are what new domains lack most. Drafting the list is the loop's; joining each one opens an account, so that's Dane's. |
-| 7 | Pinterest pins for the guides (title, description, link) | both | ready to draft | Gift and merch ideas do well on Pinterest. Posting needs his account, so the loop drafts them. |
-| 8 | Answers to real questions on Reddit or Quora that link a guide | both | needs Dane | Public posts in his name, so drafts only, one community at a time. |
-| 9 | Refresh guides that get impressions but few clicks (new title and description) | both | blocked | Needs Search Console numbers first. |
-| 10 | Expand to the other shops (Zafu Studio, Make a Scene) | other | blocked | Their sites aren't in this repo yet. |
+| 1 | Swag quantity calculator, a free tool | gohappyclub.com | shipped Dec 20 | Event planners search for how much to order. Tools earn links that articles don't. |
+| 2 | Logo mockup previewer: upload a logo and see it on a cap, tote, sock and blanket, in the browser | both | ready | The most useful thing a buyer can do before ordering, and people share it. Each site gets its own look. |
+| 3 | Merch table planner for bands and makers: shows, expected crowd, products, and what to bring | bannergoods.com | ready | Pairs with the band and events guides, and gives Banner Goods its own tool. |
+| 4 | Embed code for the calculators, with a link back to the site | both | ready | Event and HR blogs can put the tool on their own pages, which brings links and visitors. |
+| 5 | Promotional products statistics page: every verified figure with its source | gohappyclub.com | ready | Bloggers and writers link to statistic roundups. Only sourced numbers. |
+| 6 | Seasonal pages published ahead: Valentine's staff gifts, graduation and spring sports, trade show season, back to school, holiday client gifts | both | ready | Search engines need weeks to rank a page, so each goes up six to eight weeks early. |
+| 7 | "Custom merch for" pages for real audiences: breweries, coffee shops, run clubs, golf outings, real estate teams, weddings (split between the two sites) | both | ready | Long searches with clear buyers. Each page needs ideas specific to that audience. |
+| 8 | Free downloads: a logo-prep checklist and blank product templates for designers | both | ready | Designers share templates, and each download page can rank. |
+| 9 | Launch batch: tool directories, maker communities and startup lists that accept free tools | both | draft for Dane | A new free tool is the easiest thing to get listed. Needs his accounts. |
+| 10 | Answers on Reddit, Quora and planner forums where people ask how much swag to order | both | draft for Dane | Real questions, linked to the calculator or a guide. Posts in his name. |
+| 11 | Pinterest boards for gift and merch ideas, one pin per guide | both | draft for Dane | Gift ideas travel on Pinterest. Needs his account. |
+| 12 | Pitches for writer requests on gift guides and event planning (Qwoted, Featured, Help a B2B Writer) | both | draft for Dane | A quote in an article is a strong link. Needs his accounts. |
+| 13 | Link swaps with suppliers and partners whose sites fit | both | draft for Dane | Needs his contacts and his say. |
+| 14 | A monthly giveaway page (a set of custom hats for one team) | both | needs Dane | People share giveaways, but entries, rules and the prize cost are his call. |
+| 15 | Turn on Cloudflare Web Analytics | both | needs Dane | Shows people apart from bots. Adds a script to every page. |
+| 16 | Bing Webmaster Tools, imported from Search Console | both | needs Dane | Needs his Microsoft sign-in. |
 
 Ruled out: Google Merchant Center free listings, because the shops quote each order and have no
 product prices or checkout, which listings require.

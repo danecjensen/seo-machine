@@ -33,3 +33,5 @@ Hats are close behind. The same study reports that 60% of people would wear prom
 Work from the traffic you expect at your booth, not the total attendance of the show, and decide up front who gets one. If you have samples or a demo, many teams hand the giveaway out at the end of the conversation rather than from a pile on the table.
 
 For more on what lasts, read [which promotional products people keep the longest](/guides/promotional-products-people-keep/).
+
+Not sure how many to order? The free [swag quantity calculator](/tools/swag-quantity-calculator/) works it out from your headcount.

@@ -1,0 +1,14 @@
+# Experiments
+
+Each shipped lever, the metric it should move, its baseline and when to check it. A run fills in
+the result on or after the check date, then keeps, changes or reverts the change.
+
+| # | Shipped | Site | Change | PR | Metric to watch | Baseline | Check on | Result |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-16 | gohappyclub.com | First 5 guides, then 8, then 6 (19 in all) | #25, #26, #27 | Googlebot guide fetches; search impressions | 0 guide fetches | 2027-01-02 | |
+| 2 | 2026-12-19 | gohappyclub.com | Product, home, products and How it works pages link to their guides | #28 | Googlebot guide fetches | 0 | 2027-01-02 | |
+| 3 | 2026-12-19 | gohappyclub.com, bannergoods.com | Both sites added to Search Console, sitemaps submitted (done by a separate task) | none | Googlebot guide fetches; indexed pages | 0 | 2027-01-02 | |
+| 4 | 2026-12-19 | bannergoods.com | 7 guides and a Guides section | #29 | Googlebot and Bingbot guide fetches | 0 / 6 | 2027-01-02 | |
+| 5 | 2026-12-19 | bannergoods.com | Product, home, products and How it works pages link to their guides | #30 | Googlebot guide fetches | 0 | 2027-01-02 | |
+| 6 | 2026-12-20 | gohappyclub.com | Swag quantity calculator and a Tools section | #30 | Visits to /tools/; links to the tool; Bing and Google fetches of it | 0 | 2027-01-03 | |
+| 7 | 2026-12-20 | gohappyclub.com | Logo mockup generator | #30 | Visits to the tool; links to it | 0 | 2027-01-03 | |

@@ -2,6 +2,7 @@
 title: "Free Logo Mockup Generator for Merch"
 heading: "Logo mockup generator"
 description: "A free logo mockup generator: upload your logo and see it on a cap, a tote bag, a sock and a blanket in seconds. Runs in your browser, no sign-up."
+date: 2026-12-20
 keyword: "logo mockup generator"
 lede: "Upload your logo and see it on a cap, a tote, a sock and a blanket. Nothing leaves your browser."
 faq:

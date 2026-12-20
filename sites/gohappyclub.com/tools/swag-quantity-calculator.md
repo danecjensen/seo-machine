@@ -2,6 +2,7 @@
 title: "Swag Quantity Calculator: How Much to Order"
 heading: "Swag quantity calculator"
 description: "A free swag quantity calculator: enter your headcount, how many will take one and your spares, and see how many hats, totes, socks or blankets to order."
+date: 2026-12-19
 keyword: "swag quantity calculator"
 lede: "Work out how many promotional products to order in a few seconds, then split the total across colors or designs."
 faq:

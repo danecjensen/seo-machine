@@ -6,7 +6,7 @@ Dane to approve in one tap.
 
 | Rank | Play | Site | Status | Why it can bring people |
 |---|---|---|---|---|
-| 0 | Trade show booth checklist and planner, the lead tool (Dane asked for it Dec 20) | gohappyclub.com | shipped Dec 20 | Covers everything a company needs to show itself off at a booth: signage, table covers, giveaways, gear. |
+| 0 | Trade show booth checklist and planner, the lead tool (Dane asked for it Dec 20) | gohappyclub.com | shipped Dec 20; logistics helper shipped Dec 21 (7 venues) | Covers everything a company needs to show itself off at a booth: signage, table covers, giveaways, gear. |
 | 1 | Swag quantity calculator, a free tool | gohappyclub.com | shipped Dec 20 | Event planners search for how much to order. Tools earn links that articles don't. |
 | 2 | Logo mockup previewer: upload a logo and see it on a cap, tote, sock and blanket, in the browser | both | gohappyclub.com shipped Dec 20; Banner Goods version ready, with its own look | The most useful thing a buyer can do before ordering, and people share it. Each site gets its own look. |
 | 3 | Merch table planner for bands and makers: shows, expected crowd, products, and what to bring | bannergoods.com | ready | Pairs with the band and events guides, and gives Banner Goods its own tool. |
@@ -23,6 +23,9 @@ Dane to approve in one tap.
 | 14 | A monthly giveaway page (a set of custom hats for one team) | both | needs Dane | People share giveaways, but entries, rules and the prize cost are his call. |
 | 15 | Turn on Cloudflare Web Analytics | both | needs Dane | Shows people apart from bots. Adds a script to every page. |
 | 16 | Bing Webmaster Tools, imported from Search Console | both | needs Dane | Needs his Microsoft sign-in. |
+
+| 17 | More venue cards (Anaheim, San Diego, Moscone, Dallas, Philadelphia, Boston), each from its own exhibitor page | gohappyclub.com | ready | Dane wants the planner to know who runs each venue. |
+| 18 | One page per convention center for exhibitors: who runs it, what it controls, deadlines, nearby print shops | gohappyclub.com | ready | Exhibitors search each venue by name before a show. Each page from official sources. |
 
 Ruled out: Google Merchant Center free listings, because the shops quote each order and have no
 product prices or checkout, which listings require.

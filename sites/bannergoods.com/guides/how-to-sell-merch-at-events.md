@@ -17,7 +17,7 @@ To sell merch at events, bring a few strong products rather than many, display t
 
 ## Bring a short, strong range
 
-Two to four products beat a crowded table. Pick items people can use right away or carry home easily. [Custom logo hats](/products/custom-hats/) are easy to try on, [printed tote bags](/products/custom-tote-bags/) carry everything else, and [logo socks](/products/custom-socks/) are a small, fun extra. Our guide on [how many hats to order for merch](/guides/how-many-hats-should-i-order-for-merch/) helps you size each one.
+Two to four products beat a crowded table. Pick items people can use right away or carry home easily. [Custom logo hats](/products/custom-hats/) are easy to try on, [printed tote bags](/products/custom-tote-bags/) carry everything else, and [logo socks](/products/custom-socks/) are a small, fun extra. Our guide on [how many hats to order for merch](/guides/how-many-hats-should-i-order-for-merch/) helps you size each one, and the free [merch table planner](/tools/merch-table-planner/) estimates how much to bring to a run of shows.
 
 ## Show it off
 

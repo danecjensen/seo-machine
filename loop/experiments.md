@@ -14,3 +14,4 @@ the result on or after the check date, then keeps, changes or reverts the change
 | 7 | 2026-12-20 | gohappyclub.com | Logo mockup generator | #30 | Visits to the tool; links to it | 0 | 2027-01-03 | |
 | 8 | 2026-12-20 | gohappyclub.com | Trade show booth checklist and planner, now the lead tool (Dane's pick) | #31 | Visits to the tool; links to it | 0 | 2027-01-03 | |
 | 9 | 2026-12-21 | gohappyclub.com | Booth planner grows into a logistics helper: deadline timeline, 7 venue cards from official pages, who runs what, shipping, labor, who can help (Dane's ask) | #32 | Visits to the planner; links to it | 0 | 2027-01-04 | |
+| 10 | 2026-12-21 | bannergoods.com | Merch table planner (how much to bring to a run of shows, packing checklist) and a Tools section | #34 | Visits to /tools/; links to the tool | 0 | 2027-01-04 | |

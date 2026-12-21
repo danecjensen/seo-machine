@@ -37,4 +37,4 @@ A woven [custom blanket](/products/custom-blankets/) can carry full album art, a
 - **Offer a bundle:** a tote with socks inside, or a hat and a tote.
 - **Keep the art bold:** see [how to choose merch colors for your brand](/guides/how-to-choose-merch-colors-for-your-brand/).
 
-Our guides on [how to sell merch at events](/guides/how-to-sell-merch-at-events/) and [how many hats to order for merch](/guides/how-many-hats-should-i-order-for-merch/) help you plan the table. When you're ready, [start a project](/signup/).
+Our guides on [how to sell merch at events](/guides/how-to-sell-merch-at-events/) and [how many hats to order for merch](/guides/how-many-hats-should-i-order-for-merch/) help you plan the table, and the free [merch table planner](/tools/merch-table-planner/) estimates how much to bring on tour. When you're ready, [start a project](/signup/).

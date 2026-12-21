@@ -48,3 +48,4 @@ Our approach hasn't changed much since the first order: choose products people k
 - [Merch ideas for a small business](/guides/merch-ideas-for-a-small-business/)
 - [How to sell merch at events](/guides/how-to-sell-merch-at-events/)
 - [All our guides](/guides/)
+- [Merch table planner](/tools/merch-table-planner/): how much to bring to your shows, and a packing checklist

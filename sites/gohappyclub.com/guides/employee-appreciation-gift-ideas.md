@@ -38,6 +38,6 @@ A tote filled with a hat, socks and a snack makes a simple appreciation kit. Our
 
 - **Ask sizes and colors** where it matters, or pick items that fit everyone.
 - **Plan around remote staff.** Flat, light items like socks and hats are easy to mail.
-- **Start early** for a fixed date, since custom gear is made to order.
+- **Start early** for a fixed date, since custom gear is made to order. For February, see [Valentine's Day gifts for employees](/guides/valentines-day-gifts-for-employees/).
 
 [Sign up](/signup/) to get ideas and a quote for your team.

@@ -25,6 +25,7 @@ Dane to approve in one tap.
 | 16 | Bing Webmaster Tools, imported from Search Console | both | needs Dane | Needs his Microsoft sign-in. |
 
 | 17 | More venue cards (Anaheim, San Diego, Moscone, Dallas, Philadelphia, Boston), each from its own exhibitor page | gohappyclub.com | ready | Dane wants the planner to know who runs each venue. |
+| 19 | Merch color checker: logo color vs product colors, ranked by contrast | bannergoods.com | shipped Dec 23 | Gives Banner Goods a second tool of its own, tied to its colors guide. Not a copy of the Go Happy Club mockup tool. |
 | 18 | One page per convention center for exhibitors: who runs it, what it controls, deadlines, nearby print shops | gohappyclub.com | ready | Exhibitors search each venue by name before a show. Each page from official sources. |
 
 Ruled out: Google Merchant Center free listings, because the shops quote each order and have no

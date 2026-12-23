@@ -21,7 +21,7 @@ Your logo should look like your logo. Have your brand's color codes handy when y
 
 ## Make the logo contrast with the product
 
-A dark logo disappears on a dark hat, and a pale logo vanishes on a natural tote. Put light logos on dark products and dark logos on light ones. A natural canvas bag shows off a dark logo, while a colored bag with a light print stands out in a crowd.
+A dark logo disappears on a dark hat, and a pale logo vanishes on a natural tote. Put light logos on dark products and dark logos on light ones. A natural canvas bag shows off a dark logo, while a colored bag with a light print stands out in a crowd. The free [merch color checker](/tools/merch-color-checker/) ranks common product colors against your logo color.
 
 ## Pick products people will wear
 

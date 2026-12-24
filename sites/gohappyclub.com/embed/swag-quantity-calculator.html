@@ -1,0 +1,64 @@
+---
+layout: false
+permalink: /embed/swag-quantity-calculator/
+noindex: true
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://gohappyclub.com/tools/swag-quantity-calculator/">
+<title>Swag quantity calculator</title>
+<meta name="description" content="A free swag quantity calculator from Happy Club: enter your headcount, share who take one and spares to see how many promotional products to order.">
+<style>
+body{margin:0;padding:1rem;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1f2937;background:#fff}
+h1{font-size:1.15rem;margin:0 0 .75rem}
+label{font-weight:600;font-size:.95rem}
+input[type=number]{width:7rem;padding:.35rem .45rem;border:1px solid #cbd5e1;border-radius:.35rem;font:inherit}
+.row{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.row p{margin:.25rem 0}
+fieldset{border:1px solid #cbd5e1;border-radius:.4rem;margin:.5rem 0}
+fieldset label{font-weight:400;margin-right:.9rem}
+.out{margin:.75rem 0;padding:.75rem 1rem;border-radius:.5rem;background:#fff4ec}
+.out ul{margin:.25rem 0 0;padding-left:1.2rem}
+.by{font-size:.85rem;color:#4b5563}
+.by a{color:#c2410c}
+</style>
+</head>
+<body>
+<h1>How much swag should you order?</h1>
+<form id="f" onsubmit="return false">
+  <div class="row">
+    <p><label for="people">People you expect</label><br><input id="people" type="number" min="1" step="1" value="100" inputmode="numeric"></p>
+    <p><label for="take">Share who take one (%)</label><br><input id="take" type="number" min="1" max="100" step="1" value="100" inputmode="numeric"></p>
+    <p><label for="spares">Spares (%)</label><br><input id="spares" type="number" min="0" max="100" step="1" value="5" inputmode="numeric"></p>
+    <p><label for="splits">Colors or designs</label><br><input id="splits" type="number" min="1" max="12" step="1" value="1" inputmode="numeric"></p>
+  </div>
+  <fieldset><legend>Products</legend>
+    <label><input type="checkbox" name="product" value="Hats" checked> Hats</label>
+    <label><input type="checkbox" name="product" value="Tote bags" checked> Tote bags</label>
+    <label><input type="checkbox" name="product" value="Socks"> Socks</label>
+    <label><input type="checkbox" name="product" value="Blankets"> Blankets</label>
+  </fieldset>
+</form>
+<div id="out" class="out" aria-live="polite"></div>
+<p class="by">Swag quantity calculator by <a href="/tools/swag-quantity-calculator/" target="_blank">Happy Club</a>. Runs in your browser; nothing you type is sent anywhere.</p>
+<script>
+(function(){
+  var f=document.getElementById("f"),out=document.getElementById("out");
+  function num(id,min,max){var v=parseFloat(document.getElementById(id).value);if(isNaN(v))v=min;return Math.min(Math.max(v,min),max);}
+  function render(){
+    var people=Math.round(num("people",1,1000000)),take=num("take",1,100)/100,spares=num("spares",0,100)/100,splits=Math.round(num("splits",1,12));
+    var each=Math.ceil(people*take*(1+spares)),per=Math.ceil(each/splits);
+    var picked=Array.prototype.filter.call(f.querySelectorAll("input[name=product]"),function(b){return b.checked;});
+    if(!picked.length){out.textContent="Pick at least one product.";return;}
+    out.innerHTML="<p>Order about <strong>"+each+"</strong> of each product:</p><ul>"+picked.map(function(b){return "<li><strong>"+b.value+":</strong> "+each+(splits>1?" ("+per+" in each of "+splits+" colors or designs)":"")+"</li>";}).join("")+"</ul>";
+  }
+  f.addEventListener("input",render);render();
+})();
+</script>
+</body>
+</html>

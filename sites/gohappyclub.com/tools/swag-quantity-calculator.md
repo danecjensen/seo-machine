@@ -10,6 +10,8 @@ faq:
     a: "Start with the number of people you expect, multiply by the share who will take one, add a few spares for late additions, and round up. The calculator on this page does the math and splits the total across colors or designs."
   - q: "Should I order extra promotional products?"
     a: "A few spares usually cost less than a second small order. How many depends on how sure your headcount is, so set the spares to what feels safe for your event."
+  - q: "Can I put the swag calculator on my own website?"
+    a: "Yes. Copy the embed code on this page into your site's HTML. The calculator shows in a frame with a small link back to Happy Club, and it sends nothing anywhere."
   - q: "Does the calculator save or send my numbers?"
     a: "No. It runs in your browser, and nothing you type is sent anywhere."
 ---
@@ -76,6 +78,12 @@ It multiplies the people you expect by the share who will take one, adds your sp
 ## Sizes
 
 Most caps adjust to fit most adults, and socks fit almost everyone, so you rarely need a size breakdown for either. Read [custom hats](/products/custom-hats/) and [custom socks](/products/custom-socks/) for the styles.
+
+## Put this calculator on your site
+
+Event planners, HR teams and bloggers can show this calculator on their own pages for free. Copy the code below into your page's HTML. It shows the calculator in a frame with a small link back to this page, and it sends nothing anywhere.
+
+<textarea readonly aria-label="Embed code for the swag quantity calculator" rows="4" style="width:100%;max-width:40rem;font-family:monospace;font-size:.85rem" onclick="this.select()">&lt;iframe src="https://gohappyclub.com/embed/swag-quantity-calculator/" title="Swag quantity calculator" width="100%" height="520" style="border:1px solid #e5e7eb;border-radius:8px;max-width:640px" loading="lazy"&gt;&lt;/iframe&gt;</textarea>
 
 ## Next steps
 

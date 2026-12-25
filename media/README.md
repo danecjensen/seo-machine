@@ -14,7 +14,8 @@ site uses. It's a Cloudflare Worker (`seo-machine-media`) in front of one R2 buc
 
 ## Using it
 
-Open the library's address and sign in with the password. Then, like Dropbox:
+Open the library's address and sign in with your email: Cloudflare sends a one-time code to your
+inbox. Then, like Dropbox:
 
 - **Upload:** drag files or whole folders onto the page, use the Upload button, or paste an image.
 - **Browse:** pick a site in the sidebar, click into folders, and use the breadcrumb to go back up.
@@ -41,12 +42,20 @@ Files are cached at the edge for a day. Uploads go up to 100 MB each on the Work
    method; the first 10 GB of storage each month is free.
 2. Claude then creates the `seo-machine-media` bucket, a folder for each site and `shared/`, and
    deploys the Worker.
-3. **Set the password yourself:** Workers & Pages > seo-machine-media > Settings > Variables and
-   Secrets > Add, type Secret, name `ADMIN_PASSWORD`. Until it's set, the library stays locked.
+3. **Turn on Cloudflare Zero Trust** (free plan) in the dashboard, once. That's the one step that
+   has to happen in the dashboard.
+4. Claude then sets up Cloudflare Access in front of the library: sign-in by one-time email code,
+   for Dane's email only, with the public `/f/` links left open for the sites.
 
 ## How sign-in works
 
-The password lives only in the Worker secret. Signing in sets a cookie that lasts 30 days
-(HttpOnly, Secure, SameSite=Strict), signed with the password, so changing the password signs
-every browser out. `tests/media.test.mjs` covers sign-in, uploads, public and private serving,
+Cloudflare Access checks your email code before a request reaches the library. The Worker then
+checks Access's signed token itself (RS256, against the team's published keys, the app's audience
+tag and `ACCESS_EMAILS`), so a request that skips Access still can't get in. Its settings are the
+Worker variables `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD` and `ACCESS_EMAILS`. Sign out ends the Access
+session too.
+
+A password (Worker secret `ADMIN_PASSWORD`) still works as a fallback if one is ever set: its
+cookie lasts 30 days (HttpOnly, Secure, SameSite=Strict) and changing it signs every browser out.
+`tests/media.test.mjs` covers Access and password sign-in, uploads, public and private serving,
 renames, moves and deletes.

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import worker, { validKey, typeOf } from "../media/worker.js";
+import worker, { validKey, typeOf, accessUser, resetAccessCache } from "../media/worker.js";
 
 // A small in-memory stand-in for an R2 bucket.
 class Bucket {
@@ -43,7 +43,7 @@ test("media library: the library and its API need the password", async () => {
   const h = await signedIn(env);
   assert.match(await (await worker.fetch(new Request(BASE + "/", { headers: h }), env)).text(), /id="up"/);
   const locked = await (await worker.fetch(new Request(BASE + "/"), { BUCKET: env.BUCKET })).text();
-  assert.match(locked, /ADMIN_PASSWORD/);
+  assert.match(locked, /email sign-in/);
 });
 
 test("media library: upload, list, serve, rename and delete", async () => {
@@ -82,4 +82,72 @@ test("media library: unsafe keys are refused", () => {
   assert.equal(validKey("/root.png"), false);
   assert.equal(validKey("bannergoods.com/hats/blue.jpg"), true);
   assert.equal(typeOf("x.WEBP"), "image/webp");
+});
+
+// ---------- Cloudflare Access sign-in ----------
+
+const TEAM = "example-team.cloudflareaccess.com";
+const AUD = "test-aud-tag";
+const b64url = (bytes) => Buffer.from(bytes).toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+
+async function accessSetup() {
+  const pair = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
+  const jwk = { ...(await crypto.subtle.exportKey("jwk", pair.publicKey)), kid: "k1", alg: "RS256" };
+  const sign = async (claims, kid = "k1") => {
+    const head = b64url(new TextEncoder().encode(JSON.stringify({ alg: "RS256", kid, typ: "JWT" })));
+    const body = b64url(new TextEncoder().encode(JSON.stringify(claims)));
+    const sig = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", pair.privateKey, new TextEncoder().encode(head + "." + body));
+    return head + "." + body + "." + b64url(new Uint8Array(sig));
+  };
+  const fetcher = async (url) => {
+    assert.equal(url, `https://${TEAM}/cdn-cgi/access/certs`);
+    return new Response(JSON.stringify({ keys: [jwk] }));
+  };
+  const now = Math.floor(Date.now() / 1000);
+  const good = { aud: [AUD], iss: `https://${TEAM}`, email: "owner@example.com", exp: now + 600, iat: now };
+  return { sign, fetcher, good };
+}
+
+test("Access: a valid token for the right app and email opens the library", async () => {
+  resetAccessCache();
+  const { sign, fetcher, good } = await accessSetup();
+  const env = { BUCKET: new Bucket(), ACCESS_TEAM_DOMAIN: TEAM, ACCESS_AUD: AUD, ACCESS_EMAILS: "Owner@example.com" };
+  const req = (t, viaCookie) => new Request(BASE + "/", { headers: viaCookie ? { cookie: "CF_Authorization=" + t } : { "cf-access-jwt-assertion": t } });
+  assert.equal(await accessUser(req(await sign(good)), env, fetcher), "owner@example.com");
+  assert.equal(await accessUser(req(await sign(good), true), env, fetcher), "owner@example.com");
+  assert.equal(await accessUser(req(await sign({ ...good, aud: ["other-app"] })), env, fetcher), "");
+  assert.equal(await accessUser(req(await sign({ ...good, iss: "https://evil.cloudflareaccess.com" })), env, fetcher), "");
+  assert.equal(await accessUser(req(await sign({ ...good, exp: good.iat - 10 })), env, fetcher), "");
+  assert.equal(await accessUser(req(await sign({ ...good, email: "someone@else.com" })), env, fetcher), "");
+  assert.equal(await accessUser(req(await sign(good, "unknown-kid")), env, fetcher), "");
+  const t = await sign(good);
+  const tampered = t.split(".");
+  tampered[1] = b64url(new TextEncoder().encode(JSON.stringify({ ...good, email: "owner@example.com", exp: good.exp + 99999 })));
+  assert.equal(await accessUser(req(tampered.join(".")), env, fetcher), "");
+  assert.equal(await accessUser(new Request(BASE + "/"), env, fetcher), "");
+  assert.equal(await accessUser(req(t), { BUCKET: env.BUCKET }, fetcher), "", "no Access config means no Access sign-in");
+});
+
+test("Access: the full app and API open with a valid token, public files stay open", async () => {
+  resetAccessCache();
+  const { sign, fetcher, good } = await accessSetup();
+  const env = { BUCKET: new Bucket(), ACCESS_TEAM_DOMAIN: TEAM, ACCESS_AUD: AUD };
+  await env.BUCKET.put("shared/a.png", "x", { httpMetadata: { contentType: "image/png" } });
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = fetcher;
+  try {
+    const token = await sign(good);
+    const page = await (await worker.fetch(new Request(BASE + "/", { headers: { "cf-access-jwt-assertion": token } }), env)).text();
+    assert.doesNotMatch(page, /type="password"/);
+    const list = await worker.fetch(new Request(BASE + "/api/list?prefix=shared/", { headers: { "cf-access-jwt-assertion": token } }), env);
+    assert.equal(list.status, 200);
+    assert.equal(list.headers.get("content-type"), "application/json");
+    assert.equal((await worker.fetch(new Request(BASE + "/api/list?prefix=shared/"), env)).status, 401);
+    const file = await worker.fetch(new Request(BASE + "/f/shared/a.png"), env);
+    assert.equal(file.status, 200);
+    const out = await (await worker.fetch(new Request(BASE + "/api/logout", { method: "POST", headers: { "cf-access-jwt-assertion": token } }), env)).json();
+    assert.equal(out.access, true);
+  } finally {
+    globalThis.fetch = realFetch;
+  }
 });

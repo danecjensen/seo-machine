@@ -14,7 +14,7 @@ import path from "node:path";
 import { loadConfig } from "../lib/site.mjs";
 import {
   TARGETS_FILE, appendTargets, brief, briefMarkdown, coverage, expandSeeds, loadTargets, newIdeas,
-  parseFrontMatter, parseSuggest, reportMarkdown, sitePages, suggestUrl, validateTargets, words,
+  parseSuggest, reportMarkdown, sitePages, suggestUrl, validateTargets, words,
 } from "../lib/seo-engine.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");

@@ -11,8 +11,12 @@
 //   https://media.<domain>/<path>                  that site's folder, then shared/ (custom domain, optional)
 //
 // The library (upload, browse, rename, move, delete): https://<worker host>/
-// It asks for the password stored in the Worker secret ADMIN_PASSWORD, which Dane sets himself
-// in the Cloudflare dashboard. Until that secret exists, the library stays locked.
+// Sign-in: Cloudflare Access (email one-time code) sits in front of the library. The Worker
+// checks the Access token itself, using the variables ACCESS_TEAM_DOMAIN (e.g.
+// "danecjensen.cloudflareaccess.com") and ACCESS_AUD (the Access application's audience tag).
+// ACCESS_EMAILS, if set, is a comma list of the only emails allowed in.
+// Fallback: the password in the Worker secret ADMIN_PASSWORD, if Dane ever sets one.
+// With neither configured, the library stays locked. Public /f/ links never need sign-in.
 
 const SESSION_DAYS = 30;
 const PRIVATE = "_private/";
@@ -48,7 +52,7 @@ export async function handle(request, env) {
   if (path === "/robots.txt") return new Response("User-agent: *\nDisallow: /\nAllow: /f/\n", { headers: { "content-type": "text/plain" } });
 
   if (path === "/api/login" && request.method === "POST") return login(request, env);
-  if (path === "/api/logout" && request.method === "POST") return new Response(null, { status: 204, headers: { "set-cookie": cookie("", 0) } });
+  if (path === "/api/logout" && request.method === "POST") return json({ access: Boolean(accessToken(request)) }, 200, { "set-cookie": cookie("", 0) });
 
   const authed = await isAuthed(request, env);
   if (path.startsWith("/api/")) {
@@ -207,12 +211,77 @@ async function login(request, env) {
 }
 
 async function isAuthed(request, env) {
+  if (await accessUser(request, env)) return true;
   if (!env.ADMIN_PASSWORD) return false;
   const raw = (request.headers.get("cookie") || "").split(/;\s*/).find((c) => c.startsWith("sm_media="));
   if (!raw) return false;
   const [exp, sig] = raw.slice("sm_media=".length).split(".");
   if (!exp || !sig || Number(exp) < Date.now()) return false;
   return safeEqual(sig, await hmac(exp, env.ADMIN_PASSWORD));
+}
+
+// ---------- Cloudflare Access ----------
+
+let jwksCache = { at: 0, team: "", keys: [] };
+
+export function accessToken(request) {
+  const header = request.headers.get("cf-access-jwt-assertion");
+  if (header) return header;
+  const raw = (request.headers.get("cookie") || "").split(/;\s*/).find((c) => c.startsWith("CF_Authorization="));
+  return raw ? raw.slice("CF_Authorization=".length) : "";
+}
+
+function b64urlBytes(s) {
+  const b = atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4));
+  const out = new Uint8Array(b.length);
+  for (let i = 0; i < b.length; i++) out[i] = b.charCodeAt(i);
+  return out;
+}
+
+async function accessKeys(env, fetcher) {
+  const team = String(env.ACCESS_TEAM_DOMAIN).replace(/^https?:\/\//, "").replace(/\/+$/, "");
+  if (jwksCache.team === team && Date.now() - jwksCache.at < 3600_000 && jwksCache.keys.length) return jwksCache.keys;
+  const r = await (fetcher || fetch)(`https://${team}/cdn-cgi/access/certs`);
+  if (!r.ok) return [];
+  const j = await r.json();
+  jwksCache = { at: Date.now(), team, keys: j.keys || [] };
+  return jwksCache.keys;
+}
+
+// Returns the signed-in email when the request carries a valid Access token for this app, else "".
+export async function accessUser(request, env, fetcher) {
+  if (!env.ACCESS_TEAM_DOMAIN || !env.ACCESS_AUD) return "";
+  const token = accessToken(request);
+  const parts = token.split(".");
+  if (parts.length !== 3) return "";
+  try {
+    const head = JSON.parse(new TextDecoder().decode(b64urlBytes(parts[0])));
+    const claims = JSON.parse(new TextDecoder().decode(b64urlBytes(parts[1])));
+    if (head.alg !== "RS256") return "";
+    const team = String(env.ACCESS_TEAM_DOMAIN).replace(/^https?:\/\//, "").replace(/\/+$/, "");
+    const aud = Array.isArray(claims.aud) ? claims.aud : [claims.aud];
+    if (!aud.includes(env.ACCESS_AUD)) return "";
+    if (claims.iss !== `https://${team}`) return "";
+    const now = Math.floor(Date.now() / 1000);
+    if (!claims.exp || claims.exp < now || (claims.nbf && claims.nbf > now + 60)) return "";
+    const email = String(claims.email || "").toLowerCase();
+    if (!email) return "";
+    if (env.ACCESS_EMAILS) {
+      const allowed = String(env.ACCESS_EMAILS).toLowerCase().split(",").map((e) => e.trim()).filter(Boolean);
+      if (!allowed.includes(email)) return "";
+    }
+    const jwk = (await accessKeys(env, fetcher)).find((k) => k.kid === head.kid);
+    if (!jwk) return "";
+    const key = await crypto.subtle.importKey("jwk", jwk, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
+    const ok = await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64urlBytes(parts[2]), new TextEncoder().encode(parts[0] + "." + parts[1]));
+    return ok ? email : "";
+  } catch {
+    return "";
+  }
+}
+
+export function resetAccessCache() {
+  jwksCache = { at: 0, team: "", keys: [] };
 }
 
 function cookie(value, maxAge) {
@@ -265,7 +334,7 @@ input{width:100%;padding:.75rem .85rem;border:1px solid #d6d1cd;border-radius:8p
 button{margin-top:.9rem;width:100%;padding:.75rem;border:0;border-radius:8px;background:#0061fe;color:#fff;font:600 15px/1 inherit;cursor:pointer}button:hover{background:#0057e5}
 .err{color:#c4221f;margin-top:.75rem;min-height:1.3em;font-size:.9rem}
 </style></head><body><form class="card" id="f"><div class="logo">SM</div><h1>Media library</h1>
-${ready ? `<p>Images, video and files for every SEO Machine site.</p><label for="pw" style="font-weight:600;font-size:.9rem">Password</label><input id="pw" type="password" autocomplete="current-password" autofocus required><button>Open library</button><div class="err" id="e" role="alert"></div>` : `<p>The library is locked until its password is set. In the Cloudflare dashboard, open Workers &amp; Pages, then seo-machine-media, Settings, Variables and Secrets, and add a secret named ADMIN_PASSWORD.</p>`}
+${ready ? `<p>Images, video and files for every SEO Machine site.</p><label for="pw" style="font-weight:600;font-size:.9rem">Password</label><input id="pw" type="password" autocomplete="current-password" autofocus required><button>Open library</button><div class="err" id="e" role="alert"></div>` : `<p>The library is locked. It opens with email sign-in once Cloudflare Access is set up in front of it.</p>`}
 </form><script>
 var f=document.getElementById('f'),e=document.getElementById('e');
 f.addEventListener('submit',async function(ev){ev.preventDefault();e.textContent='';var r=await fetch('/api/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({password:document.getElementById('pw').value})});if(r.ok)location.reload();else{var j=await r.json().catch(function(){return{}});e.textContent=j.error||'Something went wrong.';}});
@@ -463,7 +532,7 @@ $('vl').onclick=function(){state.view='list';localStorage.setItem('sm-view','lis
 $('sdl').onclick=function(){download([...state.sel])};$('smv').onclick=function(){move([...state.sel])};$('sdel').onclick=function(){del([...state.sel])};$('sclr').onclick=function(){state.sel.clear();render()};
 $('pvx').onclick=function(){$('pv').classList.remove('show');$('pvbody').innerHTML=''};$('pvcopy').onclick=function(){navigator.clipboard.writeText($('pvurl').value).then(function(){toast('Link copied')})};
 $('upx').onclick=function(){$('ups').classList.remove('show');$('uplist').innerHTML=''};
-$('out').onclick=async function(){await fetch('/api/logout',{method:'POST'});location.reload()};
+$('out').onclick=async function(){var r=await fetch('/api/logout',{method:'POST'});var j=await r.json().catch(function(){return{}});if(j.access)location.href='/cdn-cgi/access/logout';else location.reload()};
 var qt;$('q').addEventListener('input',function(){clearTimeout(qt);var v=this.value.trim();qt=setTimeout(async function(){if(!v){load(state.prefix);return}state.search=v;var j=await call('/api/search?q='+encodeURIComponent(v));state.folders=[];state.files=j.files;state.sel.clear();render()},250)});
 addEventListener('keydown',function(e){if(e.key==='Escape'){$('pv').classList.remove('show');$('menu').classList.remove('show');$('pvbody').innerHTML=''}if((e.key==='Delete'||e.key==='Backspace')&&state.sel.size&&!/input|textarea/i.test(document.activeElement.tagName))del([...state.sel])});
 load(decodeURIComponent((location.hash||'#/').slice(2)));

@@ -13,7 +13,7 @@ Dane to approve in one tap.
 | 4 | Embed code for the calculators, with a link back to the site | both | swag calculator embed shipped Dec 24 (gohappyclub.com); others ready | Event and HR blogs can put the tool on their own pages, which brings links and visitors. |
 | 5 | Promotional products statistics page: every verified figure with its source | gohappyclub.com | ready | Bloggers and writers link to statistic roundups. Only sourced numbers. |
 | 6 | Seasonal pages published ahead: Valentine's staff gifts, graduation and spring sports, trade show season, back to school, holiday client gifts | both | Valentine's staff gifts shipped Dec 22 (gohappyclub.com); rest ready | Search engines need weeks to rank a page, so each goes up six to eight weeks early. |
-| 7 | "Custom merch for" pages for real audiences: breweries, coffee shops, run clubs, golf outings, real estate teams, weddings (split between the two sites) | both | ready | Long searches with clear buyers. Each page needs ideas specific to that audience. |
+| 7 | "Custom merch for" pages for real audiences: breweries, coffee shops, run clubs, golf outings, real estate teams, weddings (split between the two sites) | both | breweries shipped Dec 25 (bannergoods.com); rest ready | Long searches with clear buyers. Each page needs ideas specific to that audience. |
 | 8 | Free downloads: a logo-prep checklist and blank product templates for designers | both | ready | Designers share templates, and each download page can rank. |
 | 9 | Launch batch: tool directories, maker communities and startup lists that accept free tools | both | draft for Dane | A new free tool is the easiest thing to get listed. Needs his accounts. |
 | 10 | Answers on Reddit, Quora and planner forums where people ask how much swag to order | both | draft for Dane | Real questions, linked to the calculator or a guide. Posts in his name. |
@@ -30,3 +30,4 @@ Dane to approve in one tap.
 
 Ruled out: Google Merchant Center free listings, because the shops quote each order and have no
 product prices or checkout, which listings require.
+| 20 | Find why the Banner Goods home page sometimes misses the speed budget (total blocking time just over 200 ms on Dec 17, 21 and 24) | bannergoods.com | ready | A flaky check holds up every release; fixing it keeps the loop shipping daily. |

@@ -18,3 +18,4 @@ the result on or after the check date, then keeps, changes or reverts the change
 | 11 | 2026-12-22 | gohappyclub.com | Seasonal page, published about 7 weeks ahead: Valentine's Day gifts for employees | #35 | Googlebot fetch of the page; search impressions for it by Feb 14 | 0 | 2027-01-12 | |
 | 12 | 2026-12-23 | bannergoods.com | Merch color checker (logo color ranked against 12 product colors by contrast) | #36 | Visits to the tool; links to it | 0 | 2027-01-06 | |
 | 13 | 2026-12-24 | gohappyclub.com | Embed code for the swag quantity calculator (iframe page at /embed/, link back), /embed/* allowed in frames | #37 | Sites linking to the calculator; requests to /embed/ from other sites | 0 | 2027-01-07 | |
+| 14 | 2026-12-25 | bannergoods.com | Audience page: brewery merch ideas, linked to the merch table planner and color checker | #38 | Googlebot fetch of the page; search impressions | 0 | 2027-01-08 | |

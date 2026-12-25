@@ -25,7 +25,7 @@ A [printed tote bag](/products/custom-tote-bags/) can replace your shopping bags
 
 ## Merch your regulars will buy
 
-A neighborhood cafe, gym, bookshop or brewery has fans who want to wear the logo. A hat or tote by the register can turn that loyalty into sales. Our guide on [how to sell merch at events](/guides/how-to-sell-merch-at-events/) has tips that work at a counter too.
+A neighborhood cafe, gym, bookshop or [brewery](/guides/brewery-merch-ideas/) has fans who want to wear the logo. A hat or tote by the register can turn that loyalty into sales. Our guide on [how to sell merch at events](/guides/how-to-sell-merch-at-events/) has tips that work at a counter too.
 
 ## Socks as a thank-you
 

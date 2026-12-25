@@ -307,6 +307,35 @@ structural changes (a different header, a new hero), put files in the site's own
 `_includes/`; they replace the theme's for that site only. The import warns about color pairs under 4.5:1
 contrast and heavy fonts, the two things a design most often costs in Lighthouse.
 
+## Shopify products
+
+Any site can show products from a Shopify store and send buyers to Shopify's checkout, while the
+site itself stays on Cloudflare. It's off until the site's `_config.yml` has a `shopify:` block:
+
+```yaml
+shopify:
+  store: your-store.myshopify.com   # Shopify admin > Settings > Domains
+  storefront_token: ""               # public token from Shopify's Headless channel (optional)
+```
+
+Then put products on any page:
+
+```liquid
+{% shopify_products "canvas-tote, dad-hat" %}
+{% shopify_collection "frontpage" 8 %}
+```
+
+Products are fetched from the Storefront API at build time, so each card's photo, name, price
+and options are in the page's HTML, with Product structured data for search engines and AI
+assistants. The Buy now button creates a Shopify cart in the browser and opens Shopify's checkout.
+Prices and stock update on the next deploy. If Shopify can't be reached during a build, the
+products are left out and the build carries on with a warning. Several sites can share one store,
+each showing its own products or collections.
+
+To connect a store: create it, add the products, install the free Headless channel, create a
+storefront, and copy its public access token and the store's myshopify.com address into the site's
+`_config.yml`. The public token is meant to be visible in the browser; never paste the private one.
+
 ## Lighthouse
 
 The Lighthouse checks run against `dist/<domain>/`, using the pages in each site's sitemap.

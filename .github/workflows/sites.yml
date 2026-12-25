@@ -5,6 +5,9 @@
 # Deploys need two repository secrets: CLOUDFLARE_API_TOKEN (Account > Cloudflare Pages > Edit)
 # and CLOUDFLARE_ACCOUNT_ID. Without them everything else still runs and the deploy step is skipped.
 # Pushes to main deploy to production; pull requests from this repo get a preview URL.
+# Pull requests build and check only the sites they change (every site when shared code such as
+# theme/, lib/, scripts/ or this file changes; none for loop/, docs/, media/ or tests/ alone; see
+# lib/changed-sites.mjs). Pushes to main and manual runs always build every site.
 name: sites
 
 on:
@@ -16,23 +19,41 @@ on:
 permissions:
   contents: read
 
+# A new push to a pull request cancels that pull request's older run. Pushes to main each get their
+# own group here; the site jobs' own concurrency below still orders deploys of the same domain.
+concurrency:
+  group: sites-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || github.run_id }}
+  cancel-in-progress: true
+
 jobs:
   discover:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     outputs:
       sites: ${{ steps.list.outputs.sites }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2 # a pull request's merge commit and the base commit it merges into
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
+      # Node built-ins only, so no npm ci here.
       - id: list
-        run: echo "sites=$(node scripts/build.mjs --list)" >> "$GITHUB_OUTPUT"
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = pull_request ] && changed=$(git diff --name-only HEAD^1 HEAD); then
+            sites=$(printf '%s\n' "$changed" | node scripts/ci-sites.mjs --changed)
+          else
+            sites=$(node scripts/ci-sites.mjs)
+          fi
+          echo "sites=$sites" >> "$GITHUB_OUTPUT"
+          echo "Sites to build and check: \`$sites\`" >> "$GITHUB_STEP_SUMMARY"
 
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -44,7 +65,9 @@ jobs:
 
   site:
     needs: [discover, test]
+    if: needs.discover.outputs.sites != '[]'
     runs-on: ubuntu-latest
+    timeout-minutes: 30 # Lighthouse takes 3-7 minutes per site; this only stops a hung run
     strategy:
       fail-fast: false
       matrix:

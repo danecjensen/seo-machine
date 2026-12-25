@@ -57,3 +57,9 @@ cloudflare:
   project: bannergoods-com
   productionBranch: main
   domains: [bannergoods.com, www.bannergoods.com]
+
+# Shopify products (lib/shopify.mjs): off until a store is connected. Uncomment and fill in, then use
+# {% shopify_products "handle-a, handle-b" %} or {% shopify_collection "frontpage" 8 %} on any page.
+# shopify:
+#   store: your-store.myshopify.com     # from Shopify admin > Settings > Domains
+#   storefront_token: ""                 # public token from the Headless channel (optional)

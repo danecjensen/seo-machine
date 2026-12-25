@@ -48,6 +48,7 @@ test("shopify: product cards carry the price, options, Buy button and structured
   const hat = product("hat", "20.0", {
     max: "25.0",
     title: "Dad hat <logo>",
+    description: "Six-panel cotton cap.\nEmbroidered front.",
     variants: [
       { id: "gid://shopify/ProductVariant/1", title: "Navy", availableForSale: true, price: { amount: "20.0", currencyCode: "USD" } },
       { id: "gid://shopify/ProductVariant/2", title: "Black", availableForSale: false, price: { amount: "25.0", currencyCode: "USD" } },
@@ -56,6 +57,7 @@ test("shopify: product cards carry the price, options, Buy button and structured
   const html = productCards(cfg, [hat], "https://gohappyclub.com/shop/");
   assert.match(html, /From \$20\.00/);
   assert.match(html, /Dad hat &lt;logo&gt;/);
+  assert.match(html, /Six-panel cotton cap\. Embroidered front\./, "line breaks in a description stay a space");
   assert.match(html, /Black · \$25\.00 \(sold out\)/);
   assert.match(html, /data-shop-buy/);
   assert.match(html, /"@type":"Product"/);

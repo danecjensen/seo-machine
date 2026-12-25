@@ -7,6 +7,7 @@ import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
 import { parseArgs } from "node:util";
+import { listSites as sitesIn } from "../lib/changed-sites.mjs";
 import { assertSelfContained, loadConfig } from "../lib/site.mjs";
 import { readSkeleton, toLayout } from "../lib/wireframe.mjs";
 
@@ -27,8 +28,7 @@ const { values } = parseArgs({
   },
 });
 
-const listSites = () =>
-  fs.readdirSync(SITES).filter((d) => fs.existsSync(path.join(SITES, d, "_config.yml"))).sort();
+const listSites = () => sitesIn(SITES);
 
 if (values.list) {
   console.log(JSON.stringify(listSites()));

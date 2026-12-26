@@ -49,3 +49,7 @@ targets:
   - { query: client holiday gift ideas, type: search }
   - { query: branded merch for nonprofits, type: search }
   - { query: school spirit wear ideas, type: search }
+
+  # Linkable assets (traffic loop)
+  - { query: promotional products statistics, type: search, page: /guides/promotional-products-statistics/ }
+  - { query: how effective are promotional products statistics, type: ai, page: /guides/promotional-products-statistics/ }

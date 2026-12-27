@@ -37,6 +37,7 @@ A woven [custom blanket](/products/custom-blankets/) can carry full label art or
 - **Anniversary designs:** the year you opened, on a limited run of hats or socks.
 - **Festival gear:** a design for the festivals you pour at, sold at your booth.
 - **Members only:** a blanket or a hat color only your mug club can buy.
+- **Run club night:** if a run club meets at your taproom, a joint design with them. See [run club merch ideas](/guides/run-club-merch-ideas/).
 
 ## Plan how much to order
 

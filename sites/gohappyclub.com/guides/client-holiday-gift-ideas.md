@@ -37,5 +37,6 @@ Fill a canvas tote with a treat, a candle or local coffee. The tote is the packa
 - **Check gift rules.** Some clients, like government agencies and some large companies, limit what staff can accept.
 - **Write a real note.** A few lines about the year you had together matter most.
 - **Order early** so gifts arrive before offices close for the holidays.
+- **In real estate?** Closing day is the other gift moment. See [realtor closing gift ideas](/guides/realtor-closing-gift-ideas/).
 
 See [custom blankets](/products/custom-blankets/), [custom socks](/products/custom-socks/) and [custom hats](/products/custom-hats/), then [sign up](/signup/) for a quote and a proof.

@@ -53,3 +53,5 @@ targets:
   # Linkable assets (traffic loop)
   - { query: promotional products statistics, type: search, page: /guides/promotional-products-statistics/ }
   - { query: how effective are promotional products statistics, type: ai, page: /guides/promotional-products-statistics/ }
+  - { query: realtor closing gift ideas, type: search, page: /guides/realtor-closing-gift-ideas/ }
+  - { query: what is a good closing gift from a realtor, type: ai, page: /guides/realtor-closing-gift-ideas/ }

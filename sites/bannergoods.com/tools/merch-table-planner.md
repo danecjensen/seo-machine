@@ -12,6 +12,8 @@ faq:
     a: "A table and a cover if the venue doesn't supply them, a price sign, a way to display hats and totes at eye level, a card reader and cash for change, bags, a light, and your stock sorted by product and size. The checklist on this page covers the rest."
   - q: "Are the starting numbers in the planner averages?"
     a: "No. They are placeholders to show how the math works. Crowds and buying habits vary a lot between venues, so set them from your own shows."
+  - q: "Can I put the merch table planner on my own site?"
+    a: "Yes. Copy the embed code on this page into your site's HTML. The planner shows in a frame with a small link back to Banner Goods, and it sends nothing anywhere."
   - q: "Does the planner save or send my numbers?"
     a: "Your checklist ticks are saved in this browser only, so you can come back to them. Nothing you type is sent anywhere."
 ---
@@ -102,6 +104,12 @@ Tick items as you pack. Your ticks stay in this browser, so you can come back to
   document.getElementById('mtp-clear').addEventListener('click',function(){saved={};try{localStorage.removeItem(key);}catch(e){}list.querySelectorAll('input[data-k]').forEach(function(c){c.checked=false;});});
 })();
 </script>
+
+## Put this planner on your site
+
+Venues, booking agents, music blogs and maker markets can show this planner on their own pages for free. Copy the code below into your page's HTML. It shows the planner in a frame with a small link back to this page, and it sends nothing anywhere.
+
+<textarea readonly aria-label="Embed code for the merch table planner" rows="4" style="width:100%;max-width:40rem;font-family:monospace;font-size:.85rem" onclick="this.select()">&lt;iframe src="https://bannergoods.com/embed/merch-table-planner/" title="Merch table planner" width="100%" height="640" style="border:1px solid #e5e7eb;border-radius:8px;max-width:680px" loading="lazy"&gt;&lt;/iframe&gt;</textarea>
 
 ## Set up the table to sell
 

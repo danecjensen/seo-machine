@@ -1,0 +1,73 @@
+---
+layout: false
+permalink: /embed/merch-table-planner/
+noindex: true
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://bannergoods.com/tools/merch-table-planner/">
+<title>Merch table planner</title>
+<meta name="description" content="A free merch table planner from Banner Goods: enter your shows, crowd and buyers to see how many hats, totes, socks and blankets to bring.">
+<style>
+body{margin:0;padding:1rem;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1c2333;background:#fff}
+h1{font-size:1.15rem;margin:0 0 .75rem}
+label{font-weight:600;font-size:.9rem}
+input[type=number]{width:6.5rem;padding:.35rem .45rem;border:1px solid #c7ccd6;border-radius:.35rem;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));gap:.25rem 1rem}
+.grid p{margin:.25rem 0}
+table{border-collapse:collapse;margin:.5rem 0}td,th{padding:.25rem .5rem;text-align:left;font-size:.9rem}td input[type=number]{width:4.5rem}
+.note{font-size:.85rem;color:#4b5563;margin:.25rem 0}
+.out{margin:.75rem 0;padding:.75rem 1rem;border-radius:.5rem;background:#f1f3f8}
+.out ul{margin:.25rem 0 0;padding-left:1.2rem}
+.by{font-size:.85rem;color:#4b5563}
+.by a{color:#1d4ed8}
+</style>
+</head>
+<body>
+<h1>How much merch should you bring?</h1>
+<form id="f" onsubmit="return false">
+  <div class="grid">
+    <p><label for="shows">Shows on this run</label><br><input id="shows" type="number" min="1" step="1" value="5" inputmode="numeric"></p>
+    <p><label for="crowd">People at a typical show</label><br><input id="crowd" type="number" min="1" step="1" value="200" inputmode="numeric"></p>
+    <p><label for="stop">Share who stop at the table (%)</label><br><input id="stop" type="number" min="0" max="100" step="1" value="20" inputmode="numeric"></p>
+    <p><label for="buy">Share of those who buy (%)</label><br><input id="buy" type="number" min="0" max="100" step="1" value="40" inputmode="numeric"></p>
+    <p><label for="items">Items each buyer takes</label><br><input id="items" type="number" min="1" max="10" step="0.1" value="1.3" inputmode="decimal"></p>
+    <p><label for="buffer">Extra stock (%)</label><br><input id="buffer" type="number" min="0" max="200" step="1" value="15" inputmode="numeric"></p>
+  </div>
+  <p class="note">The starting numbers are placeholders, not averages. Set them from your own past shows.</p>
+  <table>
+    <thead><tr><th>Product</th><th>Bring it</th><th>Share of sales (%)</th></tr></thead>
+    <tbody>
+      <tr><td>Hats</td><td><input type="checkbox" data-p="Hats" checked aria-label="Bring hats"></td><td><input type="number" min="0" max="100" value="40" data-share="Hats" aria-label="Hats share of sales"></td></tr>
+      <tr><td>Tote bags</td><td><input type="checkbox" data-p="Tote bags" checked aria-label="Bring tote bags"></td><td><input type="number" min="0" max="100" value="35" data-share="Tote bags" aria-label="Tote bags share of sales"></td></tr>
+      <tr><td>Socks</td><td><input type="checkbox" data-p="Socks" checked aria-label="Bring socks"></td><td><input type="number" min="0" max="100" value="25" data-share="Socks" aria-label="Socks share of sales"></td></tr>
+      <tr><td>Blankets</td><td><input type="checkbox" data-p="Blankets" aria-label="Bring blankets"></td><td><input type="number" min="0" max="100" value="10" data-share="Blankets" aria-label="Blankets share of sales"></td></tr>
+    </tbody>
+  </table>
+</form>
+<div id="out" class="out" aria-live="polite"></div>
+<p class="by">Merch table planner by <a href="/tools/merch-table-planner/" target="_blank">Banner Goods</a>, with a packing checklist on the full page. Runs in your browser; nothing you type is sent anywhere.</p>
+<script>
+(function(){
+  var f=document.getElementById("f"),out=document.getElementById("out");
+  function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v;}
+  function calc(){
+    var shows=Math.max(1,Math.round(n("shows"))),crowd=n("crowd"),stop=n("stop")/100,buy=n("buy")/100,items=n("items"),buf=n("buffer")/100;
+    var buyers=crowd*stop*buy,perShow=buyers*items,total=perShow*shows*(1+buf),rows=[],sum=0;
+    f.querySelectorAll("input[data-p]").forEach(function(c){if(c.checked){var s=parseFloat(f.querySelector('input[data-share="'+c.dataset.p+'"]').value)||0;rows.push([c.dataset.p,s]);sum+=s;}});
+    var h="<p><strong>About "+Math.round(buyers)+" buyers a show</strong>. Across "+shows+" show"+(shows>1?"s":"")+" with your extra stock, bring about <strong>"+Math.ceil(total)+" items</strong>.</p>";
+    if(!rows.length){h+="<p>Pick at least one product to split the total.</p>";}
+    else if(sum<=0){h+="<p>Give your products a share of sales to split the total.</p>";}
+    else{h+="<ul>";rows.forEach(function(r){h+="<li>"+r[0]+": "+Math.ceil(total*r[1]/sum)+"</li>";});h+="</ul>";if(Math.round(sum)!==100){h+="<p>Your shares add up to "+Math.round(sum)+"%, so the planner scaled them to 100%.</p>";}}
+    out.innerHTML=h;
+  }
+  f.addEventListener("input",calc);calc();
+})();
+</script>
+</body>
+</html>

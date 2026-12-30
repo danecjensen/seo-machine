@@ -29,7 +29,7 @@ A structured cap has a stiffened front, usually six panels, and a brim you can c
 
 - **Staff and team uniforms:** a structured baseball cap, for a consistent look.
 - **Merch to sell or give to fans:** a dad hat, for a relaxed style people choose to wear.
-- **Golf outings and company retreats:** either works. Dad hats feel more casual, structured caps more polished.
+- **Golf outings and company retreats:** either works. Dad hats feel more casual, structured caps more polished. See [golf outing gift ideas](/guides/golf-outing-gift-ideas/) for the rest of the gift bag.
 - **A detailed or wide logo:** a structured cap, which gives the stitching a firm base.
 
 Whichever you pick, embroidery is the usual way to add the logo. Our guide to [embroidered vs printed hats](/guides/embroidered-vs-printed-hats/) covers when printing or a patch makes more sense. You can see the styles we offer on the [custom hats page](/products/custom-hats/), and every order starts with a digital proof you approve before anything is made. [Sign up](/signup/) to start a quote.

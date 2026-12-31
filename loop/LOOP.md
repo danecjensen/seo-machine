@@ -7,9 +7,18 @@ sessions on Dane's subscription. Nothing in the loop uses Claude API tokens.
 
 ## One run
 
-1. **Read the state.** Read this file and `backlog.md`, and look at what shipped last in
-   `experiments.md`.
-2. **Ship one play.** Take the top `ready` play in `backlog.md` and build it. Think wider than
+1. **Read the state.** Read this file and `backlog.md`, look at what shipped last in
+   `experiments.md`, and read `SUMMARY.md` and `REQUEST-INDEXING.md` on the
+   `search-console-data` branch (see `search-console.md`).
+2. **Ship one play.** Pages Google hasn't indexed come first. When `SUMMARY.md` shows pages
+   not indexed, the play works on those before anything new:
+   - **No referring page, or "Discovered":** link to them from pages Google already has (home,
+     hubs, related guides), with words that say what the page answers.
+   - **"Crawled, not indexed":** Google read the page and passed. Make it the best answer to its
+     question, or merge it into a stronger page that overlaps it.
+   - **Almost on page one:** give the search its own section, a sharper title or more links.
+   - **Real links from outside:** draft the outreach for the pages that matter most.
+   Otherwise take the top `ready` play in `backlog.md` and build it. Think wider than
    another guide: tools and calculators people link to, embeddable widgets, statistic roundups
    bloggers cite, pages timed ahead of a season, "custom X for Y" pages for real audiences,
    free templates to download. Build it, run `npm run build -- --strict` and `npm test`, open
@@ -24,16 +33,13 @@ sessions on Dane's subscription. Nothing in the loop uses Claude API tokens.
 6. **Glance at the numbers once a week**, on Mondays: run `measure.js` through the Cloudflare
    connector and add a row to `metrics.md`. Skip it on other days.
 7. **Work Search Console.** Both sites are Domain properties in Dane's Google account.
-   - **Each run that ships a page:** ask Google to crawl it with URL inspection, then Request
-     indexing (about 10 a day per site). This works only in Dane's own Chrome: the cloud browser
-     gets turned away by Google's bot check. A run that can't reach his Chrome lists the new URLs
-     in its report so they can be requested next time.
-   - **Mondays:** read Pages (indexed vs not, and why), Sitemaps (last read date) and Performance
-     (queries, impressions, position) for both sites. Turn what they show into the next fixes:
-     a page Google shows but nobody clicks gets a better title, description and answer; a query
-     a page almost ranks for gets its own section; pages stuck at "Discovered, not indexed" get
-     more links from pages Google already has. Log the numbers in `metrics.md`.
-   - A run that nobody started by hand doesn't sign in to Google. It skips this step and says so.
+   - **The scheduled job** (`search-console.md`) submits sitemaps, checks index status and reads
+     searches every 4 hours. The run reads its results; it doesn't redo that work.
+   - **Request indexing** has no API. Work through `REQUEST-INDEXING.md` (about 10 a day per site)
+     only in a browser already signed in to Search Console, such as Dane's own Chrome. Google turns
+     the cloud browser away. Otherwise point to the list in the report.
+   - **Mondays:** also log the numbers in `metrics.md`.
+   - A run that nobody started by hand doesn't sign in to Google. It skips the manual requests and says so.
 8. **Report** in two or three lines: what shipped, and what waits on Dane.
 
 If a check fails, fix it in the same pull request. Never merge with a failing check.

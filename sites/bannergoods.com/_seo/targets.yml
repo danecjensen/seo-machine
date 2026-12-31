@@ -17,7 +17,9 @@ targets:
 
   - { query: how to plan a custom merch project, type: ai }
   - { query: how to sell merch at events, type: ai }
-  - { query: merch ideas for a small business, type: search }
+  - { query: merch ideas for small business, type: search, notes: "Search Console Dec 31: top Banner Goods query, shown at about position 17, no clicks yet." }
+  - { query: small business merch ideas that sell, type: search, page: /guides/merch-ideas-for-a-small-business/ }
+  - { query: local business merch ideas, type: search, page: /guides/merch-ideas-for-a-small-business/ }
   - { query: merch ideas for a band, type: search }
   - { query: how to choose merch colors for your brand, type: ai }
   - { query: what file format do I need for custom merch, type: ai }

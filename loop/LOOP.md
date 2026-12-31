@@ -23,7 +23,18 @@ sessions on Dane's subscription. Nothing in the loop uses Claude API tokens.
 5. **Add new ideas** to the bottom of `backlog.md` and re-rank it.
 6. **Glance at the numbers once a week**, on Mondays: run `measure.js` through the Cloudflare
    connector and add a row to `metrics.md`. Skip it on other days.
-7. **Report** in two or three lines: what shipped, and what waits on Dane.
+7. **Work Search Console.** Both sites are Domain properties in Dane's Google account.
+   - **Each run that ships a page:** ask Google to crawl it with URL inspection, then Request
+     indexing (about 10 a day per site). This works only in Dane's own Chrome: the cloud browser
+     gets turned away by Google's bot check. A run that can't reach his Chrome lists the new URLs
+     in its report so they can be requested next time.
+   - **Mondays:** read Pages (indexed vs not, and why), Sitemaps (last read date) and Performance
+     (queries, impressions, position) for both sites. Turn what they show into the next fixes:
+     a page Google shows but nobody clicks gets a better title, description and answer; a query
+     a page almost ranks for gets its own section; pages stuck at "Discovered, not indexed" get
+     more links from pages Google already has. Log the numbers in `metrics.md`.
+   - A run that nobody started by hand doesn't sign in to Google. It skips this step and says so.
+8. **Report** in two or three lines: what shipped, and what waits on Dane.
 
 If a check fails, fix it in the same pull request. Never merge with a failing check.
 

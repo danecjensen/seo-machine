@@ -1,0 +1,59 @@
+name: Search Console
+
+# Works Google Search Console for every live site, six times a day, with no browser or Claude session:
+# submits a sitemap when it changed, checks index status page by page, and reads the searches each
+# site shows for. Results go to the `search-console-data` branch (SUMMARY.md, REQUEST-INDEXING.md and
+# one JSON file per site), where the daily loop reads them. Nothing deploys from that branch.
+#
+# Needs the repository secret GSC_SERVICE_ACCOUNT_JSON (a Google service account key, added as a
+# Full user on each Search Console property; see loop/search-console.md). Until it exists, the job
+# says so and succeeds.
+on:
+  schedule:
+    - cron: "23 */4 * * *" # every 4 hours
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "One site (blank = every live site)"
+        required: false
+
+permissions:
+  contents: write # only to push results to the search-console-data branch
+
+concurrency:
+  group: search-console
+  cancel-in-progress: false
+
+jobs:
+  search-console:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check out the results branch
+        run: |
+          if git ls-remote --exit-code --heads origin search-console-data >/dev/null; then
+            git fetch --depth 1 origin search-console-data
+            git worktree add data FETCH_HEAD
+          else
+            git worktree add --detach data
+            git -C data checkout --orphan search-console-data
+            git -C data rm -rf --quiet . || true
+          fi
+      - name: Work Search Console
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          SITE: ${{ inputs.site }}
+        run: node scripts/search-console.mjs --data data ${SITE:+--site "$SITE"}
+      - name: Save results
+        run: |
+          cd data
+          git add -A
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git -c user.name="seo-machine" -c user.email="seo-machine@users.noreply.github.com" commit -qm "Search Console $(date -u +%F' '%H:%M) UTC"
+          git push origin HEAD:refs/heads/search-console-data

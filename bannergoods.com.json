@@ -1,0 +1,475 @@
+{
+  "updated": "2027-01-01T19:28:45.298Z",
+  "domain": "bannergoods.com",
+  "pages": {
+    "https://bannergoods.com/": {
+      "checked": "2027-01-01T19:28:52.055Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-28T05:06:14Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/",
+      "userCanonical": "https://bannergoods.com/",
+      "referrers": 3
+    },
+    "https://bannergoods.com/guides/": {
+      "checked": "2027-01-01T19:28:58.399Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-22T12:26:41Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/",
+      "userCanonical": "https://bannergoods.com/guides/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/brewery-merch-ideas/": {
+      "checked": "2027-01-01T19:29:04.718Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-26T18:01:58Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/brewery-merch-ideas/",
+      "userCanonical": "https://bannergoods.com/guides/brewery-merch-ideas/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/how-many-hats-should-i-order-for-merch/": {
+      "checked": "2027-01-01T19:29:11.285Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-21T00:16:31Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/how-many-hats-should-i-order-for-merch/",
+      "userCanonical": "https://bannergoods.com/guides/how-many-hats-should-i-order-for-merch/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/how-to-choose-merch-colors-for-your-brand/": {
+      "checked": "2027-01-01T19:29:17.765Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-21T00:22:56Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/how-to-choose-merch-colors-for-your-brand/",
+      "userCanonical": "https://bannergoods.com/guides/how-to-choose-merch-colors-for-your-brand/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/how-to-plan-a-custom-merch-project/": {
+      "checked": "2027-01-01T19:29:24.042Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-21T00:10:06Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/how-to-plan-a-custom-merch-project/",
+      "userCanonical": "https://bannergoods.com/guides/how-to-plan-a-custom-merch-project/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/how-to-sell-merch-at-events/": {
+      "checked": "2027-01-01T19:29:30.327Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-20T23:57:17Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/how-to-sell-merch-at-events/",
+      "userCanonical": "https://bannergoods.com/guides/how-to-sell-merch-at-events/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/merch-ideas-for-a-band/": {
+      "checked": "2027-01-01T19:29:36.586Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-20T23:50:53Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/merch-ideas-for-a-band/",
+      "userCanonical": "https://bannergoods.com/guides/merch-ideas-for-a-band/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/merch-ideas-for-a-small-business/": {
+      "checked": "2027-01-01T19:29:42.839Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-27T04:51:21Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "userCanonical": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/run-club-merch-ideas/": {
+      "checked": "2027-01-01T19:29:49.113Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-28T06:50:23Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/run-club-merch-ideas/",
+      "userCanonical": "https://bannergoods.com/guides/run-club-merch-ideas/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/guides/what-file-format-do-i-need-for-custom-merch/": {
+      "checked": "2027-01-01T19:29:55.371Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-21T00:29:23Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/guides/what-file-format-do-i-need-for-custom-merch/",
+      "userCanonical": "https://bannergoods.com/guides/what-file-format-do-i-need-for-custom-merch/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/how-it-works/": {
+      "checked": "2027-01-01T19:30:01.643Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-11-02T17:15:52Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/how-it-works/",
+      "userCanonical": "https://bannergoods.com/how-it-works/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/products/": {
+      "checked": "2027-01-01T19:30:07.954Z",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "lastCrawl": null,
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referrers": 1
+    },
+    "https://bannergoods.com/products/custom-blankets/": {
+      "checked": "2027-01-01T19:30:14.218Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-26T22:54:22Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/products/custom-blankets/",
+      "userCanonical": "https://bannergoods.com/products/custom-blankets/",
+      "referrers": 2
+    },
+    "https://bannergoods.com/products/custom-hats/": {
+      "checked": "2027-01-01T19:30:20.478Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-27T06:06:27Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/products/custom-hats/",
+      "userCanonical": "https://bannergoods.com/products/custom-hats/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/products/custom-socks/": {
+      "checked": "2027-01-01T19:30:26.760Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-20T23:44:31Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/products/custom-socks/",
+      "userCanonical": "https://bannergoods.com/products/custom-socks/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/products/custom-tote-bags/": {
+      "checked": "2027-01-01T19:30:33.038Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-22T01:27:19Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/products/custom-tote-bags/",
+      "userCanonical": "https://bannergoods.com/products/custom-tote-bags/",
+      "referrers": 2
+    },
+    "https://bannergoods.com/signup/": {
+      "checked": "2027-01-01T19:30:39.305Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-13T08:02:02Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/signup/",
+      "userCanonical": "https://bannergoods.com/signup/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/tools/": {
+      "checked": "2027-01-01T19:30:45.559Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-24T07:34:44Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/tools/",
+      "userCanonical": "https://bannergoods.com/tools/",
+      "referrers": 2
+    },
+    "https://bannergoods.com/tools/merch-color-checker/": {
+      "checked": "2027-01-01T19:30:51.935Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-24T09:55:47Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/tools/merch-color-checker/",
+      "userCanonical": "https://bannergoods.com/tools/merch-color-checker/",
+      "referrers": 1
+    },
+    "https://bannergoods.com/tools/merch-table-planner/": {
+      "checked": "2027-01-01T19:30:58.201Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-12-22T00:58:40Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://bannergoods.com/tools/merch-table-planner/",
+      "userCanonical": "https://bannergoods.com/tools/merch-table-planner/",
+      "referrers": 2
+    }
+  },
+  "rows": [
+    {
+      "query": "brewery merch ideas",
+      "page": "https://bannergoods.com/guides/brewery-merch-ideas/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.666666666666667
+    },
+    {
+      "query": "brewery merchandise ideas",
+      "page": "https://bannergoods.com/guides/brewery-merch-ideas/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 32
+    },
+    {
+      "query": "custom business logo hats",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 55
+    },
+    {
+      "query": "custom hats for clothing brands",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 80
+    },
+    {
+      "query": "custom logo hats",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "query": "hats for business logo",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 61
+    },
+    {
+      "query": "hats for custom branding",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 71
+    },
+    {
+      "query": "how many beanies should i own",
+      "page": "https://bannergoods.com/guides/how-many-hats-should-i-order-for-merch/",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 8.25
+    },
+    {
+      "query": "how to bang merchandise",
+      "page": "https://bannergoods.com/guides/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "query": "local business merch ideas",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 12.2
+    },
+    {
+      "query": "logoed hats",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 60
+    },
+    {
+      "query": "merch concepts that sell",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 19.833333333333332
+    },
+    {
+      "query": "merch file",
+      "page": "https://bannergoods.com/guides/what-file-format-do-i-need-for-custom-merch/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "query": "merch ideas",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 57.5
+    },
+    {
+      "query": "merch ideas for small business",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 16
+    },
+    {
+      "query": "merch project",
+      "page": "https://bannergoods.com/guides/how-to-plan-a-custom-merch-project/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "query": "merchandise business examples",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 71
+    },
+    {
+      "query": "merchandise ideas for small business",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 13
+    },
+    {
+      "query": "merchandise ideas for small businesses",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 8.166666666666668
+    },
+    {
+      "query": "promotional hats with logo",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 72
+    },
+    {
+      "query": "run club merch ideas",
+      "page": "https://bannergoods.com/guides/run-club-merch-ideas/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "query": "small business merch ideas",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 14
+    },
+    {
+      "query": "small business merch ideas that sell",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "query": "small merch ideas",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 12
+    },
+    {
+      "query": "small merchandise",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 9.5
+    },
+    {
+      "query": "what color is this logo",
+      "page": "https://bannergoods.com/tools/merch-color-checker/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 37
+    }
+  ],
+  "totals": {
+    "impressions": 68,
+    "clicks": 0
+  },
+  "lastmods": {
+    "https://bannergoods.com/": "2026-12-21",
+    "https://bannergoods.com/guides/": "2026-12-19",
+    "https://bannergoods.com/guides/brewery-merch-ideas/": "2026-12-27",
+    "https://bannergoods.com/guides/how-many-hats-should-i-order-for-merch/": "2026-12-19",
+    "https://bannergoods.com/guides/how-to-choose-merch-colors-for-your-brand/": "2026-12-23",
+    "https://bannergoods.com/guides/how-to-plan-a-custom-merch-project/": "2026-12-19",
+    "https://bannergoods.com/guides/how-to-sell-merch-at-events/": "2026-12-21",
+    "https://bannergoods.com/guides/merch-ideas-for-a-band/": "2026-12-21",
+    "https://bannergoods.com/guides/merch-ideas-for-a-small-business/": "2026-12-31",
+    "https://bannergoods.com/guides/run-club-merch-ideas/": "2026-12-27",
+    "https://bannergoods.com/guides/what-file-format-do-i-need-for-custom-merch/": "2026-12-19",
+    "https://bannergoods.com/how-it-works/": "2026-12-20",
+    "https://bannergoods.com/products/": "2026-12-20",
+    "https://bannergoods.com/products/custom-blankets/": "2026-12-20",
+    "https://bannergoods.com/products/custom-hats/": "2026-12-20",
+    "https://bannergoods.com/products/custom-socks/": "2026-12-20",
+    "https://bannergoods.com/products/custom-tote-bags/": "2026-12-20",
+    "https://bannergoods.com/signup/": "2026-11-01",
+    "https://bannergoods.com/tools/": "2026-12-23",
+    "https://bannergoods.com/tools/merch-color-checker/": "2026-12-23",
+    "https://bannergoods.com/tools/merch-table-planner/": "2026-12-29"
+  },
+  "errors": [],
+  "sitemap": {
+    "submitted": false,
+    "lastDownloaded": "2026-12-31T15:00:17.820Z",
+    "lastSubmitted": "2026-12-19T21:43:10.534Z"
+  }
+}

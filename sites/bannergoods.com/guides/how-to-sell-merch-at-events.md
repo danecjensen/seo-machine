@@ -39,7 +39,7 @@ A hat and a tote together, or a tote with socks inside, gives people a reason to
 
 ## Plan the design for the crowd
 
-A design that nods to the event, the city or the tour gives people a reason to buy it today. Keep the logo bold and the colors few, as in [how to choose merch colors for your brand](/guides/how-to-choose-merch-colors-for-your-brand/).
+A design that nods to the event, the city or the tour gives people a reason to buy it today. Our [SXSW merch guide for bands](/guides/sxsw-merch-for-bands/) shows how that works for one busy week. Keep the logo bold and the colors few, as in [how to choose merch colors for your brand](/guides/how-to-choose-merch-colors-for-your-brand/).
 
 ## Order in time
 

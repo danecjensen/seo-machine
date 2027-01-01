@@ -139,7 +139,7 @@ Pick your venue and, if you know it, your move-in day. The timeline counts back 
   <label for="lx-venue">Venue</label>
   <select id="lx-venue">
     <option value="">Pick a venue</option>
-    <option value="austin">Austin Convention Center</option>
+    <option value="austin">Austin Convention Center (closed until 2029)</option>
     <option value="grb">George R. Brown Convention Center, Houston</option>
     <option value="gwcc">Georgia World Congress Center, Atlanta</option>
     <option value="javits">Javits Center, New York</option>
@@ -158,8 +158,8 @@ Pick your venue and, if you know it, your move-in day. The timeline counts back 
   var V = {
     austin: { name: "Austin Convention Center", runs: "The City of Austin", page: "https://www.austinconventioncenter.com/exhibit",
       own: ["Electrical, internet, telephone, water and drain, ordered from the center's online portal", "Food and drink through Austin Convention Center Catering, the exclusive caterer", "Rigging through Freeman Audio Visual, the exclusive rigging vendor"],
-      note: "The center doesn't supply booth furniture, carpet or cleaning, so order those from the show's contractor.",
-      src: ["https://www.austinconventioncenter.com/exhibit", "https://www.austinconventioncenter.com/services-0", "https://ops.austinconventioncenter.com/exhibitor_guidelines"] },
+      note: "The center closed in April 2025 for rebuilding and is due to open again in early 2029, so Austin shows before then are in hotels and other venues. Get the order forms and deadlines from your show's exhibitor kit.",
+      src: ["https://unconventionalatx.com/overview/", "https://www.austinconventioncenter.com/exhibit", "https://www.austinconventioncenter.com/services-0", "https://ops.austinconventioncenter.com/exhibitor_guidelines"] },
     grb: { name: "George R. Brown Convention Center", runs: "Houston First Corporation", page: "https://www.grbhouston.com/planners/grb-services/",
       own: ["Electrical, plumbing, internet and phone through Smart City Networks, the exclusive provider", "Booth cleaning, which is an exclusive service of the center", "Food and drink through Levy, the exclusive caterer", "Rigging through Staging Solutions"],
       note: "Smart City asks for a floor plan with every exhibitor order.",

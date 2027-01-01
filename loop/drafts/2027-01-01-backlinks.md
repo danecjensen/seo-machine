@@ -102,17 +102,6 @@ Dane
 
 ## For Dane to submit himself
 
-### Starter Story, a third follow-up
-
-Its form asks for the business and the story. Suggested text:
-
-> You interviewed me about Sock Club in 2019, and we've done two follow-ups since. In the 2022 one I
-> said we were still looking for product number two. I'd like to tell you how that went: hats, totes
-> and blankets through Banner Goods and Happy Club, and what carried over from selling socks.
-
-Check the story before it goes, since only you know how the three brands fit together. Its interviews
-ask for revenue figures, so add only numbers you want public.
-
 ### Texas Music Office industry database, Banner Goods
 
 - Name: Banner Goods

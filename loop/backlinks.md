@@ -25,17 +25,21 @@ Dane, January 1: the tools don't have enough value yet to email people about, an
 valuable and easier for an ordinary person to understand. So every note leads with something the
 person would want even if they never linked. In order of how well each should work:
 
-1. **Dane's own story.** Founder shows need guests. Dane sends these pitches, and the loop doesn't.
+1. **Help with a deadline,** such as the SXSW guide and its Texas sales tax permit section.
 2. **What the show crew wishes exhibitors knew.** Interviews with the unions and contractors who set up
    and take down trade shows, in plain words. They feed the Go Happy Club tool that connects exhibitors
    with those crews. Exhibit City News runs
    [guest columns](https://exhibitcitynews.com/author/guest-columnist/) that are useful and not
    promotional. The contractors' association keeps a
    [guide to which unions work each hall](https://www.esca.org/laborrulesguide).
-3. **Numbers nobody else has.** Totals from real orders. This needs Dane's records and Dane's yes.
+3. **Numbers nobody else has.** Totals from Banner Goods and Happy Club orders. This needs Dane's
+   records and Dane's yes.
 4. **Customer stories.** A real page about a brewery, band or run club, with its permission. No discount
    or free product in return for a link.
-5. **Help with a deadline,** such as the SXSW guide and its Texas sales tax permit section.
+5. **How this loop works,** told in public once it has a result to show.
+
+Sock Club is not part of SEO Machine or any link work (Dane, January 1). Don't ask it for links, use its
+story or figures, or pitch it.
 
 ## What the loop should pick up, in order
 

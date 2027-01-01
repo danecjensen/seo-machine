@@ -260,7 +260,7 @@
     var lo = 6, span = 18, pos = function (x) { return (Math.max(lo, Math.min(24, x)) - lo) / span * 100; };
     var mark = function (day, d, s, l, cls) { return $(d).value === day ? '<u class="' + cls + '" style="left:' + pos(+$(s).value) + "%;width:" + (pos(+$(s).value + +$(l).value) - pos(+$(s).value)) + '%"></u>' : ""; };
     $("sl-week").innerHTML = '<div class="sl-week"><div aria-hidden="true">' + DAYS.map(function (d) {
-      return '<div class="wk"><span>' + d[1] + '</span><div class="bar" data-day="' + d[0] + '">' + c[d[0]].map(function (x, i) {
+      return '<div class="wk"><span>' + d[1] + '</span><div class="sl-bar" data-day="' + d[0] + '">' + c[d[0]].map(function (x, i) {
         var end = (c[d[0]][i + 1] || [24])[0];
         return end <= lo ? "" : '<i class="b-' + (x[1] === "?" ? "q" : x[1]) + '" style="left:' + pos(x[0]) + "%;width:" + (pos(end) - pos(x[0])) + '%" title="' + BAND[x[1]] + '">' + (pos(end) - pos(x[0]) < 14 ? "" : x[1] === "?" ? "?" : usd0(c.early[TIER[x[1]]])) + "</i>";
       }).join("") + mark(d[0], "sl-day", "sl-start", "sl-len", "up") + mark(d[0], "sl-day2", "sl-start2", "sl-len2", "down") + "</div></div>";
@@ -336,7 +336,7 @@
   $("sl-pic").addEventListener("click", function (e) { var g = e.target.closest("[data-need]"); if (g) pick(g.getAttribute("data-need")); });
   $("sl-cost").addEventListener("input", function (e) { if (e.target.id === "sl-open") due(); else if (e.target.id) cost(); });
   $("sl-week").addEventListener("click", function (e) {
-    var b = e.target.closest(".bar"); if (!b) return;
+    var b = e.target.closest(".sl-bar"); if (!b) return;
     var r = b.getBoundingClientRect(), t = Math.round((6 + (e.clientX - r.left) / r.width * 18) * 2) / 2;
     $("sl-day").value = b.getAttribute("data-day"); $("sl-start").value = String(Math.max(7, Math.min(21, t))); cost();
   });

@@ -43,4 +43,7 @@ Useful items stay in use. A hat goes to the ballgame, a tote goes to the grocery
 - [Golf outing gift ideas](/guides/golf-outing-gift-ideas/)
 - [Trade show booth checklist and logistics planner](/tools/trade-show-booth-planner/)
 - [Swag quantity calculator](/tools/swag-quantity-calculator/)
+- [School spirit wear ideas](/guides/school-spirit-wear-ideas/)
+- [Logo mockup generator](/tools/logo-mockup-generator/)
+- [All our free tools](/tools/)
 - [All our guides](/guides/)

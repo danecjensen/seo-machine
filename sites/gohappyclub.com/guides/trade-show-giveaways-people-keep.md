@@ -35,3 +35,7 @@ Work from the traffic you expect at your booth, not the total attendance of the 
 For more on what lasts, read [which promotional products people keep the longest](/guides/promotional-products-people-keep/).
 
 Planning the whole booth? The free [trade show booth checklist](/tools/trade-show-booth-planner/) covers signage, table covers and the gear to pack, and the [swag quantity calculator](/tools/swag-quantity-calculator/) works out how many giveaways to order.
+
+## Related guides
+
+Before the show, read [custom tote bag ideas for events](/guides/custom-tote-bag-ideas-for-events/) and [how long custom hats take to make](/guides/how-long-does-it-take-to-make-custom-hats/), preview your logo with the [logo mockup generator](/tools/logo-mockup-generator/), and see [all our free planning tools](/tools/).

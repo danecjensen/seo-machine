@@ -37,3 +37,7 @@ A Valentine's gift at work should feel like appreciation, not romance. Give ever
 Count everyone who should get one, including part-time and remote staff, then add a few spares for new hires. The free [swag quantity calculator](/tools/swag-quantity-calculator/) does the math and splits the total across colors. If you want ideas for the rest of the year, see [employee appreciation gift ideas people keep](/guides/employee-appreciation-gift-ideas/).
 
 Custom gifts are made to order, so start in early January. Tell us February 14 is the date when you [sign up for a quote and a proof](/signup/), and read [how it works](/how-it-works/) for the steps.
+
+## Related guides
+
+Building a bigger gift? See [what to put in a corporate gift box](/guides/what-to-put-in-a-corporate-gift-box/), or give the whole team matching pairs with [custom socks for a team](/guides/custom-socks-for-a-team/).

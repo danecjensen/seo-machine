@@ -33,3 +33,7 @@ The study comes from an industry group, so read it as a guide to which items las
 Novelty items with no use, poor quality that falls apart, and ordering far more than you can hand out to the right people all waste money.
 
 Read [promotional products people keep the longest](/guides/promotional-products-people-keep/) and [trade show giveaways people keep](/guides/trade-show-giveaways-people-keep/) for more, see every sourced figure in [promotional products statistics](/guides/promotional-products-statistics/), or [sign up](/signup/) to start a quote.
+
+## Related guides
+
+To get more from the budget, see [sustainable promotional products](/guides/sustainable-promotional-products/), [what to put in a corporate gift box](/guides/what-to-put-in-a-corporate-gift-box/) and [custom socks for a team](/guides/custom-socks-for-a-team/).

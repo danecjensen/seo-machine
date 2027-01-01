@@ -21,3 +21,10 @@ Page views and uniques are Cloudflare zone totals and are mostly bots and scanne
 
 Dec 31: indexing requested for 10 Go Happy Club pages (guides hub, statistics, booth planner, swag calculator, trade show giveaways, golf, realtor, Valentine's, products people keep, worth it). Live test passed: Googlebot can fetch and index the pages.
 
+## Search Console, Jan 1 2027 (first run of the scheduled job, 19:28 UTC)
+
+| Site | Indexed | Not indexed | Searches (28 days) |
+|---|---|---|---|
+| gohappyclub.com | 11 of 36 (up from 1 on Dec 31: the 10 pages requested Dec 31 are all in) | 18 Discovered, 7 unknown | 15 impressions, brand only |
+| bannergoods.com | 20 of 21 | 1 Discovered (/products/) | 68 impressions, 0 clicks; small business guide at positions 8 to 20 |
+

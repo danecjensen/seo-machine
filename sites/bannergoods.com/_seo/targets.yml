@@ -21,6 +21,7 @@ targets:
   - { query: small business merch ideas that sell, type: search, page: /guides/merch-ideas-for-a-small-business/ }
   - { query: local business merch ideas, type: search, page: /guides/merch-ideas-for-a-small-business/ }
   - { query: merch ideas for a band, type: search }
+  - { query: sxsw merch, type: search, page: /guides/sxsw-merch-for-bands/, notes: "Seasonal: SXSW is March 15 to 21, 2027. Move the dates each fall." }
   - { query: how to choose merch colors for your brand, type: ai }
   - { query: what file format do I need for custom merch, type: ai }
   - { query: how many hats should I order for merch, type: ai, notes: "Explain how to estimate. Don't state Banner Goods minimums until they're confirmed." }

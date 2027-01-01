@@ -1,0 +1,157 @@
+<style>
+@media screen and (min-width:60rem){#sl{max-width:none;width:min(70rem,calc(100vw - 5.2rem))}}
+.tool .stage{display:grid;gap:1.25rem;align-items:start}
+.tool .stage>*{min-width:0}
+.sl-pic{margin:0;background:#fff;border:2px solid var(--ink)}
+.sl-pic svg{display:block;width:100%;height:auto}
+.sl-pic [data-need]{cursor:pointer}
+.sl-pic .ln{stroke:#111;stroke-width:1.5;stroke-linejoin:round}
+.sl-pic .on .ln{stroke-width:3.2}
+.sl-pic text{font:800 15px system-ui,sans-serif;fill:#111;text-anchor:middle}
+.sl-key{display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding:.6rem .8rem;border-top:2px solid var(--ink);font-size:.92rem;list-style:none;margin:0}
+.sl-key li{display:flex;align-items:center;gap:.4rem}
+.sw{display:inline-block;width:1rem;height:1rem;border:2px solid var(--ink);flex:none}
+.s-yes{background:#00d67a}.s-some{background:#ffdc00}.s-crew{background:#ff6620}.s-none{background:#fff;border-style:dashed!important}
+.tool .parts{display:grid;gap:.5rem}
+.tool .parts label{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.6rem;border:2px solid var(--ink);background:#fff;padding:.5rem .7rem;cursor:pointer;font-weight:700}
+.tool .parts input{position:absolute;opacity:0;width:1px;height:1px}
+.tool .parts label:has(:checked){box-shadow:inset 0 0 0 3px var(--ink)}
+.tool .parts label:focus-within{outline:3px solid var(--ink);outline-offset:2px}
+.tool .parts b{display:grid;place-items:center;width:1.7rem;height:1.7rem;border:2px solid var(--ink);border-radius:50%;background:#fff;font-size:.95rem}
+.tool .parts em{font-style:normal;font-size:.85rem;border:2px solid var(--ink);padding:.1rem .45rem;text-align:center}
+.tool .parts small{color:var(--muted);font-weight:400}
+.sl-ans{background:#fff;border:2px solid var(--ink);padding:1rem 1.1rem}
+.sl-ans dl{margin:1rem 0 0;display:grid;gap:.85rem}
+.sl-ans dt{font-weight:800}
+.sl-ans dd{margin:.1rem 0 0}
+.sl-ans dd a,.sl-note a{font-size:.9em}
+.tool .fig{font:800 clamp(1.9rem,6vw,2.8rem)/1 var(--font-heading);display:block;margin:.1rem 0 .2rem}
+.tool .sl-two:has(> #sl-crew-in[hidden]){grid-template-columns:minmax(0,36rem)}
+.sl-week{position:relative;margin:.5rem 0 1rem}
+.sl-week .wk{display:grid;grid-template-columns:5.2rem 1fr;align-items:center;gap:.5rem;margin:0 0 .35rem;font-weight:700;font-size:.92rem}
+.sl-week .sl-bar{position:relative;height:2.7rem;border:2px solid var(--ink);background:#fff;overflow:hidden;cursor:pointer}
+.sl-week .sl-bar i{position:absolute;top:0;bottom:0;border-right:2px solid var(--ink);font:700 .82rem/2.45rem system-ui,sans-serif;text-align:center;overflow:hidden;white-space:nowrap}
+.sl-week .sl-bar i:last-of-type{border-right:0}
+.b-S{background:#00d67a}.b-O{background:#ffdc00}.b-D{background:#ff6620}.b-q{background:repeating-linear-gradient(45deg,#fff 0 5px,#ddd 5px 10px)}
+.sl-week .sl-bar u{position:absolute;bottom:0;height:.62rem;background:#111;min-width:5px;text-decoration:none}
+.sl-week .sl-bar u.down{background:repeating-linear-gradient(90deg,#111 0 4px,#fff 4px 7px);border-top:2px solid #111}
+.sl-week .ax{display:grid;grid-template-columns:5.2rem 1fr;gap:.5rem;font-size:.8rem;color:var(--muted)}
+.sl-week .ax div{display:flex;justify-content:space-between}
+.tool .sl-bill{width:100%;border-collapse:collapse;margin:.5rem 0;background:#fff}
+.tool .sl-bill th,.tool .sl-bill td{border:0;border-bottom:1px solid var(--ink);padding:.5rem .6rem;text-align:left;vertical-align:top;font-weight:400}
+.tool .sl-bill td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.tool .sl-bill tr:last-child>*{border-bottom:0;border-top:3px solid var(--ink);font-weight:800;font-size:1.15rem}
+.tool .sl-when{display:grid;gap:.25rem .75rem;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}
+.tool #sl-crew-in .sl-when{grid-template-columns:minmax(0,1.4fr) minmax(0,1.15fr) minmax(0,.8fr)}
+.tool .sl-when .field{margin-bottom:.75rem}
+.tool .field label{font-weight:700}.tool .sl-when .field>*{box-sizing:border-box}.tool .sl-when label{display:block;font-size:.92rem;line-height:1.25}
+.tool .sl-when select,.tool .sl-when input{padding:.4rem .1rem .4rem .35rem;width:100%;height:2.75rem;margin:0}
+.sl-cities{display:grid;gap:.3rem;margin:.5rem 0}
+.tool .sl-cities button{display:grid;grid-template-columns:7.2rem 1fr;gap:.1rem .6rem;align-items:center;width:100%;border:0;background:none;padding:.3rem .2rem;text-align:left;font-weight:600}
+.tool .sl-cities button:hover{background:var(--aqua)}
+.sl-cities span.t{display:flex;align-items:center;gap:.5rem}
+.sl-cities span.t i{display:block;height:1.15rem;background:#b8a9d9;border:1.5px solid var(--ink);border-radius:0 4px 4px 0;min-width:2px}
+.tool .sl-cities .me{background:var(--sunshine)}
+.tool .sl-cities .me:hover{background:var(--sunshine)}
+.sl-cities .me span.t i{background:#111}
+.sl-cities small{grid-column:2;font-weight:400;font-size:.8rem}
+.tool-in+.tool-in{border-top:2px solid var(--ink)}
+.sl-note{font-size:.92rem;color:var(--muted)}
+@media(min-width:54rem){.tool .stage{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}.tool .stage>:first-child{position:sticky;top:1rem}.tool .sl-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 2rem;align-items:start}}
+@media print{.sl-pic,.sl-week .sl-bar i,.sl-week .sl-bar u,.sw,.tool .parts em,.sl-cities i{-webkit-print-color-adjust:exact;print-color-adjust:exact}.sl-pic,.sl-bill,.sl-week{break-inside:avoid}.tool .stage{grid-template-columns:1fr 1.2fr;font-size:.82rem}.sl-ans dl{gap:.4rem}#sl-cost{break-before:page}#sl-call{font-size:.8rem}#sl-comp,#sl-msg,#sl-cost-p,.tool~*{display:none!important}}
+</style>
+<div class="tool" id="sl">
+<form class="tool-in no-print" onsubmit="return false">
+<div class="two">
+<div class="field">
+<label class="q" for="sl-hall">1. Where is your show?</label>
+<select id="sl-hall">
+<option value="">Pick a city</option>
+{% for h in show_labor.halls %}<option value="{{ h.id }}">{{ h.city }}: {{ h.hall }}{% if h.diy == "closed" %} (closed until 2029){% endif %}</option>
+{% endfor %}<option value="other">Somewhere else</option>
+</select>
+</div>
+<div class="field">
+<label class="q" for="sl-size">2. How big is your booth?</label>
+<select id="sl-size"><option value="100">10 by 10 feet</option><option value="200">10 by 20 feet</option><option value="400">20 by 20 feet or bigger</option></select>
+</div>
+</div>
+<div id="sl-more" hidden>
+<p class="q">3. This hall has limits, so tell us a bit more</p>
+<div class="two">
+<div class="field" data-ask="ten_feet"><label for="sl-ten">Is anything taller than 10 feet?</label><select id="sl-ten"><option value="no">No</option><option value="yes">Yes</option></select></div>
+<div class="field" data-ask="minutes"><label for="sl-time">Can one person put it up in half an hour?</label><select id="sl-time"><option value="yes">Yes</option><option value="no">No, or I'm not sure</option></select></div>
+<div class="field" data-ask="no_tools"><label for="sl-tools">Does it need tools? Even a screwdriver counts.</label><select id="sl-tools"><option value="no">No</option><option value="yes">Yes</option></select></div>
+</div>
+</div>
+</form>
+<div class="tool-out" id="sl-out">
+<div id="sl-head"><p class="big">Pick a city to see your booth.</p><p>You'll see which parts you can do yourself, what the rest cost at a real show there, and who to call.</p></div>
+<div class="stage" id="sl-stage" hidden>
+<div>
+<figure class="sl-pic"><div id="sl-pic"></div>
+<ul class="sl-key"><li><span class="sw s-yes"></span>You can do it</li><li><span class="sw s-some"></span>You can do some of it</li><li><span class="sw s-crew"></span>The crew does it</li></ul></figure>
+<fieldset style="margin:.9rem 0 0"><legend>Tap a part to see the rule and the price</legend><div class="parts" id="sl-parts"></div></fieldset>
+</div>
+<div class="sl-ans" id="sl-ans" aria-live="polite"></div>
+</div>
+</div>
+<div class="tool-in" id="sl-cost" hidden>
+<h2 id="sl-cost-h">What it could cost</h2>
+<p id="sl-cost-p"></p>
+<div class="sl-two">
+<div id="sl-crew-in">
+<div class="sl-when no-print">
+<div class="field"><label for="sl-day">Setting up</label><select id="sl-day"></select></div>
+<div class="field"><label for="sl-start">Start at</label><select id="sl-start"></select></div>
+<div class="field"><label for="sl-len">Hours</label><select id="sl-len"></select></div>
+<div class="field"><label for="sl-day2">Taking down</label><select id="sl-day2"></select></div>
+<div class="field"><label for="sl-start2">Start at</label><select id="sl-start2"></select></div>
+<div class="field"><label for="sl-len2">Hours</label><select id="sl-len2"></select></div>
+</div>
+<div id="sl-week"></div>
+</div>
+<div>
+<div class="sl-when no-print">
+<div class="field"><label for="sl-men">Crew size</label><select id="sl-men"><option value="0">None, just us</option><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option><option>8</option></select></div>
+<div class="field"><label for="sl-lb">Pounds of boxes</label><input id="sl-lb" type="number" min="0" max="20000" step="50" value="200" inputmode="numeric"></div>
+<div class="field"><label for="sl-plugs">Small outlets</label><select id="sl-plugs"><option>0</option><option selected>1</option><option>2</option><option>3</option></select></div>
+</div>
+<div id="sl-bill" aria-live="polite"></div>
+<div class="field no-print"><label for="sl-open">When does your show open? <span class="hint">Optional. We'll work out when to have your orders in.</span></label><input id="sl-open" type="date"></div>
+<p id="sl-by" role="status"></p>
+<div class="row no-print"><button type="button" id="sl-print">Print my booth and costs</button></div>
+</div>
+</div>
+</div>
+<div class="tool-in" id="sl-comp" hidden>
+<h2>How your city compares</h2>
+<div class="picks no-print" role="group" aria-label="What to compare">
+<label><input type="radio" name="sl-met" value="crew" checked> A crew member, per hour</label>
+<label><input type="radio" name="sl-met" value="boxes"> Moving 100 pounds</label>
+<label><input type="radio" name="sl-met" value="outlet"> One small outlet</label>
+</div>
+<p class="sl-note" id="sl-comp-p"></p>
+<div class="sl-cities" id="sl-cities"></div>
+</div>
+<div class="tool-in" id="sl-call" hidden></div>
+<div class="tool-in" id="sl-msg" hidden>
+<h2 id="sl-msg-h">Ask what only they can tell you</h2>
+<p>We looked for a public answer to everything above. These are the questions that don't have one, so they're in your message. Untick any you don't need. Nothing is sent from this page: you copy it, or open it in your own email.</p>
+<div class="two no-print">
+<div class="field"><label for="sl-to">Who are you asking?</label><select id="sl-to"></select></div>
+<div class="field"><label for="sl-co">Your company</label><input id="sl-co" type="text" autocomplete="organization"></div>
+<div class="field"><label for="sl-show">Name of the show</label><input id="sl-show" type="text"></div>
+<div class="field"><label for="sl-booth">Booth number</label><input id="sl-booth" type="text"></div>
+</div>
+<fieldset class="ticks"><legend>Still to ask</legend><div id="sl-qs"></div></fieldset>
+<div class="field"><label for="sl-text">Your message</label><textarea id="sl-text" rows="12" readonly></textarea></div>
+<div class="row no-print"><button type="button" class="main" id="sl-copy">Copy the message</button><button type="button" id="sl-mail">Open it in my email</button><span id="sl-done" role="status"></span></div>
+</div>
+</div>
+<script>
+(function () {
+  var D = {{ show_labor | jsonify }}, P = {{ show_prices | jsonify }};
+  {% include tools/show-labor.js %}
+})();
+</script>

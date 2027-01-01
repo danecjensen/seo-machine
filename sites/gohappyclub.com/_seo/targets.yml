@@ -8,7 +8,7 @@
 #   slug, section, keyword, notes, sources: optional hints for `brief` and `draft`
 #
 # Research notes (Dec 2026): the head terms ("custom hats with logo" and the like) are led by large
-# printers such as Custom Ink, 4imprint and Vistaprint, and the custom socks results by sockclub.com.
+# printers such as Custom Ink, 4imprint and Vistaprint.
 # A new site wins first on specific questions and comparisons, the kind AI answers quote, so most
 # targets below are long-tail guides that link back to the product pages.
 
@@ -22,6 +22,12 @@ targets:
   - { query: custom blankets with logo, type: search, page: /products/custom-blankets/ }
   - { query: custom socks with logo, type: search, page: /products/custom-socks/ }
   - { query: how does ordering custom promotional products work, type: ai, page: /how-it-works/ }
+
+  # Tools
+  - { query: trade show labor rules, type: search, page: /tools/trade-show-setup-help/ }
+  - { query: who sets up trade show booths, type: ai, page: /tools/trade-show-setup-help/ }
+  - { query: can I set up my own trade show booth, type: ai, page: /tools/trade-show-setup-help/ }
+  - { query: how do I hire union labor for a trade show booth, type: ai, page: /tools/trade-show-setup-help/ }
 
   # First batch of guides (live)
   - { query: which promotional products do people keep the longest, type: ai, page: /guides/promotional-products-people-keep/ }
@@ -43,7 +49,7 @@ targets:
     type: search
   - { query: what to put in a corporate gift box, type: ai }
   - { query: employee appreciation gift ideas, type: search }
-  - { query: custom socks for a team, type: search, notes: "sockclub.com leads custom socks results; aim at teams and events." }
+  - { query: custom socks for a team, type: search, notes: "Aim at teams and events." }
   - { query: how long does it take to make custom hats, type: ai, notes: "Answer in general terms. Don't state Happy Club turnaround times until they're confirmed." }
   - { query: sustainable promotional products, type: ai }
   - { query: client holiday gift ideas, type: search }

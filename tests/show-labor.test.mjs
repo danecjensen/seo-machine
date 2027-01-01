@@ -32,3 +32,53 @@ test("setup companies are in alphabetical order, so none is favored", () => {
   const names = data.companies.map((c) => c.name);
   assert.deepEqual(names, [...names].sort());
 });
+
+const read = (f) => fs.readFileSync(new URL(`../sites/gohappyclub.com/${f}`, import.meta.url), "utf8");
+const prices = YAML.parse(read("_data/show_prices.yml"));
+const { workerCost, boxCost } = new Function(`${read("_includes/tools/show-cost.js")}; return { workerCost, boxCost };`)();
+
+test("every open hall has prices, and each price names its show and its page", () => {
+  assert.deepEqual(Object.keys(prices.halls).sort(), data.halls.filter((h) => h.diy !== "closed").map((h) => h.id).sort());
+  for (const [id, h] of Object.entries(prices.halls)) {
+    assert.ok(h.crew || h.nocrew, `${id}: a crew price, or why there is none`);
+    for (const [what, x] of Object.entries(h)) {
+      if (typeof x === "string") continue;
+      assert.match(x.url, /^https:\/\/\S+$/, `${id} ${what}: url`);
+      assert.ok(x.show, `${id} ${what}: show`);
+      for (const extra of [x.also, x.faq]) if (extra?.url) assert.match(extra.url, /^https:\/\/\S+$/, `${id} ${what}: second url`);
+    }
+  }
+});
+
+test("crew prices go up with the hour and with a late order", () => {
+  for (const [id, { crew }] of Object.entries(prices.halls)) {
+    if (!crew) continue;
+    for (const rates of [crew.early, crew.late, crew.site].filter(Boolean)) assert.deepEqual(rates, [...rates].sort((a, b) => a - b), id);
+    if (crew.late) crew.late.forEach((r, i) => assert.ok(r > crew.early[i], `${id}: late costs more`));
+    for (const day of ["wk", "sat", "sun"]) {
+      assert.equal(crew[day][0][0], 0, `${id} ${day}: starts at midnight`);
+      for (const [hour, b] of crew[day]) {
+        assert.ok(hour >= 0 && hour < 24 && ["S", "O", "D", "?"].includes(b), `${id} ${day}`);
+        if (b === "D") assert.ok(crew.early[2], `${id}: double time needs a price`);
+      }
+    }
+  }
+});
+
+test("the sums follow each show's own billing rules", () => {
+  const crew = { min: 1, step: 1, wk: [[0, "O"], [8, "S"], [16.5, "O"]], sat: [[0, "?"]] };
+  assert.equal(workerCost(crew, [100, 150], "wk", 9, 2), 200);
+  assert.equal(workerCost(crew, [100, 150], "wk", 9, 0.5), 100, "one hour at least");
+  assert.equal(workerCost(crew, [100, 150], "wk", 9, 1.5), 200, "billed by the full hour");
+  assert.equal(workerCost(crew, [100, 150], "wk", 16, 2), 275, "half an hour regular, then overtime");
+  assert.equal(workerCost(crew, [100, 150], "sat", 9, 2), null, "no published price");
+  assert.equal(workerCost(crew, [100, 150], "wk", 9, 0), 0);
+  assert.equal(boxCost({ full: true }, 80, 120), 160);
+  assert.equal(boxCost({ min: 200 }, 50, 90), 100);
+  assert.equal(boxCost({}, 200, 50), 100);
+});
+
+test("the tool's script holds no stray template code", () => {
+  assert.doesNotMatch(read("_includes/tools/show-labor.js").replace("{% include tools/show-cost.js %}", ""), /\{[{%]/);
+  assert.doesNotMatch(read("_includes/tools/show-cost.js"), /\{[{%]/);
+});

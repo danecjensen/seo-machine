@@ -2,17 +2,21 @@
 layout: page
 title: "Trade Show Labor: Who Sets Up Your Booth?"
 heading: "Trade show labor: who sets up your booth, and who to call"
-description: "Trade show labor made simple. Pick your city and see if you can set up your own booth, who does the work, who to call and what to ask. Free, no sign-up."
+description: "Trade show labor made simple. Pick your city to see a picture of your booth, who can do each part, what crews really cost and who to call. Free, no sign-up."
 date: 2027-01-01
 last_modified_at: 2027-01-01
 keyword: "trade show labor"
 nav_title: "Trade show setup help"
-lede: "Pick your city and what you need. You'll see who to call and what to ask them."
+lede: "Pick your city. You'll see your booth, who is allowed to do each part, what it costs and who to call."
 faq:
   - q: "Who sets up booths at a trade show?"
     a: "Crews hired by the show's main contractor do most of it, and at many big halls they're union members. Which union depends on the city: Teamsters build booths in Las Vegas, stagehands do in Orlando and Atlanta, and carpenters do in New York and Houston."
   - q: "Can I set up my own trade show booth?"
     a: "Often, yes, if the people doing it are your own full-time staff. Chicago, Las Vegas, Orlando, Atlanta and Philadelphia allow it. New York, San Francisco and Southern California only allow it for small displays that need no tools."
+  - q: "How much does trade show labor cost?"
+    a: "At the shows we checked, one crew member cost from about $99 an hour in Las Vegas to $277 in Boston on a weekday morning, if you ordered early. Evenings and weekends cost about a third to three quarters more, and double at some times. Most shows charge for at least one hour."
+  - q: "How much does it cost to have my boxes moved?"
+    a: "Shows charge by weight. Most of the ones we checked charged between $71 and $341 for each 100 pounds. Ask about the smallest charge, because a light box can be billed as 100 or 200 pounds."
   - q: "How do I hire a union crew for my booth?"
     a: "Order one from the show's main contractor with the form in your exhibitor kit, or hire a setup company that brings its own crew and manager. You normally don't book the crew from the union itself."
   - q: "What is an exhibitor-appointed contractor, or EAC?"
@@ -22,7 +26,7 @@ faq:
   - q: "Is Happy Club connected to these companies and unions?"
     a: "No. We don't get paid for listing them, and none of them has endorsed this page. We make hats, totes, socks and blankets with your logo."
 ---
-<p>Setting up a booth at a big show hall isn't like setting up a table at a local fair. There are rules about who can do the work, and trade show labor rules change from city to city. This page tells you in plain words what you can do yourself, who to call for the rest and what to ask. It covers {{ show_labor.halls | size }} cities.</p>
+<p>Setting up a booth at a big show hall isn't like setting up a table at a local fair. There are rules about who can do the work, and trade show labor rules change from city to city. Tap a part of the booth below to see who can do it in your city, what a real show there charged and who to call. It covers {{ show_labor.halls | size }} cities.</p>
 {% include tools/style.html %}
 {% include tools/show-labor.html %}
 <h2>Who does what at a show</h2>
@@ -35,11 +39,15 @@ faq:
 </ul>
 <h2>Where the unions come in</h2>
 <p>At many halls the people building booths and moving boxes belong to a union. The union doesn't usually take bookings from exhibitors. It supplies workers to the contractors. In Atlanta, for example, the stagehands' union says it <a href="https://iatse834.com/" rel="noopener">supplies labor to companies</a> such as Freeman, GES, Fern and Shepard. So you call the contractor to book a crew, and the union office if you want to know who does which job.</p>
-<h2>The rules in each city</h2>
-<p>These are the same rules the tool uses, checked {{ show_labor.checked }}. Each show can add its own, and your exhibitor kit has the final word.</p>
+<h2>Where the prices come from</h2>
+<p>No price on this page is a guess. Each one comes from a price list that a real show or the hall put online, and we name it next to the price. Every show sets its own prices, so use these to plan, then check your exhibitor kit. Where we couldn't find a public answer, the tool says so and puts the question in a message you can send.</p>
+<h2>The rules and prices in each city</h2>
+<p>These are the same facts the tool uses, checked {{ show_labor.checked }}. Each show can add its own rules, and your exhibitor kit has the final word. Prices here are rounded to the dollar.</p>
 {% for h in show_labor.halls %}
 <h3 id="rules-{{ h.id }}">{{ h.city }}: {{ h.hall }}</h3>
 <p>{{ h.rule }} {{ h.carry }}</p>
+{% assign p = show_prices.halls[h.id] %}
+{% if p %}<p><strong>What it cost:</strong> {% if p.crew %}A crew member was ${{ p.crew.early[0] | round }} for a regular hour and ${{ p.crew.early[1] | round }} for overtime, ordered early (<a href="{{ p.crew.url | xml_escape }}" rel="noopener">{{ p.crew.show }}</a>).{% else %}{{ p.nocrew.text }}{% endif %}{% if p.boxes.direct %} Moving boxes straight from the truck was ${{ p.boxes.direct | round }} for each 100 pounds (<a href="{{ p.boxes.url | xml_escape }}" rel="noopener">{{ p.boxes.show }}</a>).{% endif %}{% if p.outlet.early %} One small outlet was ${{ p.outlet.early | round }} (<a href="{{ p.outlet.url | xml_escape }}" rel="noopener">{{ p.outlet.show }}</a>).{% endif %}</p>{% endif %}
 {% if h.crew.size > 0 %}<p><strong>Who does the work:</strong> {% for c in h.crew %}{{ c.who }} ({{ c.does }}){% unless forloop.last %}, {% endunless %}{% endfor %}.{% if h.desk %} <strong>Hall's help desk:</strong> {{ h.desk.name }}, <a href="tel:+1{{ h.desk.phone | remove: "-" }}">{{ h.desk.phone }}</a>.{% endif %}</p>{% endif %}
 <p class="meta">Sources: {% for s in h.sources %}<a href="{{ s.url | xml_escape }}" rel="noopener">{{ s.name }}</a>, {% endfor %}<a href="{{ show_labor.esca }}" rel="noopener">ESCA guide to labor rules</a>.</p>
 {% endfor %}

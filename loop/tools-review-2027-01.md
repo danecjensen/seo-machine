@@ -6,10 +6,24 @@ read as a first-time visitor who has never heard the trade show words.
 
 | Tool | Verdict | What was wrong | What changed |
 |---|---|---|---|
-| Trade show setup help (`/tools/trade-show-setup-help/`) | new, leads the Tools page | Nothing on the site told a newcomer who to call. | Pick a city and a need, get the local rule, who to call and a message to send. 15 halls, every fact sourced in `_data/show_labor.yml`. |
+| Trade show setup help (`/tools/trade-show-setup-help/`) | new, leads the Tools page | Nothing on the site told a newcomer who to call. | Tap a part of a drawn booth to see who may do it in your city, what a real show charged and who to call. 15 halls, every rule sourced in `_data/show_labor.yml` and every price in `_data/show_prices.yml`. |
 | Swag quantity calculator | keep and improve | It asked for a "share who will take one (%)" and gave the same number four times, once per product. | Plain questions, one number to order, how many to put out each hour, and a budget check. |
 | Logo mockup generator | keep and improve | Blank products until you uploaded a file. | Shows a typed name right away, clears a white box around a logo, warns when a logo is hard to see, saves all four as one picture. |
 | Booth checklist (was the planner) | keep, out of the spotlight | Long, full of trade words, and only for trade shows. | Works for markets and school fairs too, adds dates to a calendar. Its venue picker moved into the setup tool. |
+
+## Why use the setup tool instead of asking an AI
+
+Dane's bar: answer the questions it asks, and be better than text from an AI. The tool shows
+
+- **your booth, drawn**, colored by who may do each part under your hall's own rule;
+- **the week as a price strip**, with your set-up and take-down on it, so moving a job from
+  Saturday to a weekday morning visibly changes the bill;
+- **real prices from one named show or the hall**, with a link and the date checked, and never an estimate;
+- **cities side by side** on the same price lists;
+- a page to print for a boss, and a message holding only the questions no public page answers.
+
+Prices go stale faster than rules. Refresh `_data/show_prices.yml` from each hall's next public
+price list and change its `checked` date.
 
 ## Who would now have a reason to link
 

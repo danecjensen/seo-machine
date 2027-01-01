@@ -37,7 +37,7 @@
     var price = num("sw-price", 0, 1e6), budget = num("sw-budget", 0, 1e9);
     if (price) {
       html += "<p>At " + money(price) + " each, that comes to " + money(total * price) + " before shipping and tax.";
-      if (budget) { var can = Math.floor(budget / price + 1e-9); html += can >= total ? " It fits your budget, with " + money(budget - total * price) + " left." : " Your budget covers " + n(can) + ". You could give them only to people who talk with you, or pick something that costs less."; }
+      if (budget) { var can = Math.floor(budget / price + 1e-9); html += can >= total ? " It fits your budget, with " + money(budget - total * price) + " left." : " Your budget covers " + n(can) + ". " + (event ? "You could give them only to people who talk with you, or pick something that costs less." : "Something that costs less would reach more people."); }
       html += "</p>";
     } else if (budget) html += "<p>To fit your budget, each one can cost up to " + money(Math.floor(budget / total * 100) / 100) + ".</p>";
     $("sw-out").innerHTML = html;

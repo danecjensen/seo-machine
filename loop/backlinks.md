@@ -19,28 +19,45 @@ link spam, so the loop never drafts them:
 One link from a page that really mentions the project is fine. That's the home page Projects list on
 danecjensen.com, and nothing more there.
 
+## What an email has to offer
+
+Dane, January 1: the tools don't have enough value yet to email people about, and they need to be more
+valuable and easier for an ordinary person to understand. So every note leads with something the
+person would want even if they never linked. In order of how well each should work:
+
+1. **Dane's own story.** Founder shows need guests. Dane sends these pitches, and the loop doesn't.
+2. **What the show crew wishes exhibitors knew.** Interviews with the unions and contractors who set up
+   and take down trade shows, in plain words. They feed the Go Happy Club tool that connects exhibitors
+   with those crews. Exhibit City News runs
+   [guest columns](https://exhibitcitynews.com/author/guest-columnist/) that are useful and not
+   promotional. The contractors' association keeps a
+   [guide to which unions work each hall](https://www.esca.org/laborrulesguide).
+3. **Numbers nobody else has.** Totals from real orders. This needs Dane's records and Dane's yes.
+4. **Customer stories.** A real page about a brewery, band or run club, with its permission. No discount
+   or free product in return for a link.
+5. **Help with a deadline,** such as the SXSW guide and its Texas sales tax permit section.
+
 ## What the loop should pick up, in order
 
 1. **SXSW merch guide** (bannergoods.com, in the pull request that adds this file). Once it's live,
-   send the two SXSW notes in `drafts/2027-01-01-backlinks.md` on Dane's yes. Bookers finalize many
+   the two SXSW notes in `drafts/2027-01-01-backlinks.md` can go on Dane's yes. Bookers finalize many
    shows in February, so the notes lose their value after about February 20.
-2. **Merch figures page** (bannergoods.com, play 21 in the backlog). Primary sources only: atVenu's
-   tour sales data, venue rental terms that publish their merch cut. Hypebot, Indie on the Move and
-   music teachers link to figures like these, and Banner Goods has nothing for them to cite yet.
-3. **Merch cut calculator** (bannergoods.com). A band enters the price, cost, venue cut, seller fee and
-   card fee, and sees what it keeps per item. No sign-up, which the one in Hypebot's December article
-   asks for. Merch cuts are news: the [Raise the Bar](https://weareumaw.org/news/umaw-launches-raise-the-bar-campaign)
-   campaign got Hypebot, Digital Music News and TicketNews coverage in October 2026, so those writers
-   are the first people to tell.
-4. **More venue cards in the booth planner** (gohappyclub.com): the halls that host the most small
-   exhibitors. Then offer the planner to each state trade office or small business center nearby.
-5. **Embed for the booth planner** (gohappyclub.com). Trade show help pages can show it in place.
-6. **Two new targets a week**, added to the tables below with the exact page and the reason. Skip a
+2. **Merch figures page** (bannergoods.com, play 21 in the backlog). Primary sources only.
+3. **Merch cut calculator** (bannergoods.com). A band enters the price, cost and venue cut, and sees
+   what it keeps per item. No sign-up. Merch cuts are news: the
+   [Raise the Bar](https://weareumaw.org/news/umaw-launches-raise-the-bar-campaign) campaign got
+   coverage in several music outlets in October 2026.
+4. **Two new targets a week**, added to the tables below with the exact page and the reason. Skip a
    site if it sells links, asks for a badge or sells the same products.
+
+Don't send or draft more notes about the swag calculator, the booth planner or the merch table planner
+until each is simpler and more useful. The test is whether you'd send it to a friend who asked.
 
 Log each play in `experiments.md` as usual. Every note still goes out only on Dane's yes.
 
 ## bannergoods.com
+
+Rows that link to the merch table planner are on hold.
 
 | Site and page | Link to | Why they'd link |
 |---|---|---|
@@ -56,6 +73,8 @@ Log each play in `experiments.md` as usual. Every note still goes out only on Da
 | [Texas Music Office industry database](https://gov.texas.gov/music) | Home page | State directory with a merchandise side. Dane registers |
 
 ## gohappyclub.com
+
+All of these are on hold until the tools improve.
 
 | Site and page | Link to | Why they'd link |
 |---|---|---|

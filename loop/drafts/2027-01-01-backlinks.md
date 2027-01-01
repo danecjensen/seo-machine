@@ -3,7 +3,9 @@
 Nothing here has been sent or posted. Each item waits on Dane's yes. One note per site, no trade
 and no payment offered. Targets and reasons are in `../backlinks.md`.
 
-## Ready now
+## On hold (Dane, January 1)
+
+The tools need more value before these go. Rewrite them around what's new when they do.
 
 ### Made in Iowa (Booth Boss), merch table planner
 

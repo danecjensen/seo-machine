@@ -43,3 +43,7 @@ A [custom hat](/products/custom-hats/) with the neighborhood name or "New on [st
 If you close homes every month, order a batch of blankets, totes or socks with a design you can personalize, and add the address or date for each buyer. The free [swag quantity calculator](/tools/swag-quantity-calculator/) helps you size a year's order from the number of closings you expect, and our [client holiday gift ideas](/guides/client-holiday-gift-ideas/) cover the gifts you send past clients in December. Check your brokerage's gift policy before you set a budget.
 
 Custom gifts are made to order, so tell us your next closing date when you [sign up for a quote and a proof](/signup/), and read [how it works](/how-it-works/) for the steps.
+
+## Related guides
+
+Choosing the tote? [Canvas vs cotton tote bags](/guides/canvas-vs-cotton-tote-bags/) compares the two, and [what to put in a corporate gift box](/guides/what-to-put-in-a-corporate-gift-box/) has ideas for filling it.

@@ -30,3 +30,7 @@ The reason is simple. In the Quality Logo Products survey, 84% of people said th
 - **Pick something people use:** a [custom hat](/products/custom-hats/), a [tote bag](/products/custom-tote-bags/) or a [blanket](/products/custom-blankets/) gets used far more than a desk trinket.
 - **Spend on quality:** a soft, well-made item is the one that survives the next closet clean-out.
 - **Make it look good:** a clean logo on a color people like to wear beats a loud one. See [embroidered vs printed hats](/guides/embroidered-vs-printed-hats/) for how the logo method changes the look.
+
+## Related guides
+
+Picking materials? Compare [canvas vs cotton tote bags](/guides/canvas-vs-cotton-tote-bags/) and [trucker hats vs baseball caps](/guides/trucker-hat-vs-baseball-cap/), read about [sustainable promotional products](/guides/sustainable-promotional-products/), and see your logo on each item with the free [logo mockup generator](/tools/logo-mockup-generator/).

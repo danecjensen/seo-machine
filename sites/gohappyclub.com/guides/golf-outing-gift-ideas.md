@@ -50,3 +50,7 @@ Sponsors pay for the outing, so plan where each name goes before you order. Put 
 Count every player, then add volunteers, sponsors and staff, and a few spares for late sign-ups. The free [swag quantity calculator](/tools/swag-quantity-calculator/) does the math and splits the total across colors. For other events, see [trade show giveaways people keep](/guides/trade-show-giveaways-people-keep/) and [branded merch for nonprofits](/guides/branded-merch-for-nonprofits/).
 
 Custom gifts are made to order, so tell us your tee time and player count when you [sign up for a quote and a proof](/signup/), and read [how it works](/how-it-works/) for the steps.
+
+## Related guides
+
+Planning the caps? Compare [trucker hats vs baseball caps](/guides/trucker-hat-vs-baseball-cap/) and check [how long custom hats take to make](/guides/how-long-does-it-take-to-make-custom-hats/). For matching pairs for every foursome, see [custom socks for a team](/guides/custom-socks-for-a-team/).

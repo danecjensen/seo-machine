@@ -80,3 +80,7 @@ Every figure here comes from surveys that the industry's own trade groups paid f
 You're welcome to quote any figure on this page. Please cite the original study, linked next to each number, and link to this page if it saved you the search: `https://gohappyclub.com/guides/promotional-products-statistics/`. We check the sources and update the page when PPAI or ASI publish new editions.
 
 Planning an order? The free [swag quantity calculator](/tools/swag-quantity-calculator/) works out how many to get, and [are promotional products worth it?](/guides/are-promotional-products-worth-it/) weighs the cost.
+
+## Related guides
+
+For gear that lasts, see [sustainable promotional products](/guides/sustainable-promotional-products/) and [school spirit wear ideas](/guides/school-spirit-wear-ideas/).

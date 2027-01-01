@@ -279,8 +279,9 @@
     if (lb) { var b = p.boxes, w = b.ware ? Math.round(boxCost(b, 100, lb)) : lb; rows += row("Moving boxes", b.ware ? lb + " pounds" + (w > lb ? ", billed as " + w : "") + (b.ware === b.direct ? "" : b.ware < b.direct ? ", sent early to the warehouse" : ", sent straight to the show") : lb + " pounds, sent straight to the show", e.boxes); used.push(b); }
     if (plugs) { rows += row(plugs + (plugs === 1 ? " small outlet" : " small outlets"), p.outlet.early ? "Ordered early" : "The price after the cut-off. We couldn't see the earlier one", e.plugs); used.push(p.outlet); }
     var gap = men && (e.up === null || e.down === null);
+    var late = (men && c && c.late ? ["crew"] : []).concat(plugs && p.outlet.early && p.outlet.late ? ["power"] : []);
     $("sl-bill").innerHTML = '<table class="sl-bill"><tbody>' + (rows || "<tr><td>Nothing to add up yet.</td></tr>") + (rows ? "<tr><th scope=\"row\">" + (gap ? "Total without the crew" : "Total, ordered early") + "</th><td>" + usd(e.sum) + "</td></tr>" : "") + "</table>" +
-      (l.sum > e.sum && !gap ? "<p><strong>Order late and the same plan is " + usd(l.sum) + ".</strong> That's " + usd(l.sum - e.sum) + " more for nothing extra.</p>" : "") +
+      (l.sum > e.sum && !gap ? "<p><strong>Order the " + late.join(" and the ") + " late and this plan is " + usd(l.sum) + ".</strong> That's " + usd(l.sum - e.sum) + " more for the same thing." + (men && !c.late ? " We couldn't see what that show charged for a late crew." : "") + "</p>" : "") +
       (men && !gap && verdict(h)[0] === "yes" ? "<p>Your own staff can set this one up. Doing that takes off the " + usd(e.up + e.down) + " for the crew.</p>" : "") +
       (used.length ? '<p class="sl-note">Before tax, at prices from ' + used.filter(function (x, i) { return used.map(function (u) { return u.show; }).indexOf(x.show) === i; }).map(function (x) { return link(x.url, x.show); }).join(", ") + ". Checked " + esc(P.checked) + ". Your show sets its own, and this leaves out internet, furniture and shipping.</p>" : "");
     due();
@@ -296,7 +297,7 @@
 
   function compare() {
     var m = document.querySelector("input[name=sl-met]:checked").value, me = hallSel.value;
-    var val = function (id) { var p = P.halls[id], x = p[m]; if (!x) return { v: null, show: "No public price found" }; var v = m === "crew" ? x.early[0] : m === "boxes" ? (x.ware ? Math.min(x.ware, x.direct) : 0) : x.early || x.site; return { v: v, show: x.show + (m === "boxes" && !x.ware ? ", sent straight to the show" : m === "outlet" && !x.early ? ", ordered late" : "") }; };
+    var val = function (id) { var p = P.halls[id], x = p[m]; if (!x) return { v: null, show: "" }; var v = m === "crew" ? x.early[0] : m === "boxes" ? (x.ware ? Math.min(x.ware, x.direct) : 0) : x.early || x.site; return { v: v, show: x.show + (m === "boxes" && !x.ware ? ", sent straight to the show" : m === "outlet" && !x.early ? ", ordered late" : "") }; };
     var rows = D.halls.filter(function (h) { return P.halls[h.id]; }).map(function (h) { var x = val(h.id); return { id: h.id, city: h.city, v: x.v, show: x.show }; }).sort(function (a, b) { return (b.v === null ? -1 : b.v) - (a.v === null ? -1 : a.v); });
     var top = rows[0].v;
     $("sl-comp-p").textContent = { crew: "One regular weekday hour, ordered early.", boxes: "The cheaper of sending boxes early or straight to the show.", outlet: "The smallest outlet, 500 watts, for the whole show." }[m] + " Each figure comes from one show, and shows in the same hall can differ a lot, so use this as a guide. Tap a city to switch to it.";

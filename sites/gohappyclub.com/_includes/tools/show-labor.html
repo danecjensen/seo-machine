@@ -25,6 +25,7 @@
 .sl-ans dd{margin:.1rem 0 0}
 .sl-ans dd a,.sl-note a{font-size:.9em}
 .tool .fig{font:800 clamp(1.9rem,6vw,2.8rem)/1 var(--font-heading);display:block;margin:.1rem 0 .2rem}
+.tool .sl-two:has(> #sl-crew-in[hidden]){grid-template-columns:minmax(0,36rem)}
 .sl-week{position:relative;margin:.5rem 0 1rem}
 .sl-week .wk{display:grid;grid-template-columns:5.2rem 1fr;align-items:center;gap:.5rem;margin:0 0 .35rem;font-weight:700;font-size:.92rem}
 .sl-week .bar{position:relative;height:2.7rem;border:2px solid var(--ink);background:#fff;overflow:hidden;cursor:pointer}
@@ -55,7 +56,7 @@
 .tool-in+.tool-in{border-top:2px solid var(--ink)}
 .sl-note{font-size:.92rem;color:var(--muted)}
 @media(min-width:54rem){.tool .stage{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}.tool .stage>:first-child{position:sticky;top:1rem}.tool .sl-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 2rem;align-items:start}}
-@media print{.sl-pic,.sl-week .bar i,.sl-week .bar u,.sw,.tool .parts em,.sl-cities i{-webkit-print-color-adjust:exact;print-color-adjust:exact}.sl-ans,.sl-pic,.sl-bill,.sl-week{break-inside:avoid}.tool .stage{grid-template-columns:1fr 1.2fr}}
+@media print{.sl-pic,.sl-week .bar i,.sl-week .bar u,.sw,.tool .parts em,.sl-cities i{-webkit-print-color-adjust:exact;print-color-adjust:exact}.sl-pic,.sl-bill,.sl-week{break-inside:avoid}.tool .stage{grid-template-columns:1fr 1.2fr;font-size:.82rem}.sl-ans dl{gap:.4rem}#sl-cost{break-before:page}#sl-call{font-size:.8rem}#sl-comp,#sl-msg,#sl-cost-p,.tool~*{display:none!important}}
 </style>
 <div class="tool" id="sl">
 <form class="tool-in no-print" onsubmit="return false">
@@ -97,7 +98,6 @@
 <h2 id="sl-cost-h">What it could cost</h2>
 <p id="sl-cost-p"></p>
 <div class="sl-two">
-<div>
 <div id="sl-crew-in">
 <div class="sl-when no-print">
 <div class="field"><label for="sl-day">Setting up</label><select id="sl-day"></select></div>
@@ -108,7 +108,6 @@
 <div class="field"><label for="sl-len2">Hours</label><select id="sl-len2"></select></div>
 </div>
 <div id="sl-week"></div>
-</div>
 </div>
 <div>
 <div class="sl-when no-print">

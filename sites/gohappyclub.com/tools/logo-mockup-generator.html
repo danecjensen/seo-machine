@@ -1,0 +1,136 @@
+---
+layout: page
+title: "Free Logo Mockup Generator for Merch"
+heading: "Logo mockup generator: see your name on a hat, tote, sock or blanket"
+description: "A free logo mockup generator. Type a name or add your logo and see it on a hat, tote bag, sock and blanket. Save one picture to share. No sign-up."
+date: 2026-12-20
+last_modified_at: 2027-01-01
+keyword: "logo mockup generator"
+nav_title: "Logo mockup generator"
+lede: "Type a name or add your logo. You'll see it on all four right away."
+faq:
+  - q: "What is a mockup?"
+    a: "It's a quick picture of how something could look before it's made. This one shows your name or logo on a hat, a tote bag, a sock and a blanket."
+  - q: "What if I don't have a logo?"
+    a: "Type your name, your team or your business, and the tool draws it in plain letters. It's enough to compare products and colors."
+  - q: "My logo has a white box around it. Can I fix that?"
+    a: "Yes. Keep \"Remove the white background\" ticked and the tool clears the white around your logo. White parts inside the logo stay."
+  - q: "Is my logo uploaded anywhere?"
+    a: "No. The pictures are drawn in your browser, and your logo never leaves your device."
+  - q: "Is this what my finished product will look like?"
+    a: "It's a sketch. Before we make anything, we send you a proof with your logo's real size, place and colors, and you approve it."
+---
+<p>This free logo mockup generator lets you see an idea before you spend anything. Type a name or add a logo, pick a color, and save a picture to show your boss, your team or your client. Everything is drawn in your browser, so your logo never leaves your device.</p>
+{% include tools/style.html %}
+<style>.mk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}.mk-grid figure{margin:0;border:2px solid var(--ink);background:#fff;padding:.75rem;text-align:center}.mk-grid svg{display:block;width:100%;height:auto}.mk-grid figcaption{font-weight:700;margin:.25rem 0 .5rem}</style>
+<div class="tool" id="mk">
+<form class="tool-in" onsubmit="return false">
+<div class="two">
+<div class="field"><label class="q" for="mk-text">1. Type a name</label><input id="mk-text" type="text" maxlength="40" value="Your Name"><span class="hint">A business, a team, a family, anything.</span></div>
+<div class="field"><label class="q" for="mk-file">Or add your logo</label><input id="mk-file" type="file" accept="image/png,image/svg+xml,image/jpeg,image/webp"><span class="hint">A photo or screenshot of it works too. <button type="button" id="mk-clear" hidden>Go back to the typed name</button></span></div>
+<div class="field"><label class="q" for="mk-color">2. Pick a product color</label><select id="mk-color"><option value="#1f2937">Black</option><option value="#1e3a5f">Navy</option><option value="#9ca3af">Gray</option><option value="#efe6d2" selected>Natural</option><option value="#ffffff">White</option><option value="#b91c1c">Red</option><option value="#166534">Forest green</option></select></div>
+<div class="field" id="mk-ink-f"><label class="q" for="mk-ink">Pick a letter color</label><select id="mk-ink"><option value="">Choose for me</option><option value="#111111">Black</option><option value="#ffffff">White</option><option value="#c2410c">Orange</option><option value="#1d4ed8">Blue</option><option value="#b91c1c">Red</option><option value="#eab308">Gold</option></select></div>
+<div class="field"><label class="q" for="mk-size">3. Make it bigger or smaller</label><input id="mk-size" type="range" min="25" max="100" value="65"></div>
+<div class="field" id="mk-bg-f" hidden><div class="ticks"><label><input id="mk-bg" type="checkbox" checked><span>Remove the white background</span></label></div></div>
+</div>
+</form>
+<div class="tool-out">
+<p id="mk-tip" role="status"></p>
+<div class="mk-grid">
+<figure><svg id="mk-cap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Hat with your name or logo"><path class="fill" d="M52 150C50 78 98 34 150 34s100 44 98 116c-30-12-166-12-196 0Z" stroke="#00000055" stroke-width="2"/><path d="M150 34c-34 26-46 66-46 108M150 34c34 26 46 66 46 108" fill="none" stroke="#00000026" stroke-width="2"/><path class="fill" d="M52 150c30-12 166-12 196 0 20 12 30 26 30 36-44-20-212-20-256 0 0-10 10-24 30-36Z" stroke="#00000055" stroke-width="2"/><path d="M36 168c50-18 178-18 228 0" fill="none" stroke="#00000033" stroke-width="2" stroke-dasharray="5 4"/><circle class="fill" cx="150" cy="33" r="6" stroke="#00000055"/><image class="art" data-cx="150" data-cy="98" data-w="104" data-h="62"/></svg><figcaption>Hat</figcaption><button type="button" data-save="mk-cap">Save this picture</button></figure>
+<figure><svg id="mk-tote" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Tote bag with your name or logo"><path d="M112 76C112 4 188 4 188 76" fill="none" stroke="#00000066" stroke-width="8"/><path class="fill" d="M76 66H224L232 210H68Z" stroke="#00000055" stroke-width="2"/><path d="M76 78H224" stroke="#00000033" stroke-width="2" stroke-dasharray="5 4"/><image class="art" data-cx="150" data-cy="142" data-w="128" data-h="100"/></svg><figcaption>Tote bag</figcaption><button type="button" data-save="mk-tote">Save this picture</button></figure>
+<figure><svg id="mk-sock" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Sock with your name or logo"><path class="fill" d="M104 10H180V128c0 14 10 22 28 28l34 12c26 9 24 44-4 44H150c-30 0-46-16-46-44Z" stroke="#00000055" stroke-width="2"/><path d="M104 10H180V34H104Z" fill="#00000022"/><path d="M104 150c20-4 40 12 44 62M222 161c-14 12-16 36-8 51" fill="none" stroke="#00000033" stroke-width="2"/><image class="art" data-cx="142" data-cy="86" data-w="62" data-h="76"/></svg><figcaption>Sock</figcaption><button type="button" data-save="mk-sock">Save this picture</button></figure>
+<figure><svg id="mk-blanket" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Blanket with your name or logo"><path d="M34 196v12M50 196v12M66 196v12M82 196v12M98 196v12M114 196v12M130 196v12M146 196v12M162 196v12M178 196v12M194 196v12M210 196v12M226 196v12M242 196v12M258 196v12M266 196v12" stroke="#00000055" stroke-width="3"/><rect class="fill" x="28" y="20" width="244" height="178" rx="5" stroke="#00000055" stroke-width="2"/><rect x="40" y="32" width="220" height="154" rx="3" fill="none" stroke="#00000033" stroke-width="2" stroke-dasharray="6 4"/><image class="art" data-cx="150" data-cy="109" data-w="180" data-h="120"/></svg><figcaption>Blanket</figcaption><button type="button" data-save="mk-blanket">Save this picture</button></figure>
+</div>
+<div class="row"><button type="button" class="main" id="mk-all">Save all four as one picture</button></div>
+</div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var IDS = ["mk-cap", "mk-tote", "mk-sock", "mk-blanket"], photo = null, art = "", shade = null;
+  function rgb(hex) { return [1, 3, 5].map(function (i) { return parseInt(hex.substr(i, 2), 16); }); }
+  function light(c) { var v = c.map(function (x) { x /= 255; return x <= .03928 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; }
+  function contrast(a, b) { var x = light(a), y = light(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
+  function canvas(w, h) { var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }
+  function drawName() {
+    var words = ($("mk-text").value.trim() || "Your Name").split(/\s+/), lines = [], product = rgb($("mk-color").value);
+    words.forEach(function (w) { var last = lines[lines.length - 1]; if (last && (last + " " + w).length <= 10) lines[lines.length - 1] = last + " " + w; else lines.push(w); });
+    var ink = $("mk-ink").value || (contrast(product, [255, 255, 255]) > contrast(product, [17, 17, 17]) ? "#ffffff" : "#111111");
+    var font = "800 100px Unbounded, system-ui, sans-serif", ctx = canvas(1, 1).getContext("2d");
+    ctx.font = font;
+    var w = Math.max.apply(null, lines.map(function (l) { return ctx.measureText(l).width; })) + 20, c = canvas(Math.ceil(w), lines.length * 115 + 20);
+    ctx = c.getContext("2d"); ctx.font = font; ctx.fillStyle = ink; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    lines.forEach(function (l, i) { ctx.fillText(l, w / 2, 10 + 115 * i + 60); });
+    shade = rgb(ink);
+    return c.toDataURL("image/png");
+  }
+  function drawLogo() {
+    var iw = photo.naturalWidth || 600, ih = photo.naturalHeight || 400, k = Math.min(1, 900 / Math.max(iw, ih));
+    var w = Math.max(1, Math.round(iw * k)), h = Math.max(1, Math.round(ih * k)), c = canvas(w, h), ctx = c.getContext("2d");
+    ctx.drawImage(photo, 0, 0, w, h);
+    var img = ctx.getImageData(0, 0, w, h), d = img.data;
+    if ($("mk-bg").checked) {
+      var seen = new Uint8Array(w * h), todo = [], x, y;
+      var pale = function (p) { var i = p * 4; return d[i + 3] < 10 || (d[i] > 232 && d[i + 1] > 232 && d[i + 2] > 232); };
+      var add = function (p) { if (!seen[p] && pale(p)) { seen[p] = 1; todo.push(p); } };
+      for (x = 0; x < w; x++) { add(x); add((h - 1) * w + x); }
+      for (y = 0; y < h; y++) { add(y * w); add(y * w + w - 1); }
+      while (todo.length) { var p = todo.pop(), px = p % w; if (px) add(p - 1); if (px < w - 1) add(p + 1); if (p >= w) add(p - w); if (p < w * (h - 1)) add(p + w); }
+      for (x = 0; x < seen.length; x++) if (seen[x]) d[x * 4 + 3] = 0;
+      ctx.putImageData(img, 0, 0);
+    }
+    var sum = [0, 0, 0], n = 0;
+    for (var i = 0; i < d.length; i += 16) if (d[i + 3] > 128) { sum[0] += d[i]; sum[1] += d[i + 1]; sum[2] += d[i + 2]; n++; }
+    shade = n ? sum.map(function (v) { return v / n; }) : null;
+    return c.toDataURL("image/png");
+  }
+  function place() {
+    var color = $("mk-color").value, scale = $("mk-size").value / 65;
+    document.querySelectorAll("#mk .fill").forEach(function (el) { el.setAttribute("fill", color); });
+    document.querySelectorAll("#mk .art").forEach(function (el) {
+      var g = function (k) { return +el.getAttribute("data-" + k); }, w = g("w") * scale, h = g("h") * scale;
+      el.setAttribute("width", w); el.setAttribute("height", h); el.setAttribute("x", g("cx") - w / 2); el.setAttribute("y", g("cy") - h / 2); el.setAttribute("href", art);
+    });
+    var name = $("mk-color").selectedOptions[0].text.toLowerCase();
+    $("mk-tip").textContent = shade && contrast(shade, rgb(color)) < 2 ? "This is hard to see on " + name + ". Try a " + (light(rgb(color)) > .3 ? "darker" : "lighter") + " product color." : "Here's how it could look on " + name + ".";
+  }
+  function draw() { art = photo ? drawLogo() : drawName(); $("mk-bg-f").hidden = $("mk-clear").hidden = !photo; $("mk-ink-f").hidden = !!photo; place(); }
+  $("mk-file").addEventListener("change", function () {
+    var f = this.files && this.files[0]; if (!f) return;
+    var r = new FileReader();
+    r.onload = function () { var i = new Image(); i.onload = function () { photo = i; draw(); }; i.onerror = function () { $("mk-tip").textContent = "That file didn't open as a picture. Try a PNG or JPG."; }; i.src = r.result; };
+    r.readAsDataURL(f);
+  });
+  $("mk-clear").addEventListener("click", function () { photo = null; $("mk-file").value = ""; draw(); });
+  ["mk-text", "mk-ink", "mk-color", "mk-bg"].forEach(function (id) { $(id).addEventListener("input", draw); });
+  $("mk-size").addEventListener("input", place);
+  function picture(id) {
+    return new Promise(function (done) {
+      var i = new Image(); i.onload = function () { done(i); };
+      var copy = $(id).cloneNode(true); copy.setAttribute("width", 900); copy.setAttribute("height", 660);
+      i.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(new XMLSerializer().serializeToString(copy));
+    });
+  }
+  function save(ids, name) {
+    Promise.all(ids.map(picture)).then(function (pics) {
+      var cols = pics.length > 1 ? 2 : 1, c = canvas(900 * cols, 660 * Math.ceil(pics.length / cols)), ctx = c.getContext("2d");
+      ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height);
+      pics.forEach(function (p, i) { ctx.drawImage(p, i % cols * 900, Math.floor(i / cols) * 660, 900, 660); });
+      var a = document.createElement("a"); a.download = name + ".png"; a.href = c.toDataURL("image/png"); a.click();
+    });
+  }
+  document.querySelectorAll("[data-save]").forEach(function (b) { b.addEventListener("click", function () { var id = b.getAttribute("data-save"); save([id], id.replace("mk-", "my-")); }); });
+  $("mk-all").addEventListener("click", function () { save(IDS, "my-merch-ideas"); });
+  draw();
+  if (document.fonts && document.fonts.load) document.fonts.load("800 20px Unbounded").then(function () { if (!photo) draw(); });
+})();
+</script>
+<h2>Tips for a picture that looks good</h2>
+<ul>
+<li><strong>Try a light color and a dark one.</strong> A dark logo can disappear on black or navy.</li>
+<li><strong>Keep it simple for small spots.</strong> A sock or a hat has less room than a blanket, so a short name or a simple shape reads better there. Here's <a href="/guides/how-to-design-a-logo-for-embroidery/">how to design a logo for stitching</a>.</li>
+<li><strong>Use the biggest file you have.</strong> A tiny picture looks fuzzy when it's stretched.</li>
+</ul>
+<h2>When you like what you see</h2>
+<p>These are sketches to help you choose. <a href="/signup/">Sign up</a> and tell us what you'd like to make. We'll send a free quote and a proof, which is a picture of the real thing for you to approve. You can also work out <a href="/tools/swag-quantity-calculator/">how many to order</a>, or look at our <a href="/products/custom-hats/">hats</a>, <a href="/products/custom-tote-bags/">tote bags</a>, <a href="/products/custom-socks/">socks</a> and <a href="/products/custom-blankets/">blankets</a>.</p>

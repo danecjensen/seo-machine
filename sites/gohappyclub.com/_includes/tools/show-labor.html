@@ -1,0 +1,189 @@
+<div class="tool" id="sl">
+<form class="tool-in no-print" onsubmit="return false">
+<div class="field">
+<label class="q" for="sl-hall">1. Where is your show?</label>
+<select id="sl-hall">
+<option value="">Pick a city</option>
+{% for h in show_labor.halls %}<option value="{{ h.id }}">{{ h.city }}: {{ h.hall }}{% if h.diy == "closed" %} (closed until 2029){% endif %}</option>
+{% endfor %}<option value="other">Somewhere else</option>
+</select>
+</div>
+<fieldset>
+<legend>2. What do you need help with?</legend>
+<div class="picks">
+<label><input type="radio" name="sl-need" value="setup" checked> Setting up and taking down my booth</label>
+<label><input type="radio" name="sl-need" value="boxes"> Getting my boxes to the booth</label>
+<label><input type="radio" name="sl-need" value="power"> Power</label>
+<label><input type="radio" name="sl-need" value="internet"> Internet</label>
+<label><input type="radio" name="sl-need" value="sign"> Hanging a sign from the ceiling</label>
+<label><input type="radio" name="sl-need" value="problem"> A problem at the show</label>
+</div>
+</fieldset>
+<div id="sl-more" hidden>
+<p class="q">3. About your booth</p>
+<div class="two">
+<div class="field" data-ask="sqft"><label for="sl-size">How big is it?</label><select id="sl-size"><option value="100">10 by 10 feet or smaller</option><option value="200">10 by 20 feet</option><option value="400">Bigger than that</option></select></div>
+<div class="field" data-ask="ten_feet"><label for="sl-ten">Is any side, or the height, over 10 feet?</label><select id="sl-ten"><option value="no">No</option><option value="yes">Yes</option></select></div>
+<div class="field" data-ask="minutes"><label for="sl-time">Can one person put it up in half an hour?</label><select id="sl-time"><option value="yes">Yes</option><option value="no">No, or I'm not sure</option></select></div>
+<div class="field" data-ask="no_tools"><label for="sl-tools">Does it need tools? Even a screwdriver counts.</label><select id="sl-tools"><option value="no">No</option><option value="yes">Yes</option></select></div>
+</div>
+</div>
+</form>
+<div class="tool-out" id="sl-out" aria-live="polite">
+<p class="big">Pick a city to see who to call.</p>
+<p>You'll get the local rule, phone numbers and a list of questions to ask.</p>
+</div>
+<div class="tool-in" id="sl-msg" hidden>
+<h2 id="sl-msg-h">Ask them your questions</h2>
+<p>Untick anything you don't need. The message below changes as you go. Nothing is sent from this page: you copy it, or open it in your own email.</p>
+<div class="two no-print">
+<div class="field"><label for="sl-to">Who are you asking?</label><select id="sl-to"></select></div>
+<div class="field"><label for="sl-co">Your company</label><input id="sl-co" type="text" autocomplete="organization"></div>
+<div class="field"><label for="sl-show">Name of the show</label><input id="sl-show" type="text"></div>
+<div class="field"><label for="sl-booth">Booth number</label><input id="sl-booth" type="text"></div>
+</div>
+<fieldset class="ticks"><legend>Questions to ask</legend><div id="sl-qs"></div></fieldset>
+<div class="field"><label for="sl-text">Your message</label><textarea id="sl-text" rows="14" readonly></textarea></div>
+<div class="row no-print"><button type="button" class="main" id="sl-copy">Copy the message</button><button type="button" id="sl-mail">Open it in my email</button><button type="button" id="sl-print">Print this page</button><span id="sl-done" role="status"></span></div>
+</div>
+</div>
+<script>
+(function () {
+  var D = {{ show_labor | jsonify }};
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var KIT = "your exhibitor kit, the packet of forms and rules the show sends after you book a booth";
+  var ABOUT = { setup: "setting up and taking down our booth", boxes: "getting our boxes to and from our booth", power: "power for our booth", internet: "internet for our booth", sign: "hanging a sign above our booth", problem: "a problem with our booth" };
+  var SUBJECT = { setup: "Setting up our booth", boxes: "Moving boxes to our booth", power: "Power for our booth", internet: "Internet for our booth", sign: "Hanging a sign above our booth", problem: "A problem with our booth" };
+  var Q = {
+    setup: {
+      contractor: ["What does a setup crew cost per hour, and what is the shortest time you charge for?", "When does the price go up, such as evenings, weekends or late orders?", "Do we have to be there while the crew works, or can you run the job for us?", "What do you need from us first: photos, instructions or a floor plan?", "Who takes the booth down after the show, and do we order that now?", "Which parts can our own staff do? Do the business owner and part-time staff count?"],
+      company: ["Do you work at this hall, and will you register with the show for us?", "What is the full price to set up and take down, and what could change it?", "Is the local union crew included in that price?", "Who sends the show your insurance papers, and by what date?", "Who will be our contact at the show, and how do we reach them?"]
+    },
+    boxes: { contractor: ["Can we carry our own boxes in? Through which door, and can we use a cart?", "What does it cost to have you move our boxes, and is there a minimum charge?", "Should we ship early to your warehouse or straight to the show?", "What address and dates go on the label?", "Where do our empty boxes go during the show?", "What paperwork do we fill in so our boxes get shipped home?"] },
+    power: { provider: ["What does one ordinary outlet cost, and when does the lower price end?", "Where in the booth will the outlet be, and can we move it?", "Can we plug in our own laptop, lamps and screen?", "Does the power stay on overnight?", "What kind of extension cord or power strip can we bring?"] },
+    internet: { provider: ["Is the free wifi good enough to take card payments?", "What does a paid connection cost, and when does the lower price end?", "How many devices can use it?", "Can we use our own phone hotspot or router?", "Who do we call if it stops working during the show?"] },
+    sign: { contractor: ["Can we hang a sign above our booth, and how high?", "What does it cost to put it up and take it down?", "What is the last day to order it and send in our sign?", "How heavy can it be, and what do you need to know about it?", "Who packs it up after the show?"] },
+    problem: { contractor: ["A worker told us we can't do this ourselves. Which rule is that, and where is it written?", "What can we do right now so the booth is ready on time?", "We don't agree with a charge. Who can go over it with us before we leave?", "Our boxes haven't arrived. Can you check where they are?"] }
+  };
+  Q.power.contractor = Q.power.provider; Q.internet.contractor = Q.internet.provider; Q.sign.hall = Q.sign.contractor;
+  var ORG = ["Which company is the show's official contractor, and how do we reach them?", "Can you send us the exhibitor kit, or a link to it?", "What are the last days to order help at the lower price?"];
+  var hallSel = $("sl-hall"), text = $("sl-text"), to = $("sl-to"), off = {};
+  function need() { return document.querySelector("input[name=sl-need]:checked").value; }
+  function hall() { return D.halls.filter(function (h) { return h.id === hallSel.value; })[0]; }
+  function tel(p) { return '<a href="tel:+1' + p.replace(/\D/g, "") + '">' + p + "</a>"; }
+  function reach(c) {
+    var out = [];
+    if (c.phone) out.push("Call " + tel(c.phone));
+    if (c.email) out.push((out.length ? "or email " : "Email ") + '<a href="mailto:' + esc(c.email) + '">' + esc(c.email) + "</a>");
+    return (out.length ? out.join(" ") + ". " : "") + (c.note ? esc(c.note) : "");
+  }
+  function card(title, body) { return "<li><strong>" + esc(title) + "</strong><br>" + body + "</li>"; }
+  function verdict(h) {
+    if (h.diy === "yes") return ["Yes, your own staff can set up your booth.", ""];
+    if (h.diy === "closed") return ["This hall is closed until 2029.", ""];
+    var l = h.limits, why = [];
+    if (l.sqft && +$("sl-size").value > l.sqft) why.push("it's bigger than 10 by 10 feet");
+    if (l.ten_feet && $("sl-ten").value === "yes") why.push("it's over 10 feet");
+    if (l.minutes && $("sl-time").value === "no") why.push("one person can't finish it in half an hour");
+    if (l.no_tools && $("sl-tools").value === "yes") why.push("it needs tools");
+    return why.length ? ["No, you'll need the show's crew.", "That's because " + why.join(" and ") + "."] : ["Yes, this one looks small enough to do yourself.", ""];
+  }
+  function contractorCard(what) {
+    return card("The show's main contractor", what + " The organizer picks this company for each show. Its name and order forms are in " + KIT + ". Shows often use one of these: " +
+      D.contractors.map(function (c) { return '<a href="' + c.url + '" rel="noopener">' + esc(c.name) + "</a> " + tel(c.phone); }).join(", ") + ".") +
+      card("Don't know who the contractor is?", "Ask the show organizer, the people you booked your booth with. Choose \"The show organizer\" under \"Who are you asking?\" below and the message is written for you.");
+  }
+  function render() {
+    var h = hall(), n = need(), other = hallSel.value === "other";
+    var ask = h && h.diy === "limit" && n === "setup";
+    $("sl-more").hidden = !ask;
+    if (ask) Array.prototype.forEach.call(document.querySelectorAll("#sl-more [data-ask]"), function (el) { el.hidden = !h.limits[el.getAttribute("data-ask")]; });
+    $("sl-msg").hidden = !(h || other);
+    if (!h && !other) return;
+    var closed = h && h.diy === "closed", big = "", body = "", list = "", tos = [["contractor", "The show's main contractor"]];
+    if (n === "setup") {
+      var v = h ? verdict(h) : ["It depends on the hall.", ""];
+      big = v[0];
+      body = "<p>" + esc(v[1] ? v[1] + " " : "") + esc(h ? h.rule : "At many halls your own full-time staff can set up your booth. Some halls only allow it for a small display that needs no tools. The contractors' trade group lists the rule for most big US halls.") + "</p>";
+      if (h && !closed) body += "<p>\"Your own staff\" means people on your payroll. Friends, family and day workers usually don't count, so bring ID or a pay stub.</p>";
+      list = contractorCard("Call them first to book a crew.");
+      if (!(h && h.no_outside)) {
+        list += card("A setup company you hire yourself", "They send a crew and a manager who run the job for you. Each of these says it works across the country: " +
+          D.companies.map(function (c) { return '<a href="' + c.url + '" rel="noopener">' + esc(c.name) + "</a> " + tel(c.phone); }).join(", ") +
+          '. The <a href="https://eaca.com/join/member-companies/" rel="noopener">setup companies\' trade group</a> lists more by city. Tell the show early, because it has to approve them.');
+        tos.push(["company", "A setup company"]);
+      }
+      if (h && h.crew.length) list += card("The unions whose members do the work", h.crew.map(function (c) { return (c.url ? '<a href="' + c.url + '" rel="noopener">' + esc(c.who) + "</a>" : esc(c.who)) + " (" + esc(c.does) + ")" + (c.phone ? " " + tel(c.phone) : ""); }).join(", ") +
+        ". You normally don't book a crew from a union. The contractor or setup company does that. Call the union office with questions about who does which job.");
+    } else if (n === "boxes") {
+      big = h ? "You can carry in the small stuff. The crew moves the rest." : "The show's crew usually moves the big stuff.";
+      body = "<p>" + esc(h ? h.carry : "Most halls let you carry in what you can manage by hand. Big boxes go through the loading dock with the crew.") + "</p><p>Shows call this service \"material handling\" or \"drayage\", and it's <a href=\"https://insights.ges.com/us-exhibitor-roadmap/trade-show-freight-shipping-material-handling\" rel=\"noopener\">charged by weight</a>. It's separate from what you pay to ship.</p>";
+      list = contractorCard("They unload trucks, bring boxes to your booth and store the empty ones.");
+    } else if (n === "power" || n === "internet") {
+      var p = h && h[n];
+      big = p ? "Order " + n + " from " + p.name.replace(/^The /, "the ") + "." : "Find the order form in your exhibitor kit.";
+      body = "<p>Order early. The price usually goes up close to the show.</p>";
+      if (p) list = card(p.name, reach(p) || "");
+      if (p && p.phone) tos = [["provider", p.name]];
+      else list += contractorCard("They can tell you who sells it.");
+    } else if (n === "sign") {
+      big = h && h.sign_hall ? "The hall hangs it for you." : "The show's crew hangs it for you.";
+      body = "<p>" + esc((h && h.sign) || "You can't hang a sign from the ceiling yourself. Many shows also have rules on which booths can have one and how high it goes.") + "</p>";
+      if (h && h.sign_hall) tos = [["hall", h.desk.name]];
+      else list = contractorCard("Ask them about the price and the last day to order.");
+    } else {
+      big = "Go to the contractor's service desk.";
+      body = "<p>If a worker tells you to stop, don't argue with them. Ask the show's main contractor or the organizer to sort it out. Both have a desk or office at the show.</p><p>Don't tip the crew. <a href=\"https://techexpo.scte.org/wp-content/uploads/2026/03/Labor-Jurisdictions-Freeman-SCTE-Techexpo26.pdf\" rel=\"noopener\">Contractors ban it</a> and ask you to report anyone who wants a tip. Check your bill at the desk before you go home.</p>";
+      list = contractorCard("Find their service desk on the show floor, or call.");
+    }
+    if (h && h.desk && !((n === "power" || n === "internet") && h[n].phone === h.desk.phone)) list += card(h.desk.name, "Good for questions about the building and its rules. " + reach(h.desk));
+    var src = h ? h.sources.slice() : [];
+    src.push({ name: "ESCA guide to labor rules at US halls", url: D.esca });
+    $("sl-out").innerHTML = '<p class="big">' + esc(big) + "</p>" + body + '<h2>Who to call</h2><ol class="people">' + list + "</ol><small>Checked " + esc(D.checked) + ": " +
+      src.map(function (s) { return '<a href="' + s.url + '" rel="noopener">' + esc(s.name) + "</a>"; }).join(", ") + ". Your show can have its own rules, and those win.</small>";
+    tos.push(["organizer", "The show organizer"]);
+    var keep = to.value;
+    to.innerHTML = tos.map(function (t) { return '<option value="' + t[0] + '">' + esc(t[1]) + "</option>"; }).join("");
+    if (tos.some(function (t) { return t[0] === keep; })) to.value = keep;
+    questions();
+  }
+  function asks() { return to.value === "organizer" ? ORG : Q[need()][to.value]; }
+  function questions() {
+    $("sl-qs").innerHTML = asks().map(function (q, i) { return '<label><input type="checkbox" data-i="' + i + '"' + (off[q] ? "" : " checked") + "><span>" + esc(q) + "</span></label>"; }).join("");
+    write();
+  }
+  function write() {
+    var h = hall(), show = $("sl-show").value.trim(), booth = $("sl-booth").value.trim(), co = $("sl-co").value.trim();
+    var where = h && h.diy !== "closed" ? " at " + (/Place$|^Moscone/.test(h.hall) ? "" : "the ") + h.hall : "";
+    var list = asks().filter(function (q) { return !off[q]; });
+    text.value = "Hi,\n\nWe have " + (booth ? "booth " + booth : "a booth") + " at " + (show || "[name of the show]") + where + ", and we have a few questions about " + ABOUT[need()] + ".\n\n" +
+      list.map(function (q, i) { return (i + 1) + ". " + q; }).join("\n") + "\n\nThank you,\n" + (co || "[your name and company]");
+    $("sl-done").textContent = "";
+  }
+  function address() {
+    var h = hall(), c = to.value === "provider" ? h[need()] : to.value === "hall" ? h.desk : null;
+    return (c && c.email) || "";
+  }
+  hallSel.addEventListener("change", function () { render(); try { history.replaceState(null, "", hallSel.value ? "#" + hallSel.value : location.pathname); } catch (e) {} });
+  document.querySelector("#sl .tool-in").addEventListener("change", function (e) { if (e.target !== hallSel) render(); });
+  to.addEventListener("change", questions);
+  $("sl-qs").addEventListener("change", function (e) { var q = asks()[+e.target.getAttribute("data-i")]; if (e.target.checked) delete off[q]; else off[q] = 1; write(); });
+  ["sl-co", "sl-show", "sl-booth"].forEach(function (id) { $(id).addEventListener("input", write); });
+  $("sl-copy").addEventListener("click", function () {
+    var ok = function () { $("sl-done").textContent = "Copied. Paste it into an email or a contact form."; };
+    var hand = function () { text.focus(); text.select(); $("sl-done").textContent = document.execCommand("copy") ? "Copied. Paste it into an email or a contact form." : "Press and hold the message to copy it."; };
+    if (navigator.clipboard) navigator.clipboard.writeText(text.value).then(ok, hand); else hand();
+  });
+  $("sl-mail").addEventListener("click", function () {
+    var show = $("sl-show").value.trim();
+    location.href = "mailto:" + address() + "?subject=" + encodeURIComponent(SUBJECT[need()] + (show ? " at " + show : "")) + "&body=" + encodeURIComponent(text.value.replace(/\n/g, "\r\n"));
+    $("sl-done").textContent = address() ? "" : "Add their address in your email. You'll find it in your exhibitor kit or on their site.";
+  });
+  $("sl-print").addEventListener("click", function () { window.print(); });
+  function fromHash() { var id = location.hash.slice(1); if (D.halls.some(function (h) { return h.id === id; })) { hallSel.value = id; render(); } }
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+  if (!hall()) render();
+})();
+</script>

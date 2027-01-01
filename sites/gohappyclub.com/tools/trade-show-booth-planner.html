@@ -1,0 +1,162 @@
+---
+layout: page
+title: "Trade Show Booth Checklist: What to Bring"
+heading: "Trade show booth checklist for fairs, markets and expos"
+description: "A free trade show booth checklist that also works for craft fairs and career fairs. See what to pack and when to order, then add the dates to your calendar."
+date: 2026-12-20
+last_modified_at: 2027-01-01
+keyword: "trade show booth checklist"
+nav_title: "Booth checklist"
+lede: "Say what kind of event it is and when. You'll get a packing list and the dates that matter."
+faq:
+  - q: "What do I need for a trade show booth?"
+    a: "A sign people can read from a few steps away, a table cover, something to hand out, a way to collect names, and a small kit with tape, chargers and a power strip. The list on this page changes to fit your event."
+  - q: "What should I bring to a craft fair or market?"
+    a: "Your stock, price signs, a way to take cards and cash, bags, and a table and chair if they aren't provided. If it's outdoors, add a canopy and weights for its legs."
+  - q: "Who sets up the booth at a big trade show?"
+    a: "It depends on the city and the hall. Use our trade show setup help tool to see if your own staff can do it and who to call."
+  - q: "Does this page save my list?"
+    a: "Your ticks are saved in this browser only, so you can come back to the list. Nothing is sent anywhere."
+---
+<p>This free trade show booth checklist works for any table or booth, from a church craft fair to a big expo. Answer the questions and you'll get a packing list you can tick off or print, plus the dates to order things by. You can add those dates to your calendar.</p>
+{% include tools/style.html %}
+<div class="tool" id="bp">
+<form class="tool-in no-print" onsubmit="return false">
+<fieldset><legend>1. What kind of event is it?</legend>
+<div class="picks">
+<label><input type="radio" name="bp-kind" value="market" checked> Craft fair or market</label>
+<label><input type="radio" name="bp-kind" value="fair"> Career, school or community fair</label>
+<label><input type="radio" name="bp-kind" value="show"> Trade show or expo</label>
+</div></fieldset>
+<div class="two">
+<div class="field"><label class="q" for="bp-date">2. When is it?</label><input id="bp-date" type="date"></div>
+<div class="field" id="bp-out-f"><label class="q" for="bp-out">3. Is it outdoors?</label><select id="bp-out"><option value="no">No</option><option value="yes">Yes</option></select></div>
+<div class="field" id="bp-size-f"><label class="q" for="bp-size">3. How big is your space?</label><select id="bp-size"><option value="table">Just a table</option><option value="small" selected>10 by 10 feet</option><option value="large">10 by 20 feet or more</option></select></div>
+<div class="field"><label class="q" for="bp-days">4. How many days does your printer need?</label><input id="bp-days" type="number" min="1" max="200" step="1" value="30" inputmode="numeric"><span class="hint">For signs, hats, bags and so on. Ask them, because 30 is only our starting guess.</span></div>
+</div>
+</form>
+<div class="tool-out">
+<p class="big" id="bp-sum" role="status"></p>
+<h2>Dates to remember</h2>
+<ul id="bp-dates"></ul>
+<div class="row no-print"><button type="button" class="main" id="bp-cal">Add these dates to my calendar</button><span id="bp-note" role="status"></span></div>
+</div>
+<div class="tool-in">
+<div id="bp-list"></div>
+<div class="row no-print"><button type="button" id="bp-print">Print my list</button><button type="button" id="bp-reset">Clear my ticks</button></div>
+</div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  // [id, item, tip, where it applies: market, fair, show, outdoor, or a show size]
+  var LIST = [
+    ["So people can find you", [
+      ["cover", "Table cover with your name on it", "Measure the table first, or ask the organizer how big it is.", "market fair show"],
+      ["banner", "Stand-up banner", "Your name and a few words on what you do, in big letters.", "market fair show"],
+      ["backdrop", "Back wall or backdrop", "It's the first thing people see from far away.", "small large"],
+      ["hanging", "Hanging sign or tall flag", "Ask the show first if you can hang one.", "large"],
+      ["tablesign", "Small table sign", "Say who you are and what you'd like people to do.", "fair show"],
+      ["qr", "Sign with a code people can scan", "Link it to your site or sign-up page.", "market fair show"]
+    ]],
+    ["To sell", [
+      ["stock", "Your stock, with a written count", "Count again at the end and you'll know what sold.", "market"],
+      ["prices", "Price signs or tags", "Many people won't ask, so show every price.", "market"],
+      ["pay", "Card reader and its charger", "Test it on your phone before you go.", "market"],
+      ["cash", "Cash box with small bills for change", "", "market"],
+      ["bags", "Bags for what people buy", "", "market"],
+      ["permit", "Permits or tax papers, if your town or the market needs them", "Ask the organizer which ones.", "market"]
+    ]],
+    ["To hand out and collect", [
+      ["give", "Giveaways", "", "fair show"],
+      ["cards", "Business cards or flyers", "", "market fair show"],
+      ["names", "Sign-up sheet or tablet for names and emails", "Bring paper too, in case the internet is slow.", "market fair show"],
+      ["staff", "Matching hats or shirts for your helpers", "People can see who to ask.", "fair show"],
+      ["jobs", "List of open jobs or programs", "", "fair"]
+    ]],
+    ["Handy kit", [
+      ["fix", "Tape, scissors, zip ties and safety pins", "", "market fair show"],
+      ["power", "Extension cord and power strip", "Ask if there's power, because you may have to pay for it.", "market fair show"],
+      ["charge", "Phone charger and battery pack", "", "market fair show"],
+      ["clean", "Wipes and a trash bag", "", "market fair show"],
+      ["water", "Water and snacks", "", "market fair show"],
+      ["table", "Table and chairs, if the organizer doesn't give you them", "", "market fair"],
+      ["tent", "Canopy", "", "outdoor"],
+      ["weights", "Weights for every leg of the canopy", "Wind can lift a canopy that isn't held down.", "outdoor"],
+      ["rain", "Plastic sheet or bins with lids in case of rain", "", "outdoor"],
+      ["lights", "Clip-on lights", "Ask the show if you can use your own.", "small large"]
+    ]],
+    ["Before you go", [
+      ["spot", "Your spot number, and when you can set up and pack up", "", "market fair show"],
+      ["parking", "Where to unload and park", "", "market fair show"],
+      ["crew", "Who is allowed to set up the booth", "See our <a href=\"/tools/trade-show-setup-help/\">trade show setup help</a>.", "show"],
+      ["ship", "How your boxes get there and back", "", "show"],
+      ["help", "Who is helping, and when they get a break", "", "market fair show"],
+      ["practice", "Set it all up at home once and take a photo", "", "market fair show"],
+      ["follow", "A thank-you email ready to send", "", "fair show"]
+    ]]
+  ];
+  var KEY = "gohappyclub-booth-planner", ticks = {}, head = "";
+  try { ticks = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+  var kind = function () { return document.querySelector("input[name=bp-kind]:checked").value; };
+  function dates() {
+    var d = Math.max(1, Math.round(+$("bp-days").value || 30)), k = kind();
+    var out = [[d + 7, "Order printed things", "Your printer needs " + d + " days, and this leaves a week to spare."]];
+    if (k === "show") out.push([180, "Start planning", "Set a budget, plan the booth and book travel. Freeman, a big show contractor, says to start 45 to 180 days before."],
+      [90, "Order power, furniture and help", "The price goes up after a cut-off date, which is in your exhibitor kit. Ordering about three months out is usually safe."],
+      [60, "Book shipping both ways", "Check the address and the dates in your exhibitor kit."],
+      [30, "You can start shipping early", "The show's warehouse usually takes boxes up to 30 days before, and they're waiting in your booth when you arrive."]);
+    else out.push([14, "Check in with the organizer", "Ask for your spot number, setup time, power, tables and parking."], [7, "Practice setting up", "Take a photo so it's quick on the day."]);
+    out.push([1, "Pack and charge everything", "Print your list and tick things off as they go in the car."], [0, "The event", k === "show" ? "Before you leave, fill in the form that ships your boxes home." : ""]);
+    return out.sort(function (a, b) { return b[0] - a[0]; });
+  }
+  function day(back) { var d = new Date($("bp-date").value + "T12:00:00"); d.setDate(d.getDate() - back); return d; }
+  function sum() { $("bp-sum").textContent = head + document.querySelectorAll("#bp-list :checked").length + " of " + document.querySelectorAll("#bp-list input").length + " things ready."; }
+  function render() {
+    var k = kind(), show = k === "show", tags = [k];
+    $("bp-out-f").hidden = show; $("bp-size-f").hidden = !show;
+    if (show) tags.push($("bp-size").value); else if ($("bp-out").value === "yes") tags.push("outdoor");
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    $("bp-list").innerHTML = LIST.map(function (g) {
+      var items = g[1].filter(function (i) { return i[3].split(" ").some(function (t) { return tags.indexOf(t) >= 0; }); });
+      if (!items.length) return "";
+      return "<h2>" + g[0] + '</h2><div class="ticks">' + items.map(function (i) {
+        var tip = i[0] === "give" ? "Work out <a href=\"/tools/swag-quantity-calculator/\">how many to bring</a>." : i[2];
+        return '<label><input type="checkbox" data-id="' + i[0] + '"' + (ticks[i[0]] ? " checked" : "") + "><span>" + i[1] + (tip ? "<small>" + tip + "</small>" : "") + "</span></label>";
+      }).join("") + "</div>";
+    }).join("");
+    var has = !!$("bp-date").value, left = has ? Math.round((day(0) - today) / 864e5 - .5) : 0;
+    head = has ? (left > 0 ? left + (left === 1 ? " day" : " days") + " to go. " : left === 0 ? "It's today. " : "That date has passed. ") : "";
+    sum();
+    $("bp-dates").innerHTML = dates().map(function (s) {
+      var d = has && day(s[0]), late = d && d < today && left >= 0;
+      var when = d ? d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric" }) : s[0] ? s[0] + (s[0] === 1 ? " day" : " days") + " before" : "On the day";
+      return "<li><strong>" + when + ": " + s[1] + "." + (late ? " This date has passed, so do it now." : "") + "</strong> " + s[2] + "</li>";
+    }).join("");
+  }
+  $("bp-cal").addEventListener("click", function () {
+    if (!$("bp-date").value) { $("bp-note").textContent = "Add your event date first."; $("bp-date").focus(); return; }
+    var ymd = function (d) { return d.getFullYear() + ("0" + (d.getMonth() + 1)).slice(-2) + ("0" + d.getDate()).slice(-2); };
+    var clean = function (s) { return s.replace(/<[^>]+>/g, "").replace(/([,;\\])/g, "\\$1"); };
+    var stamp = new Date().toISOString().replace(/[-:]|\.\d+/g, "");
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Happy Club//Booth checklist//EN"];
+    dates().forEach(function (s, i) { ics.push("BEGIN:VEVENT", "UID:booth-" + ymd(day(0)) + "-" + i + "@gohappyclub.com", "DTSTAMP:" + stamp, "DTSTART;VALUE=DATE:" + ymd(day(s[0])), "DTEND;VALUE=DATE:" + ymd(day(s[0] - 1)), "SUMMARY:" + clean(s[1]), "DESCRIPTION:" + clean(s[2]), "END:VEVENT"); });
+    ics.push("END:VCALENDAR", "");
+    var a = document.createElement("a"); a.download = "booth-dates.ics"; a.href = URL.createObjectURL(new Blob([ics.join("\r\n")], { type: "text/calendar" })); a.click();
+    $("bp-note").textContent = "Saved a calendar file. Open it to add the dates.";
+  });
+  document.querySelector("#bp form").addEventListener("input", render);
+  $("bp-list").addEventListener("change", function (e) { var id = e.target.getAttribute("data-id"); if (e.target.checked) ticks[id] = true; else delete ticks[id]; try { localStorage.setItem(KEY, JSON.stringify(ticks)); } catch (x) {} sum(); });
+  $("bp-print").addEventListener("click", function () { window.print(); });
+  $("bp-reset").addEventListener("click", function () { ticks = {}; try { localStorage.removeItem(KEY); } catch (x) {} render(); });
+  render();
+})();
+</script>
+<h2>Who sets up the booth?</h2>
+<p>At a market or a school fair, you do. At a big trade show, the hall may have rules about who can build the booth and move the boxes. Our <a href="/tools/trade-show-setup-help/">trade show setup help</a> tells you the rule in {{ show_labor.halls | size }} cities, who to call and what to ask.</p>
+<h2>Getting your boxes to a trade show</h2>
+<p>You can ship to the show's warehouse, which takes boxes early and brings them to your booth. Or you can ship straight to the show, to arrive while people are setting up. Either way, the show's contractor moves your boxes from the truck to the booth and back. That costs extra, and it's <a href="https://insights.ges.com/us-exhibitor-roadmap/trade-show-freight-shipping-material-handling" rel="noopener">charged by weight</a>, so lighter displays cost less. The dates in the trade show list come from <a href="https://www.freeman.com/exhibitor-guide/" rel="noopener">Freeman's guide for exhibitors</a>. Your own show's dates are in its exhibitor kit, and those win.</p>
+<h2>A sign people can read</h2>
+<p>People decide in a few seconds whether to stop. Put your name and one plain line about what you do at eye level. Use few words and big letters. A table cover with your name on it makes even a folding table look like yours.</p>
+<h2>Things to hand out</h2>
+<p>A giveaway that goes home and gets used keeps your name around after the day is over. See <a href="/guides/trade-show-giveaways-people-keep/">giveaways people keep</a>, try <a href="/tools/logo-mockup-generator/">your name on a hat or tote</a>, and work out <a href="/tools/swag-quantity-calculator/">how many to bring</a>. Happy Club makes <a href="/products/custom-hats/">hats</a>, <a href="/products/custom-tote-bags/">tote bags</a>, <a href="/products/custom-socks/">socks</a> and <a href="/products/custom-blankets/">blankets</a> with your logo. <a href="/signup/">Sign up</a> and tell us your event date, so we can plan around it.</p>

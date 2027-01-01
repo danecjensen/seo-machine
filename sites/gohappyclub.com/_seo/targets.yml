@@ -23,6 +23,12 @@ targets:
   - { query: custom socks with logo, type: search, page: /products/custom-socks/ }
   - { query: how does ordering custom promotional products work, type: ai, page: /how-it-works/ }
 
+  # Tools
+  - { query: trade show labor rules, type: search, page: /tools/trade-show-setup-help/ }
+  - { query: who sets up trade show booths, type: ai, page: /tools/trade-show-setup-help/ }
+  - { query: can I set up my own trade show booth, type: ai, page: /tools/trade-show-setup-help/ }
+  - { query: how do I hire union labor for a trade show booth, type: ai, page: /tools/trade-show-setup-help/ }
+
   # First batch of guides (live)
   - { query: which promotional products do people keep the longest, type: ai, page: /guides/promotional-products-people-keep/ }
   - { query: embroidered vs printed hats, type: search, page: /guides/embroidered-vs-printed-hats/ }

@@ -1,0 +1,257 @@
+# Who sets up booths at big US show halls, for /tools/trade-show-setup-help/ and its embed.
+# Every fact comes from the pages under `sources`. Re-read them before changing anything, then
+# update `checked`. Public business contacts only: desks and offices, never a named person.
+#
+# diy:    yes = your own full-time staff may build the booth; limit = only inside `limits`; closed
+# limits: sqft (largest booth), ten_feet (no side over 10 ft), minutes (one person), no_tools
+checked: "January 1, 2027"
+esca: https://www.esca.org/laborrulesguide
+halls:
+  - id: anaheim
+    city: Anaheim
+    hall: Anaheim Convention Center
+    diy: limit
+    limits: { minutes: 30, no_tools: true }
+    rule: "You can put up your own display only if one person can do it in under half an hour without tools. Past that, you need the show's crew. One of your people may then work next to each crew member."
+    carry: "You can bring in what one person can carry by hand in one trip. Carts, dollies and hand trucks are for the crew."
+    crew:
+      - { who: "Tradeshow and Sign Crafts Local 831", does: "booths, signs and carpet", phone: "626-296-8086", url: "https://www.local831.org/" }
+      - { who: "Teamsters", does: "boxes and crates" }
+    desk: { name: "Anaheim Convention Center event services", phone: "714-765-8953" }
+    power: { name: "The show's electrical company", note: "The hall approves a few electrical companies and each show uses one. It's named in your exhibitor kit." }
+    internet: { name: "Smart City Networks", phone: "714-765-8600", email: "anaheim@smartcity.com" }
+    sources:
+      - { name: "GES work rules for a February 2027 show in Anaheim", url: "https://ordering.ges.com/022601919/workrules" }
+      - { name: "Anaheim Convention Center facility guide", url: "https://www.anaheim.net/DocumentCenter/View/35656/Facility-Guide" }
+      - { name: "Smart City Networks at Anaheim", url: "https://smartcitynetworks.com/venues-we-operate-in/anaheim-convention-center/" }
+  - id: atlanta
+    city: Atlanta
+    hall: Georgia World Congress Center
+    diy: "yes"
+    rule: "Your own full-time staff can set up your booth. The hall leaves the final say to each show, so check your exhibitor kit. Any help beyond your own staff has to come from the show's crew or an approved setup company."
+    carry: "You can carry things in by hand. Dollies, flat carts and pallet jacks are for the crew."
+    crew:
+      - { who: "Stagehands, IATSE Local 834", does: "booths, boxes and crates, signs", phone: "404-875-8848", url: "https://iatse834.com/" }
+    desk: { name: "Georgia World Congress Center", phone: "404-223-4000" }
+    power: { name: "Edlen Electrical", phone: "404-223-8400", email: "atlanta@edlen.com", note: "Edlen also handles water, drains and compressed air." }
+    internet: { name: "CCLD Networks", phone: "404-222-5500" }
+    sources:
+      - { name: "Freeman labor rules for a 2026 show in Atlanta", url: "https://techexpo.scte.org/wp-content/uploads/2026/03/Labor-Jurisdictions-Freeman-SCTE-Techexpo26.pdf" }
+      - { name: "Georgia World Congress Center planning guide", url: "https://www.gwcc.com/wp-content/uploads/2026/10/GWCCA-Planning-Guide-10-26.pdf" }
+      - { name: "Georgia World Congress Center services", url: "https://www.gwcc.com/services-our-partners/" }
+  - id: austin
+    city: Austin
+    hall: Austin Convention Center
+    diy: closed
+    rule: "The Austin Convention Center closed in April 2025 to be rebuilt and plans to reopen in spring 2029. Until then, Austin shows are in hotels and other halls, and each one has its own rules. At the city's Palmer Events Center, full-time staff can set up their own booths."
+    carry: "Ask the show organizer. At the Palmer Events Center, your staff can use two-wheel dollies."
+    crew: []
+    sources:
+      - { name: "The city's page on the new Austin Convention Center", url: "https://unconventionalatx.com/overview/" }
+  - id: boston
+    city: Boston
+    hall: Menino Convention and Exhibition Center
+    diy: "yes"
+    rule: "Your own full-time staff can put up and take down your booth, and they can use power tools. If you want paid help, book it through the show's main contractor. The contractors' trade group says outside crews aren't allowed here."
+    carry: "You can unload your own car, van or rental truck up to 24 feet long, and use your own hand truck or flat cart. Forklifts and pallet jacks are for the crew."
+    no_outside: true
+    crew:
+      - { who: "Teamsters Local 25", does: "trade show work in Boston", phone: "617-241-8825", url: "https://teamsterslocal25.com/" }
+    desk: { name: "Signature Boston exhibitor services", phone: "617-954-2230", email: "customerservice@massconvention.com" }
+    power: { name: "Signature Boston exhibitor services", phone: "617-954-2230", email: "customerservice@massconvention.com", note: "The hall is the only seller of power here." }
+    internet: { name: "Signature Boston exhibitor services", phone: "617-954-2230", email: "customerservice@massconvention.com" }
+    sources:
+      - { name: "Signature Boston move-in rules", url: "https://www.signatureboston.com/exhibit/move-in-move-out" }
+      - { name: "Signature Boston exhibitor services", url: "https://www.signatureboston.com/exhibit" }
+  - id: chicago
+    city: Chicago
+    hall: McCormick Place
+    diy: "yes"
+    rule: "Your own staff can set up a booth of any size, with their own ladders and power tools. They must have worked for you full time for at least six months, and the hall can ask for proof."
+    carry: "You can unload a car or small SUV at set docks and use your own hand truck or dolly, as long as it has no motor. Forklifts, pallet jacks and scooters are off limits."
+    crew:
+      - { who: "Carpenters, Mid-America Carpenters Regional Council", does: "booths, together with the decorators' union", phone: "312-787-3076", url: "https://www.carpentersunion.org/contact-us/" }
+      - { who: "Teamsters", does: "boxes and crates" }
+      - { who: "Riggers", does: "heavy machines" }
+    desk: { name: "McCormick Place exhibitor rights line", phone: "312-791-7299", note: "Leave a message with your name, company and phone number. They call back between 7:00 AM and 6:30 PM." }
+    power: { name: "The show's electrical company", note: "The organizer picks one electrical company for the show. It's named in your exhibitor kit." }
+    internet: { name: "McCormick Place Technology Services", phone: "312-791-6113", email: "technology@mccormickplace.com" }
+    sources:
+      - { name: "McCormick Place Exhibitor Bill of Rights, July 2026", url: "https://www.mccormickplace.com/wp-content/uploads/2024/05/The-Exhibitor-Bill-of-Rights.pdf" }
+      - { name: "McCormick Place first-time exhibitor guide", url: "https://www.mccormickplace.com/exhibitors/first-time-exhibitor/" }
+      - { name: "McCormick Place who does what", url: "https://mccormickplace.com/epg/17_labor_jurisdictions.pdf" }
+  - id: dallas
+    city: Dallas
+    hall: Kay Bailey Hutchison Convention Center
+    diy: "yes"
+    rule: "You can use your own full-time staff, the show's main contractor or a setup company you pick. The hall is being rebuilt next door and stays open while that happens."
+    carry: "You can unload your own vehicle by hand. Forklifts, flat carts, dollies and pallet jacks are for the crew."
+    crew:
+      - { who: "Decorators", does: "booths and signs" }
+      - { who: "Teamsters", does: "boxes and crates" }
+    desk: { name: "Kay Bailey Hutchison Convention Center", phone: "214-939-2700" }
+    power: { name: "The show's electrical company", note: "The organizer picks it. It's named in your exhibitor kit." }
+    internet: { name: "Smart City Networks", phone: "214-853-8119" }
+    sources:
+      - { name: "Dallas convention center exhibitor questions", url: "https://www.dallasconventioncenter.com/exhibitors/exhibitors-faqs" }
+      - { name: "Dallas convention center rebuilding questions", url: "https://www.dallasccmasterplan.com/faqs" }
+  - id: houston
+    city: Houston
+    hall: George R. Brown Convention Center
+    diy: "yes"
+    rule: "Your own full-time staff can set up your booth. Any help beyond your own staff has to be a union crew."
+    carry: "You can bring your things in yourself through the loading docks or freight doors, never the main lobby. Pallet jacks and other machines are for the crew."
+    crew:
+      - { who: "Carpenters Local 551", does: "booths", phone: "713-659-7851", url: "https://southernrcc.org/texas-locals/" }
+      - { who: "Teamsters Local 988", does: "boxes and crates" }
+    desk: { name: "George R. Brown Convention Center", phone: "713-853-8000" }
+    power: { name: "Smart City", phone: "713-853-8900", note: "Smart City also handles water and drains here." }
+    internet: { name: "Smart City", phone: "713-853-8900" }
+    sources:
+      - { name: "George R. Brown exhibitor guidelines", url: "https://www.grbhouston.com/exhibitors/exhibitor-guidelines/" }
+      - { name: "GES work rules for Texas", url: "https://ordering.ges.com/042600612/workrules" }
+  - id: las-vegas
+    city: Las Vegas
+    hall: Las Vegas Convention Center
+    diy: "yes"
+    rule: "Your own full-time staff can set up your booth if they carry proof that they work for you, like a badge, medical card or pay stub. You can also hire the show's main contractor or an approved setup company."
+    carry: "You can carry small boxes in by hand or on a small dolly with no motor. Use the hand-carry doors, not the freight doors."
+    crew:
+      - { who: "Teamsters Local 631", does: "booths, carpet, boxes and crates", phone: "702-453-6310", url: "https://teamster.org/careercenter/nevada/" }
+      - { who: "Electricians, IBEW Local 357", does: "power, lit signs and screens" }
+      - { who: "Stagehands, IATSE Local 720", does: "stage lighting and sound" }
+    desk: { name: "Las Vegas Convention Center", phone: "702-892-0711" }
+    power: { name: "The show's main contractor", note: "You can plug into the ordinary outlet you ordered. The show's electricians do everything bigger." }
+    internet: { name: "Cox Business", phone: "855-519-2624", email: "lvcc.orders@cox.com" }
+    sources:
+      - { name: "Freeman labor rules for the Las Vegas Convention Center", url: "https://www.freemanco.com/documents/labor-jurisdictions?branchId=111&city=Las+Vegas-NV&documentName=Labor+Jurisdictions&showId=538511&venueId=100000589" }
+      - { name: "Las Vegas Convention Center services", url: "https://www.vegasmeansbusiness.com/meeting-facilities/convention-and-conference-facilities/las-vegas-convention-center/" }
+  - id: los-angeles
+    city: Los Angeles
+    hall: Los Angeles Convention Center
+    diy: limit
+    limits: { minutes: 30, no_tools: true }
+    rule: "You can put up your own display only if one person can do it in 30 minutes without tools. Two people for 15 minutes doesn't count. Past that, you need the show's crew, and one of your full-time staff may work next to each crew member."
+    carry: "You can bring in what one person can carry by hand in one trip. Carts, dollies and hand trucks are for the crew."
+    crew:
+      - { who: "Tradeshow and Sign Crafts Local 831", does: "booths, signs and carpet", phone: "626-296-8086", url: "https://www.local831.org/" }
+      - { who: "Teamsters Local 986", does: "boxes and crates" }
+    desk: { name: "Los Angeles Convention Center", phone: "213-741-1151" }
+    power: { name: "The show's electrical company", note: "The hall approves a few electrical companies and each show uses one. It's named in your exhibitor kit." }
+    internet: { name: "Los Angeles Convention Center", phone: "213-741-1151", note: "The hall runs its own network." }
+    sources:
+      - { name: "Los Angeles Convention Center planning guide", url: "https://www.laconventioncenter.com/assets/doc/LACC-EPG25-040326-0120cc2fa7.pdf" }
+      - { name: "Work rules for a 2026 show in Los Angeles", url: "https://www.thefitexpo.com/tfe_2023/wp-content/uploads/2026/04/LACC_Union.pdf" }
+  - id: new-orleans
+    city: New Orleans
+    hall: Ernest N. Morial Convention Center
+    diy: "yes"
+    rule: "Your own full-time staff can set up your booth. Any help beyond your own staff has to come from the local crew."
+    carry: "You can carry things in by hand. Dollies, flat carts and machines are for the crew."
+    crew:
+      - { who: "Southern Regional Council of Carpenters", does: "booths", phone: "504-305-4737", url: "https://southernrcc.org/" }
+      - { who: "Stagehands, IATSE", does: "stage work" }
+    desk: { name: "Convention center exhibit services", phone: "504-582-3036", email: "exhibit_services@mccno.com" }
+    power: { name: "Convention center exhibit services", phone: "504-582-3036", email: "exhibit_services@mccno.com", note: "Only the hall's own staff can plug into the floor boxes." }
+    internet: { name: "Convention center exhibit services", phone: "504-582-3036", email: "exhibit_services@mccno.com" }
+    sources:
+      - { name: "New Orleans convention center exhibitor services", url: "https://mccno.com/exhibitors/services/" }
+  - id: new-york
+    city: New York
+    hall: Javits Center
+    diy: limit
+    limits: { sqft: 100, no_tools: true }
+    rule: "You can set up your own booth if it's 10 by 10 feet or smaller and you use no tools. Your people must work for you and carry ID that shows it. An older Javits policy sheet allowed up to 250 square feet, so if your booth is between the two, call and ask."
+    carry: "You can bring things in on a two-wheel cart with rubber or plastic wheels. A pop-up display is fine if it's 10 feet or shorter and one person can carry it."
+    crew:
+      - { who: "New York City District Council of Carpenters", does: "booths, signs and carpet", phone: "212-366-7500", url: "https://nycdistrictcouncil.com/contact-us/" }
+      - { who: "Teamsters", does: "boxes and crates" }
+      - { who: "Electricians", does: "power and lit signs" }
+    desk: { name: "Javits Center labor desk", phone: "212-216-2498", note: "Open Monday to Friday, 9 AM to 5 PM." }
+    power: { name: "Javits Center exhibitor solutions", phone: "212-216-2319", email: "services@javitscenter.com" }
+    internet: { name: "Javits Center exhibitor solutions", phone: "212-216-2319", email: "services@javitscenter.com" }
+    sources:
+      - { name: "Javits Center policies", url: "https://www.javitscenter.com/plan/policies" }
+      - { name: "Javits Center exhibitor page", url: "https://www.javitscenter.com/exhibit" }
+      - { name: "Work and hand-carry rules for a March 2026 show at Javits", url: "https://ja-newyork.com/wp-content/uploads/2025/11/Hand-Carry-Union-and-EAC-Policy.pdf" }
+      - { name: "Older Javits policy sheet", url: "https://assets.informa.com/core/Greenbuild/Javtis-EAC-Operational-Policies-By-Union.pdf" }
+  - id: orlando
+    city: Orlando
+    hall: Orange County Convention Center
+    diy: "yes"
+    rule: "Your own full-time staff can set up your booth. If you need more hands, the crew comes from the local stagehands' union through the show's main contractor."
+    carry: "Your full-time staff can carry things in by hand. Dollies, flat carts and machines are for the crew."
+    crew:
+      - { who: "Stagehands, IATSE Local 631", does: "booths", phone: "407-422-2747", url: "https://www.iatselocal631.com/" }
+    desk: { name: "Orange County Convention Center exhibitor services", phone: "407-685-9824", email: "exhibit.services@occc.net" }
+    power: { name: "Orange County Convention Center exhibitor services", phone: "407-685-9824", email: "exhibit.services@occc.net", note: "The price includes labor and 24-hour power." }
+    internet: { name: "Orange County Convention Center exhibitor services", phone: "407-685-9824", email: "exhibit.services@occc.net", note: "Smart City provides the internet. This desk can point you to them." }
+    sign: "The hall hangs all ceiling signs itself, so start with its exhibitor desk."
+    sign_hall: true
+    sources:
+      - { name: "Orange County Convention Center exhibitor page", url: "https://occc.net/exhibitor" }
+      - { name: "Freeman labor rules for a 2026 show in Orlando", url: "https://sbcannualmeeting.net/wp-content/uploads/2026/02/Freeman-Orlando-Labor-Rules-and-Regulations.pdf" }
+  - id: philadelphia
+    city: Philadelphia
+    hall: Pennsylvania Convention Center
+    diy: "yes"
+    rule: "Your own full-time staff can set up a booth of any size, with power tools and ladders up to 6 feet. This only holds if you haven't also hired a setup company for the same booth."
+    carry: "You can unload your own vehicle with your own dollies, hand trucks and carts, as long as they have no motor or hydraulics."
+    crew:
+      - { who: "Stagehands, IATSE Local 8", does: "booths", phone: "215-952-2106", url: "https://www.iatse8.com/" }
+      - { who: "Laborers", does: "boxes and crates" }
+      - { who: "Electricians", does: "power and lights" }
+    desk: { name: "Pennsylvania Convention Center contractor services", phone: "215-418-4900" }
+    power: { name: "Pennsylvania Convention Center", phone: "215-418-4700" }
+    internet: { name: "Pennsylvania Convention Center", phone: "215-418-4700" }
+    sources:
+      - { name: "Pennsylvania Convention Center exhibitor rules, January 2026", url: "https://www.paconvention.com/assets/doc/PCC-Exhibitor-Rules-One-Sheet-January-2026-a5930b1ae8.pdf" }
+      - { name: "Pennsylvania Convention Center exhibitor questions", url: "https://www.paconvention.com/exhibitors/faqs-exhibitors" }
+  - id: san-diego
+    city: San Diego
+    hall: San Diego Convention Center
+    diy: limit
+    limits: { minutes: 30, no_tools: true }
+    rule: "You can put up your own display only if one person can do it in under half an hour without tools. Past that, you need the show's crew. One of your people may then work next to each crew member. You can't vacuum your own booth here: only the hall's staff may clean."
+    carry: "You can bring in what one person can carry by hand in one trip. Carts, dollies and hand trucks are for the crew."
+    crew:
+      - { who: "Tradeshow and Sign Crafts Local 831", does: "booths, signs and carpet", phone: "858-530-0270", url: "https://local831.org/faq.htm" }
+      - { who: "Teamsters Local 542", does: "boxes and crates" }
+      - { who: "Electricians, IBEW Local 569", does: "power" }
+    desk: { name: "San Diego Convention Center", phone: "619-525-5000" }
+    power: { name: "The show's electrical company", note: "The hall doesn't sell power for booths. The show's electrical company is named in your exhibitor kit." }
+    internet: { name: "Smart City Networks", phone: "619-525-5500", email: "sdcccsr@smartcity.com" }
+    sources:
+      - { name: "GES work rules for a March 2026 show in San Diego", url: "https://ordering.ges.com/025601758/workrules" }
+      - { name: "San Diego Convention Center labor partners", url: "https://www.sdccc.org/meeting-planners/labor-partnerships" }
+      - { name: "San Diego Convention Center exhibitor services", url: "https://www.visitsandiego.com/exhibitors/exhibitor-services" }
+  - id: san-francisco
+    city: San Francisco
+    hall: Moscone Center
+    diy: limit
+    limits: { ten_feet: true, minutes: 30, no_tools: true }
+    rule: "You can put up your own display only if it's no more than 10 feet in any direction, one person can do it in 30 minutes, and it needs no tools. You can always set out your own products."
+    carry: "You can bring in what one person can carry by hand in one trip, with no wheels."
+    crew:
+      - { who: "Sign and Display Workers Local 510", does: "booths, signs and carpet", phone: "650-763-5405", url: "https://www.moscone.com/union-jurisdictions" }
+      - { who: "Teamsters Local 2785", does: "boxes and crates", phone: "415-467-0450", url: "https://www.moscone.com/union-jurisdictions" }
+      - { who: "Electricians, IBEW Local 6", does: "power", phone: "415-861-5752", url: "https://www.moscone.com/union-jurisdictions" }
+    desk: { name: "Moscone Center event management", phone: "415-974-4000", email: "events@moscone.com" }
+    power: { name: "The show's electrical company", note: "It's named in your exhibitor kit." }
+    internet: { name: "Moscone Center internet desk", phone: "415-974-4126", email: "internet@moscone.com" }
+    sources:
+      - { name: "Moscone Center union guide", url: "https://www.moscone.com/union-jurisdictions" }
+      - { name: "Freeman labor rules for a 2026 show in San Francisco", url: "https://www.freemanco.com/documents/labor-jurisdictions?branchId=129&city=San+Francisco-CA&documentName=Labor+Jurisdictions&showId=540595&venueId=100001384" }
+# The companies shows most often name as their main contractor. Contacts from each company's own page.
+contractors:
+  - { id: freeman, name: Freeman, phone: "888-508-5054", note: "You can call or text.", url: "https://www.freeman.com/contact/" }
+  - { id: ges, name: GES, phone: "800-475-2098", url: "https://www.ges.com/contact" }
+  - { id: shepard, name: Shepard, phone: "866-366-7428", email: "orders@shepardes.com", url: "https://www.shepardes.com/contact" }
+  - { id: fern, name: Fern, phone: "800-774-1251", url: "https://www.fernexpo.com/contact" }
+# Setup companies you can hire yourself, in alphabetical order. Each says on its own site that it works nationwide.
+companies:
+  - { name: Eagle Management Group, phone: "856-848-1423", email: "sales@eaglemg.com", url: "https://eaglemg.com/locations/" }
+  - { name: Momentum Management, phone: "770-777-4100", email: "contact@momentummgt.com", url: "https://momentummgt.com/locations/" }
+  - { name: Nth Degree, phone: "404-296-5282", url: "https://www.nthdegree.com/locations/" }
+  - { name: Sho-Link, phone: "847-735-0640", email: "info@sho-link.com", url: "https://www.sho-link.com/" }
+  - { name: Willwork, phone: "508-230-3170", email: "service@willwork.com", url: "https://willwork.com/install-and-dismantle-services/" }

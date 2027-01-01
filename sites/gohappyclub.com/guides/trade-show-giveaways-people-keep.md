@@ -34,7 +34,7 @@ Work from the traffic you expect at your booth, not the total attendance of the 
 
 For more on what lasts, read [which promotional products people keep the longest](/guides/promotional-products-people-keep/).
 
-Planning the whole booth? The free [trade show booth checklist](/tools/trade-show-booth-planner/) covers signage, table covers and the gear to pack, and the [swag quantity calculator](/tools/swag-quantity-calculator/) works out how many giveaways to order.
+First big show? See [who sets up your booth and who to call](/tools/trade-show-setup-help/) in your city. Planning the whole booth? The free [trade show booth checklist](/tools/trade-show-booth-planner/) covers signs, table covers and the gear to pack, and the [swag quantity calculator](/tools/swag-quantity-calculator/) works out how many giveaways to order.
 
 ## Related guides
 

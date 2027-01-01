@@ -1,0 +1,31 @@
+<style>
+.tool{border:2px solid var(--ink);background:#fff;max-width:60rem;margin:1.5rem 0 2.5rem}
+.tool-in,.tool-out{padding:1.25rem}
+.tool-out{border-top:2px solid var(--ink);background:var(--aqua)}
+.tool fieldset{border:0;padding:0;margin:0 0 1.25rem;min-width:0}
+.tool legend,.tool .q{display:block;font-weight:800;font-size:1.1rem;padding:0;margin:0 0 .5rem}
+.tool p{margin:.35rem 0 .75rem}
+.tool .field{margin:0 0 1.25rem}
+.tool .hint{display:block;font-weight:400;font-size:.92rem;color:var(--muted);margin:.25rem 0}
+.tool select,.tool input[type=text],.tool input[type=number],.tool input[type=date],.tool input[type=file],.tool textarea{max-width:100%;border-radius:0}
+.tool .picks{display:flex;flex-wrap:wrap;gap:.5rem}
+.tool .picks label{display:flex;align-items:center;gap:.5rem;border:2px solid var(--ink);padding:.6rem .8rem;font-weight:600;cursor:pointer;background:#fff}
+.tool .picks label:has(:checked){background:var(--sunshine)}
+.tool .picks label:focus-within{outline:3px solid var(--ink);outline-offset:2px}
+.tool input[type=radio],.tool input[type=checkbox]{width:1.1rem;height:1.1rem;flex:none;margin:0;accent-color:#111}
+.tool .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:0 1.25rem}
+.tool .big{font:800 clamp(1.35rem,3vw,2rem)/1.15 var(--font-heading);margin:0 0 .6rem}
+.tool button{font:inherit;font-weight:700;padding:.6rem 1rem;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);cursor:pointer}
+.tool button.main{background:var(--brand)}
+.tool .row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.75rem 0}
+.tool .people{list-style:none;counter-reset:p;padding:0;margin:.75rem 0;display:grid;gap:.75rem}
+.tool .people li{counter-increment:p;border:2px solid var(--ink);background:#fff;padding:.9rem 1rem}
+.tool .people li::before{content:counter(p) ". ";font-weight:800}
+.tool .ticks label{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;padding:.3rem 0}
+.tool .ticks input{margin-top:.25rem}
+.tool h2{font:700 1.15rem/1.3 var(--font,inherit);text-transform:none;margin:1.5rem 0 .4rem}.tool h2:first-child{margin-top:0}
+.tool [hidden]{display:none}
+.tool a{overflow-wrap:anywhere}
+.tool small{display:block;color:var(--muted)}
+@media print{.site-header,.site-footer,.crumbs,.cta,.no-print{display:none!important}.tool,.tool-out{border:0;background:#fff}}
+</style>

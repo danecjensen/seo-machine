@@ -1,0 +1,48 @@
+<div class="tool" id="sw">
+<form class="tool-in" onsubmit="return false">
+<div class="field"><label class="q" for="sw-what">1. What are they for?</label>
+<select id="sw-what"><option value="event">A table or booth at an event</option><option value="team">Staff, a team or a class: everyone gets one</option><option value="gift">Gifts for customers or donors</option></select></div>
+<div class="two">
+<div class="field"><label class="q" for="sw-people" id="sw-people-l">2. How many people will come?</label><input id="sw-people" type="number" min="1" step="1" value="200" inputmode="numeric"><span class="hint" id="sw-people-h">Your best guess is fine. For a past event, ask the organizer how many came.</span></div>
+<div class="field" id="sw-take-f"><label class="q" for="sw-take">3. How many of them will take one?</label><select id="sw-take"><option value="1">Nearly everyone</option><option value="0.75">About 3 out of 4</option><option value="0.5" selected>About half</option><option value="0.25">About 1 out of 4</option><option value="0.1">About 1 out of 10</option></select><span class="hint">At a big event, most people won't stop at your table.</span></div>
+<div class="field" id="sw-hours-f"><label class="q" for="sw-hours">4. How many hours is your table open?</label><input id="sw-hours" type="number" min="1" max="200" step="1" value="6" inputmode="numeric"><span class="hint">Add up all the days.</span></div>
+<div class="field"><label class="q" for="sw-spare">Want some extras?</label><select id="sw-spare"><option value="0">No extras</option><option value="0.05" selected>A few (5 in every 100)</option><option value="0.1">Plenty (10 in every 100)</option></select></div>
+<div class="field"><label class="q" for="sw-split">How many colors or designs?</label><input id="sw-split" type="number" min="1" max="12" step="1" value="1" inputmode="numeric"></div>
+</div>
+<p class="q">Check it against your budget <span class="hint">Skip this if you don't have a price yet.</span></p>
+<div class="two">
+<div class="field"><label for="sw-price">Price for each one, in dollars</label><input id="sw-price" type="number" min="0" step="0.01" inputmode="decimal"></div>
+<div class="field"><label for="sw-budget">What you can spend, in dollars</label><input id="sw-budget" type="number" min="0" step="1" inputmode="decimal"></div>
+</div>
+</form>
+<div class="tool-out" id="sw-out" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function num(id, min, max) { var v = parseFloat($(id).value); return isNaN(v) ? min : Math.min(Math.max(v, min), max); }
+  var up = function (x) { return Math.ceil(x - 1e-9); };
+  var n = function (x) { return x.toLocaleString("en-US"); };
+  var money = function (x) { return "$" + x.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+  function render() {
+    var what = $("sw-what").value, event = what === "event";
+    $("sw-take-f").hidden = $("sw-hours-f").hidden = !event;
+    $("sw-people-l").textContent = event ? "2. How many people will come?" : what === "team" ? "2. How many people are there?" : "2. How many gifts will you give?";
+    $("sw-people-h").textContent = event ? "Your best guess is fine. For a past event, ask the organizer how many came." : what === "team" ? "Count part-time and remote people too." : "Count one for each person, not each company.";
+    var people = Math.round(num("sw-people", 1, 1e6)), take = event ? +$("sw-take").value : 1, spare = +$("sw-spare").value;
+    var split = Math.round(num("sw-split", 1, 12)), base = up(people * take), each = up(people * take * (1 + spare)), per = up(each / split), total = per * split;
+    var html = '<p class="big">Order ' + n(total) + ".</p><p>That's " + (event && take < 1 ? n(base) + " people out of " + n(people) + " taking one" : "one each for " + n(base) + (base === 1 ? " person" : " people")) + (total > base ? ", plus " + n(total - base) + " extra" : "") + ".</p>";
+    if (split > 1) html += "<p>Get " + n(per) + " in each of your " + split + " colors or designs.</p>";
+    if (event) { var hr = num("sw-hours", 1, 200); html += "<p>Put out about " + n(Math.max(1, Math.round(total / hr))) + " an hour and keep the rest under the table. That way you still have some for people who come late.</p>"; }
+    var price = num("sw-price", 0, 1e6), budget = num("sw-budget", 0, 1e9);
+    if (price) {
+      html += "<p>At " + money(price) + " each, that comes to " + money(total * price) + " before shipping and tax.";
+      if (budget) { var can = Math.floor(budget / price + 1e-9); html += can >= total ? " It fits your budget, with " + money(budget - total * price) + " left." : " Your budget covers " + n(can) + ". You could give them only to people who talk with you, or pick something that costs less."; }
+      html += "</p>";
+    } else if (budget) html += "<p>To fit your budget, each one can cost up to " + money(Math.floor(budget / total * 100) / 100) + ".</p>";
+    $("sw-out").innerHTML = html;
+  }
+  document.querySelector("#sw form").addEventListener("input", render);
+  render();
+})();
+</script>

@@ -122,7 +122,7 @@
       list = contractorCard("They unload trucks, bring boxes to your booth and store the empty ones.");
     } else if (n === "power" || n === "internet") {
       var p = h && h[n];
-      big = p ? "Order " + n + " from " + p.name.replace(/^The /, "the ") + "." : "Find the order form in your exhibitor kit.";
+      big = p ? "Order " + n + " from " + p.name.replace(/^The /, "the ").replace(/^(.*Convention Center)$/, "the $1") + "." : "Find the order form in your exhibitor kit.";
       body = "<p>Order early. The price usually goes up close to the show.</p>";
       if (p) list = card(p.name, reach(p) || "");
       if (p && p.phone) tos = [["provider", p.name]];

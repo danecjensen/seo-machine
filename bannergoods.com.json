@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:22:15.287Z",
+  "updated": "2027-01-02T11:38:41.019Z",
   "domain": "bannergoods.com",
   "pages": {
     "https://bannergoods.com/": {
@@ -147,7 +147,7 @@
       "referrers": 1
     },
     "https://bannergoods.com/products/": {
-      "checked": "2027-01-01T19:30:07.954Z",
+      "checked": "2027-01-02T11:38:47.659Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,

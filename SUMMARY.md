@@ -1,4 +1,4 @@
-# Search Console, 2027-01-02 01:22 UTC
+# Search Console, 2027-01-02 11:38 UTC
 
 Written by `.github/workflows/search-console.yml`. The loop reads this before it picks a play.
 
@@ -36,16 +36,16 @@ Almost on page one (give these a section, a better title or more links):
 
 ## gohappyclub.com
 
-- **Indexed:** 11 of 37 inspected pages (30%).
+- **Indexed:** 21 of 37 inspected pages (57%).
 - **Sitemap:** unchanged; Google last read it 2027-01-01T19:31:09.362Z.
 - **Searches (28 days):** 15 impressions, 0 clicks.
 
 Not indexed, by reason:
 
-- Discovered - currently not indexed: 18
-- URL is unknown to Google: 8
+- Discovered - currently not indexed: 9
+- URL is unknown to Google: 7
 
-Not indexed and no referring page Google knows of (link to these from indexed pages): 26
+Not indexed and no referring page Google knows of (link to these from indexed pages): 16
 
 | Search | Page | Impressions | Clicks | Position |
 |---|---|---|---|---|

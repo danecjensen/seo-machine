@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:22:15.287Z",
+  "updated": "2027-01-02T11:38:41.019Z",
   "domain": "gohappyclub.com",
   "pages": {
     "https://gohappyclub.com/": {
@@ -39,7 +39,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/branded-merch-for-nonprofits/": {
-      "checked": "2027-01-01T19:31:24.284Z",
+      "checked": "2027-01-02T11:38:54.668Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -51,7 +51,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/canvas-vs-cotton-tote-bags/": {
-      "checked": "2027-01-01T19:31:30.567Z",
+      "checked": "2027-01-02T11:39:00.939Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -63,19 +63,19 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/client-holiday-gift-ideas/": {
-      "checked": "2027-01-01T19:31:36.831Z",
-      "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:39:07.199Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T21:54:52Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/guides/client-holiday-gift-ideas/",
+      "userCanonical": "https://gohappyclub.com/guides/client-holiday-gift-ideas/",
       "referrers": 0
     },
     "https://gohappyclub.com/guides/custom-socks-for-a-team/": {
-      "checked": "2027-01-01T19:31:43.107Z",
+      "checked": "2027-01-02T11:39:13.469Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -87,7 +87,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/custom-tote-bag-ideas-for-events/": {
-      "checked": "2027-01-01T19:31:49.373Z",
+      "checked": "2027-01-02T11:39:19.722Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -99,19 +99,19 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/dad-hat-vs-baseball-cap/": {
-      "checked": "2027-01-01T19:31:55.635Z",
-      "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:39:25.970Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T21:34:33Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/guides/dad-hat-vs-baseball-cap/",
+      "userCanonical": "https://gohappyclub.com/guides/dad-hat-vs-baseball-cap/",
       "referrers": 0
     },
     "https://gohappyclub.com/guides/embroidered-vs-printed-hats/": {
-      "checked": "2027-01-01T19:32:01.897Z",
+      "checked": "2027-01-02T11:39:32.258Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -123,15 +123,15 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/employee-appreciation-gift-ideas/": {
-      "checked": "2027-01-01T19:32:08.257Z",
-      "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:39:38.581Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T22:00:49Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/guides/employee-appreciation-gift-ideas/",
+      "userCanonical": "https://gohappyclub.com/guides/employee-appreciation-gift-ideas/",
       "referrers": 0
     },
     "https://gohappyclub.com/guides/golf-outing-gift-ideas/": {
@@ -147,7 +147,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/how-long-does-it-take-to-make-custom-hats/": {
-      "checked": "2027-01-01T19:32:20.911Z",
+      "checked": "2027-01-02T11:39:44.871Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -159,7 +159,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/how-to-design-a-logo-for-embroidery/": {
-      "checked": "2027-01-01T19:32:27.169Z",
+      "checked": "2027-01-02T11:39:51.158Z",
       "verdict": "NEUTRAL",
       "coverage": "URL is unknown to Google",
       "lastCrawl": null,
@@ -171,9 +171,9 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/new-hire-welcome-kit-ideas/": {
-      "checked": "2027-01-01T19:32:33.496Z",
+      "checked": "2027-01-02T11:39:57.428Z",
       "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
+      "coverage": "URL is unknown to Google",
       "lastCrawl": null,
       "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -219,7 +219,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/school-spirit-wear-ideas/": {
-      "checked": "2027-01-01T19:32:58.572Z",
+      "checked": "2027-01-02T11:40:03.685Z",
       "verdict": "NEUTRAL",
       "coverage": "URL is unknown to Google",
       "lastCrawl": null,
@@ -231,7 +231,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/sustainable-promotional-products/": {
-      "checked": "2027-01-01T19:33:04.819Z",
+      "checked": "2027-01-02T11:40:10.040Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -255,9 +255,9 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/trucker-hat-vs-baseball-cap/": {
-      "checked": "2027-01-01T19:33:17.441Z",
+      "checked": "2027-01-02T11:40:16.307Z",
       "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
+      "coverage": "URL is unknown to Google",
       "lastCrawl": null,
       "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -279,7 +279,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/what-to-put-in-a-corporate-gift-box/": {
-      "checked": "2027-01-01T19:33:30.115Z",
+      "checked": "2027-01-02T11:40:22.619Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -291,7 +291,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/guides/woven-vs-fleece-blankets/": {
-      "checked": "2027-01-01T19:33:36.376Z",
+      "checked": "2027-01-02T11:40:28.918Z",
       "verdict": "NEUTRAL",
       "coverage": "URL is unknown to Google",
       "lastCrawl": null,
@@ -303,7 +303,7 @@
       "referrers": 0
     },
     "https://gohappyclub.com/how-it-works/": {
-      "checked": "2027-01-01T19:33:42.650Z",
+      "checked": "2027-01-02T11:40:35.174Z",
       "verdict": "NEUTRAL",
       "coverage": "Discovered - currently not indexed",
       "lastCrawl": null,
@@ -315,69 +315,69 @@
       "referrers": 0
     },
     "https://gohappyclub.com/products/": {
-      "checked": "2027-01-01T19:33:49.008Z",
-      "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:40:41.460Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T20:16:02Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/products/",
+      "userCanonical": "https://gohappyclub.com/products/",
       "referrers": 0
     },
     "https://gohappyclub.com/products/custom-blankets/": {
-      "checked": "2027-01-01T19:33:55.271Z",
-      "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:40:47.754Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T20:57:34Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/products/custom-blankets/",
+      "userCanonical": "https://gohappyclub.com/products/custom-blankets/",
       "referrers": 0
     },
     "https://gohappyclub.com/products/custom-hats/": {
-      "checked": "2027-01-01T19:34:01.545Z",
-      "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:40:54.017Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T20:32:56Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/products/custom-hats/",
+      "userCanonical": "https://gohappyclub.com/products/custom-hats/",
       "referrers": 0
     },
     "https://gohappyclub.com/products/custom-socks/": {
-      "checked": "2027-01-01T19:34:07.807Z",
-      "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:41:00.272Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T20:45:15Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/products/custom-socks/",
+      "userCanonical": "https://gohappyclub.com/products/custom-socks/",
       "referrers": 0
     },
     "https://gohappyclub.com/products/custom-tote-bags/": {
-      "checked": "2027-01-01T19:34:14.194Z",
-      "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:41:06.554Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T21:09:54Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/products/custom-tote-bags/",
+      "userCanonical": "https://gohappyclub.com/products/custom-tote-bags/",
       "referrers": 0
     },
     "https://gohappyclub.com/signup/": {
-      "checked": "2027-01-01T19:34:20.448Z",
+      "checked": "2027-01-02T11:41:12.898Z",
       "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
+      "coverage": "URL is unknown to Google",
       "lastCrawl": null,
       "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -387,27 +387,27 @@
       "referrers": 0
     },
     "https://gohappyclub.com/tools/": {
-      "checked": "2027-01-01T19:34:26.802Z",
-      "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:41:19.380Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T19:59:08Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/tools/",
+      "userCanonical": "https://gohappyclub.com/tools/",
       "referrers": 0
     },
     "https://gohappyclub.com/tools/logo-mockup-generator/": {
-      "checked": "2027-01-01T19:34:33.112Z",
-      "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
-      "lastCrawl": null,
-      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
+      "checked": "2027-01-02T11:41:25.640Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2027-01-01T21:22:13Z",
+      "fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "googleCanonical": "https://gohappyclub.com/tools/logo-mockup-generator/",
+      "userCanonical": "https://gohappyclub.com/tools/logo-mockup-generator/",
       "referrers": 0
     },
     "https://gohappyclub.com/tools/swag-quantity-calculator/": {

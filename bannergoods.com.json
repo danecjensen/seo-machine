@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:28:45.298Z",
+  "updated": "2027-01-02T01:22:15.287Z",
   "domain": "bannergoods.com",
   "pages": {
     "https://bannergoods.com/": {
@@ -253,9 +253,28 @@
       "googleCanonical": "https://bannergoods.com/tools/merch-table-planner/",
       "userCanonical": "https://bannergoods.com/tools/merch-table-planner/",
       "referrers": 2
+    },
+    "https://bannergoods.com/guides/sxsw-merch-for-bands/": {
+      "checked": "2027-01-02T01:22:22.118Z",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "lastCrawl": null,
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referrers": 1
     }
   },
   "rows": [
+    {
+      "query": "banner hat",
+      "page": "https://bannergoods.com/products/custom-hats/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
     {
       "query": "brewery merch ideas",
       "page": "https://bannergoods.com/guides/brewery-merch-ideas/",
@@ -318,6 +337,20 @@
       "clicks": 0,
       "impressions": 1,
       "position": 6
+    },
+    {
+      "query": "how to tabulate merchandise",
+      "page": "https://bannergoods.com/tools/merch-table-planner/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "query": "how to undertake merchandise",
+      "page": "https://bannergoods.com/guides/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
     },
     {
       "query": "local business merch ideas",
@@ -404,6 +437,13 @@
       "position": 12
     },
     {
+      "query": "small business merch",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 29
+    },
+    {
       "query": "small business merch ideas",
       "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
       "clicks": 0,
@@ -414,8 +454,15 @@
       "query": "small business merch ideas that sell",
       "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
       "clicks": 0,
+      "impressions": 2,
+      "position": 15
+    },
+    {
+      "query": "small merch",
+      "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
+      "clicks": 0,
       "impressions": 1,
-      "position": 12
+      "position": 16
     },
     {
       "query": "small merch ideas",
@@ -428,8 +475,8 @@
       "query": "small merchandise",
       "page": "https://bannergoods.com/guides/merch-ideas-for-a-small-business/",
       "clicks": 0,
-      "impressions": 4,
-      "position": 9.5
+      "impressions": 5,
+      "position": 9.4
     },
     {
       "query": "what color is this logo",
@@ -440,7 +487,7 @@
     }
   ],
   "totals": {
-    "impressions": 68,
+    "impressions": 75,
     "clicks": 0
   },
   "lastmods": {
@@ -450,10 +497,11 @@
     "https://bannergoods.com/guides/how-many-hats-should-i-order-for-merch/": "2026-12-19",
     "https://bannergoods.com/guides/how-to-choose-merch-colors-for-your-brand/": "2026-12-23",
     "https://bannergoods.com/guides/how-to-plan-a-custom-merch-project/": "2026-12-19",
-    "https://bannergoods.com/guides/how-to-sell-merch-at-events/": "2026-12-21",
-    "https://bannergoods.com/guides/merch-ideas-for-a-band/": "2026-12-21",
+    "https://bannergoods.com/guides/how-to-sell-merch-at-events/": "2027-01-01",
+    "https://bannergoods.com/guides/merch-ideas-for-a-band/": "2027-01-01",
     "https://bannergoods.com/guides/merch-ideas-for-a-small-business/": "2026-12-31",
     "https://bannergoods.com/guides/run-club-merch-ideas/": "2026-12-27",
+    "https://bannergoods.com/guides/sxsw-merch-for-bands/": "2027-01-01",
     "https://bannergoods.com/guides/what-file-format-do-i-need-for-custom-merch/": "2026-12-19",
     "https://bannergoods.com/how-it-works/": "2026-12-20",
     "https://bannergoods.com/products/": "2026-12-20",
@@ -469,7 +517,7 @@
   "errors": [],
   "sitemap": {
     "submitted": false,
-    "lastDownloaded": "2026-12-31T15:00:17.820Z",
+    "lastDownloaded": "2027-01-02T00:28:17.691Z",
     "lastSubmitted": "2026-12-19T21:43:10.534Z"
   }
 }

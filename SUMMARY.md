@@ -1,16 +1,16 @@
-# Search Console, 2027-01-01 19:28 UTC
+# Search Console, 2027-01-02 01:22 UTC
 
 Written by `.github/workflows/search-console.yml`. The loop reads this before it picks a play.
 
 ## bannergoods.com
 
-- **Indexed:** 20 of 21 inspected pages (95%).
-- **Sitemap:** unchanged; Google last read it 2026-12-31T15:00:17.820Z.
-- **Searches (28 days):** 68 impressions, 0 clicks.
+- **Indexed:** 20 of 22 inspected pages (91%).
+- **Sitemap:** unchanged; Google last read it 2027-01-02T00:28:17.691Z.
+- **Searches (28 days):** 75 impressions, 0 clicks.
 
 Not indexed, by reason:
 
-- Discovered - currently not indexed: 1
+- Discovered - currently not indexed: 2
 
 | Search | Page | Impressions | Clicks | Position |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Not indexed, by reason:
 | merch concepts that sell | /guides/merch-ideas-for-a-small-business/ | 6 | 0 | 19.8 |
 | merchandise ideas for small businesses | /guides/merch-ideas-for-a-small-business/ | 6 | 0 | 8.2 |
 | local business merch ideas | /guides/merch-ideas-for-a-small-business/ | 5 | 0 | 12.2 |
+| small merchandise | /guides/merch-ideas-for-a-small-business/ | 5 | 0 | 9.4 |
 | promotional hats with logo | /products/custom-hats/ | 4 | 0 | 72.0 |
-| small merchandise | /guides/merch-ideas-for-a-small-business/ | 4 | 0 | 9.5 |
 | brewery merch ideas | /guides/brewery-merch-ideas/ | 3 | 0 | 7.7 |
 | merch ideas | /guides/merch-ideas-for-a-small-business/ | 2 | 0 | 57.5 |
 | small business merch ideas | /guides/merch-ideas-for-a-small-business/ | 2 | 0 | 14.0 |
@@ -32,20 +32,20 @@ Almost on page one (give these a section, a better title or more links):
 - "merch concepts that sell" on /guides/merch-ideas-for-a-small-business/: position 19.8, 6 impressions
 - "merchandise ideas for small businesses" on /guides/merch-ideas-for-a-small-business/: position 8.2, 6 impressions
 - "local business merch ideas" on /guides/merch-ideas-for-a-small-business/: position 12.2, 5 impressions
-- "small merchandise" on /guides/merch-ideas-for-a-small-business/: position 9.5, 4 impressions
+- "small merchandise" on /guides/merch-ideas-for-a-small-business/: position 9.4, 5 impressions
 
 ## gohappyclub.com
 
-- **Indexed:** 11 of 36 inspected pages (31%).
-- **Sitemap:** submitted again this run; Google last read it 2026-12-29T06:09:00.375Z.
+- **Indexed:** 11 of 37 inspected pages (30%).
+- **Sitemap:** unchanged; Google last read it 2027-01-01T19:31:09.362Z.
 - **Searches (28 days):** 15 impressions, 0 clicks.
 
 Not indexed, by reason:
 
 - Discovered - currently not indexed: 18
-- URL is unknown to Google: 7
+- URL is unknown to Google: 8
 
-Not indexed and no referring page Google knows of (link to these from indexed pages): 25
+Not indexed and no referring page Google knows of (link to these from indexed pages): 26
 
 | Search | Page | Impressions | Clicks | Position |
 |---|---|---|---|---|

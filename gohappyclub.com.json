@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:28:45.298Z",
+  "updated": "2027-01-02T01:22:15.287Z",
   "domain": "gohappyclub.com",
   "pages": {
     "https://gohappyclub.com/": {
@@ -433,6 +433,18 @@
       "googleCanonical": "https://gohappyclub.com/tools/trade-show-booth-planner/",
       "userCanonical": "https://gohappyclub.com/tools/trade-show-booth-planner/",
       "referrers": 0
+    },
+    "https://gohappyclub.com/tools/trade-show-setup-help/": {
+      "checked": "2027-01-02T01:22:29.430Z",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": null,
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing": "INDEXING_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "referrers": 0
     }
   },
   "rows": [
@@ -470,9 +482,9 @@
     "clicks": 0
   },
   "lastmods": {
-    "https://gohappyclub.com/": "2026-12-31",
+    "https://gohappyclub.com/": "2027-01-01",
     "https://gohappyclub.com/guides/": "2026-12-16",
-    "https://gohappyclub.com/guides/are-promotional-products-worth-it/": "2026-12-26",
+    "https://gohappyclub.com/guides/are-promotional-products-worth-it/": "2027-01-01",
     "https://gohappyclub.com/guides/branded-merch-for-nonprofits/": "2026-12-17",
     "https://gohappyclub.com/guides/canvas-vs-cotton-tote-bags/": "2026-12-17",
     "https://gohappyclub.com/guides/client-holiday-gift-ideas/": "2026-12-28",
@@ -481,18 +493,18 @@
     "https://gohappyclub.com/guides/dad-hat-vs-baseball-cap/": "2026-12-30",
     "https://gohappyclub.com/guides/embroidered-vs-printed-hats/": "2026-12-16",
     "https://gohappyclub.com/guides/employee-appreciation-gift-ideas/": "2026-12-22",
-    "https://gohappyclub.com/guides/golf-outing-gift-ideas/": "2026-12-30",
+    "https://gohappyclub.com/guides/golf-outing-gift-ideas/": "2027-01-01",
     "https://gohappyclub.com/guides/how-long-does-it-take-to-make-custom-hats/": "2026-12-17",
     "https://gohappyclub.com/guides/how-to-design-a-logo-for-embroidery/": "2026-12-16",
     "https://gohappyclub.com/guides/new-hire-welcome-kit-ideas/": "2026-12-16",
-    "https://gohappyclub.com/guides/promotional-products-people-keep/": "2026-12-16",
-    "https://gohappyclub.com/guides/promotional-products-statistics/": "2026-12-26",
-    "https://gohappyclub.com/guides/realtor-closing-gift-ideas/": "2026-12-28",
+    "https://gohappyclub.com/guides/promotional-products-people-keep/": "2027-01-01",
+    "https://gohappyclub.com/guides/promotional-products-statistics/": "2027-01-01",
+    "https://gohappyclub.com/guides/realtor-closing-gift-ideas/": "2027-01-01",
     "https://gohappyclub.com/guides/school-spirit-wear-ideas/": "2026-12-16",
     "https://gohappyclub.com/guides/sustainable-promotional-products/": "2026-12-17",
-    "https://gohappyclub.com/guides/trade-show-giveaways-people-keep/": "2026-12-20",
+    "https://gohappyclub.com/guides/trade-show-giveaways-people-keep/": "2027-01-01",
     "https://gohappyclub.com/guides/trucker-hat-vs-baseball-cap/": "2026-12-16",
-    "https://gohappyclub.com/guides/valentines-day-gifts-for-employees/": "2026-12-22",
+    "https://gohappyclub.com/guides/valentines-day-gifts-for-employees/": "2027-01-01",
     "https://gohappyclub.com/guides/what-to-put-in-a-corporate-gift-box/": "2026-12-16",
     "https://gohappyclub.com/guides/woven-vs-fleece-blankets/": "2026-12-16",
     "https://gohappyclub.com/how-it-works/": "2026-12-19",
@@ -502,15 +514,16 @@
     "https://gohappyclub.com/products/custom-socks/": "2026-12-19",
     "https://gohappyclub.com/products/custom-tote-bags/": "2026-12-19",
     "https://gohappyclub.com/signup/": "2026-10-12",
-    "https://gohappyclub.com/tools/": "2026-12-21",
-    "https://gohappyclub.com/tools/logo-mockup-generator/": "2026-12-20",
-    "https://gohappyclub.com/tools/swag-quantity-calculator/": "2026-12-24",
-    "https://gohappyclub.com/tools/trade-show-booth-planner/": "2026-12-21"
+    "https://gohappyclub.com/tools/": "2027-01-01",
+    "https://gohappyclub.com/tools/logo-mockup-generator/": "2027-01-01",
+    "https://gohappyclub.com/tools/swag-quantity-calculator/": "2027-01-01",
+    "https://gohappyclub.com/tools/trade-show-booth-planner/": "2027-01-01",
+    "https://gohappyclub.com/tools/trade-show-setup-help/": "2027-01-01"
   },
   "errors": [],
   "sitemap": {
-    "submitted": true,
-    "lastDownloaded": "2026-12-29T06:09:00.375Z",
-    "lastSubmitted": "2027-01-01T19:28:45.298Z"
+    "submitted": false,
+    "lastDownloaded": "2027-01-01T19:31:09.362Z",
+    "lastSubmitted": "2027-01-01T19:30:59.260Z"
   }
 }
